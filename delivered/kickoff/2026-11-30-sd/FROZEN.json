@@ -1,0 +1,10 @@
+{
+  "deck": "kickoff",
+  "label": "2026-11-30-sd",
+  "frozen_on": "2026-11-29",
+  "copied_from": "metronomics/kickoff/",
+  "master_manifest_sha256": "113d065eeef9d2c076574e630aaf706db8259e5abd10af2e2138e2fcfde05285",
+  "replaced": [],
+  "qr_opens": "https://byrondarlison.github.io/coaching-slides/delivered/kickoff/2026-11-30-sd/",
+  "rule": "Frozen after delivery. Rebuilds and publishes never touch it. Replace only when Byron asks."
+}
