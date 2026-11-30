@@ -45,7 +45,7 @@
       ],
       "artwork": {
         "src": "assets/qhag-map.svg",
-        "alt": "Example QHAG page for the same subscription business, Q1 January to March 2027. 1, Numbers for the quarter and each month, each with an owner. Gross revenue $1.2 million, Andrew. Profit margin 5%, Allison. Cash $1.0 million, Allison. Widgets: 2,100 subscription leads and 840 marketing qualified subscription leads, Chris. 210 new subscriptions, Andrew. 195 activated subscriptions, Jen. 4,800 collected payments, Allison. Profit per subscription $38 for the quarter ($10, $13 and $15 by month), Allison. Head count 32, Pat. 2, Priorities, each supporting an annual priority. #1 remove the first 2 days of activation, Jen, done by February 28. Success: days to activate 5 or fewer achieved by March 31. #2 hire the first account executive, Andrew, done by March 15. Success: new MRR at or above $25K a month achieved by June 30. #3 move the 100 largest customers to automatic billing, Allison, done by March 31. Success: days to collect 20 or fewer achieved by June 30.",
+        "alt": "Example QHAG page for the same subscription business, Q1 January to March 2027. 1, Numbers for the quarter and each month, each with an owner. Gross revenue $1.2 million, Andrew. Profit margin 5%, Allison. Cash $1.0 million, Allison. Widgets: 2,100 subscription leads and 840 marketing qualified subscription leads, Chris. 210 new subscriptions, Andrew. 195 activated subscriptions, Jen. 4,800 collected payments, Allison. Profit per subscription $38 for the quarter ($10, $13 and $15 by month), Allison. Head count 32, Pat. 2, Priorities, each supporting an annual priority. #1 remove the first 2 days of activation, Jen, done by February 28. Success: days to activate 5 or fewer achieved by March 31. #2 hire the first account executive, Andrew, done by March 15. Success: new MRR at or above $20K a month achieved by June 30. #3 move the 100 largest customers to automatic billing, Allison, done by March 31. Success: days to collect 20 or fewer achieved by June 30.",
         "viewbox": [
           1800,
           880
@@ -198,7 +198,7 @@
       "eyebrow": "",
       "artwork": {
         "src": "assets/qhag-priorities-crop.svg",
-        "alt": "The QHAG page’s block 2, Priorities, all three shown. #1 is above. The next is hire the first account executive, Andrew, done by March 15. Success: new MRR of $25K a month or more by June 30. The last is move the 100 largest customers to automatic billing, Allison, done by March 31. Success: days to collect 20 or fewer by June 30."
+        "alt": "The QHAG page’s block 2, Priorities, all three shown. #1 is above. The next is hire the first account executive, Andrew, done by March 15. Success: new MRR of $20K a month or more by June 30. The last is move the 100 largest customers to automatic billing, Allison, done by March 31. Success: days to collect 20 or fewer by June 30."
       },
       "art_side": true,
       "art_large": true
