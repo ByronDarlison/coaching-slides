@@ -540,14 +540,14 @@
     },
     {
       "reference": "kickoff:function-chart#gaps",
-      "sha256": "beefda463194ff3f027f8c64455fa5ce05087c7cb148c1655d66940d400fdcc4",
+      "sha256": "bb4356de1a0f7d20a3666b13e2959653b21ac9fc63148d9fc588f5ba1595abe3",
       "artifact": "function-chart",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q1-functions#numbers",
-      "sha256": "f2fb8bbbc0947c4ae8ee2b9673093a110aebed7cdf82d9f78d36e760aa42c7d5",
+      "sha256": "7eff67b6e7f19af34d9e411f36f63aec8729ac7aeb5813bd8a41f142467b01f2",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": null
@@ -561,7 +561,7 @@
     },
     {
       "reference": "kickoff:q1-functions#scorecard-intro",
-      "sha256": "f2fb8bbbc0947c4ae8ee2b9673093a110aebed7cdf82d9f78d36e760aa42c7d5",
+      "sha256": "7eff67b6e7f19af34d9e411f36f63aec8729ac7aeb5813bd8a41f142467b01f2",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": "57a97362b962a7831839ec0565d9e056b05b0135e3c620861a077feeeec5ae47"
@@ -848,7 +848,7 @@
     },
     {
       "reference": "kickoff:annual#1hag-check",
-      "sha256": "8e5114c812a7a119170838f3e83a7799f71438bd353eb8bce87183587b7b119c",
+      "sha256": "671358a02927363986e74ebeb017b9861f9535d18ddd69bd55422c7e1dc25c9d",
       "artifact": "annual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -862,28 +862,28 @@
     },
     {
       "reference": "kickoff:quarterly#quarter-numbers",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "5100f8b09d051fc31dea516dc761af07cfb75d0a9dd15b60566df02094ff1c3b"
+      "artwork_sha256": "8ac0818740840a2ee6ee3e21bf704f666a3c8247c08269f45769505a191fafb8"
     },
     {
       "reference": "kickoff:quarterly#quarter-first",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "555bd1b0acd5f4a609ed91bf2f9153f0b04ac3a24ac202e47d53b01f6df3cb7d"
+      "artwork_sha256": "b773d298ed7d7daa54e4a442a83496d13fb701ec97a7638057d6d78f57eb2cb5"
     },
     {
       "reference": "kickoff:quarterly#quarter-rest",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "5321086edb43e52b8d2db7133588d33bdfa0f34c58d16bbc26b1a515f14b46a3"
+      "artwork_sha256": "7046491b2a29d4595fe46e589b7726b116dfcac141391d44e9a4943f59b5cd1c"
     },
     {
       "reference": "kickoff:quarterly#qhag-check",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": null
@@ -953,7 +953,7 @@
     },
     {
       "reference": "kickoff:q1-cash#owners",
-      "sha256": "9a953b3c02ba0d589ae4f6ec53a8ba0fdc70291311800f755e181a29154afdd5",
+      "sha256": "a8d17c49fb7a3744113d1d3a03b5f19475be549d88fcdaa39936e038739c6ebe",
       "artifact": "cash-forecast",
       "seed": "Byron Darlison, Cash! Who Owns the Forecast? (darlison.com, 24 Aug 2026), and his EOA Cash Learning Day deck; Shannon Byrne Susko, CASH: Profit and Loss Cash Forecast, Metronomics.",
       "artwork_sha256": null

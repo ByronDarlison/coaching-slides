@@ -1067,7 +1067,8 @@
           "Gross revenue, margin, ending cash, each widget, Profit per X and head count, month by month.",
           "Name an owner for every number.",
           "If a number differs from the forecast, say why.",
-          "Is each target big enough to keep you on track for your 1HAG?"
+          "Is each target big enough to keep you on track for your 1HAG?",
+          "The example is this year's first QHAG. Yours covers Q1 of next year."
         ],
         "notes": [
           "At the annual, the quarter’s numbers start from the first 3 months of the forecast the team agreed on. Confirm them. Do not rebuild them.",

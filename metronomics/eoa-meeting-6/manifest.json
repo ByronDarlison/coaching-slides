@@ -165,182 +165,182 @@
   "sources": [
     {
       "reference": "eoa:meeting-6#welcome",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": "80bee556c2dbac5c92a161eb9214007b5300f5536dbadad274024ce2c9325b9d"
     },
     {
       "reference": "kickoff:opening#good-news",
-      "sha256": "a6ad95799c5d6e10ccfc63ee48797b65e3398b69e856bb3246da929b192ecc8e",
+      "sha256": "3d8327f2b9d0efb9a545922ad3b4c30a4c065c3fec88beb9cc86a23549a1559a",
       "artifact": "opening",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "bb1cd3f9d4e6b7f9b911ae7ffc806231fd2e23dcdd5df605fd4ad9f5a77aec28"
+      "artwork_sha256": "4acf65ef044df3adc630ffad937599f70638b55c631a70752a10b7cba035ea97"
     },
     {
       "reference": "kickoff:opening#engagement",
-      "sha256": "a6ad95799c5d6e10ccfc63ee48797b65e3398b69e856bb3246da929b192ecc8e",
+      "sha256": "3d8327f2b9d0efb9a545922ad3b4c30a4c065c3fec88beb9cc86a23549a1559a",
       "artifact": "opening",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "eoa:meeting-6#brian",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": "a2b2aadaba2d4545d6403aa735d402b404f21c205f5c47015dd0dd8055b6ddc3"
     },
     {
       "reference": "kickoff:kffm#flow-intro",
-      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "fc80c1d13f26a0cf2699a783043700c0c3c55c08c1fe4097a26ab4ef4b0d111e"
+      "artwork_sha256": "dfcc2644f43b4d0e7c4e0436ed4dbb3235bb98e673bf9f24f0a4622910091193"
     },
     {
       "reference": "kickoff:kffm#example-map",
-      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "1779ea43947b9326190aaeab8fb7754a40e95a1198a2d5288cbbc7c019066ddf"
+      "artwork_sha256": "e9c2a491283f65f76450fbfc6c854e8b92e9f4a1ade20b496d224f566de26eaa"
     },
     {
       "reference": "kickoff:kffm#widgets",
-      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "330af193abc48ec22c27fdebe59011c2a6084c0a1c88e4246b783845cac43449"
+      "artwork_sha256": "15b09e01dcd609239f0926f5ca6cf29182f8311d0d603af7b32da2f8b4dae073"
     },
     {
       "reference": "kickoff:kffm#levers",
-      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "0d45c3b092221b45d1dd14a1b9822b63d936a60c602eabd5a24dc491df9143b8"
+      "artwork_sha256": "686e2c918e5fb87e1de9852a170ee861299a2d19d78fa5d96da443e9ea9fed38"
     },
     {
       "reference": "eoa:meeting-6#ladder",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": "784fc79fcae164ce980edbe5782d92ba9aa655d0e46b6c4aee0b64934a52984f"
     },
     {
       "reference": "kickoff:bhag#definition",
-      "sha256": "35913169d08d511bf0eaff5c185ba3a27e31a9260d350c09227d7d4e4c97284b",
+      "sha256": "852ac507642ceed69344e9a7c667d42bb2301b16a2ece7fdc7679ca9b25825e3",
       "artifact": "bhag",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "52bb00bc05012e216c34dfdd7e2186e20b9b1adabf3de69a818ecd2741d9614c"
+      "artwork_sha256": "592037640e31becb7804d65df487fee0402c65791c7aab9d66d8aa892b846551"
     },
     {
       "reference": "kickoff:bhag#test",
-      "sha256": "35913169d08d511bf0eaff5c185ba3a27e31a9260d350c09227d7d4e4c97284b",
+      "sha256": "852ac507642ceed69344e9a7c667d42bb2301b16a2ece7fdc7679ca9b25825e3",
       "artifact": "bhag",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "eoa:meeting-6#at-3hag",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
-      "artwork_sha256": "3a3d1fc0a6ea9f6745fa2807b97e265890b61d15101f0e4258b6fd412f8201fa"
+      "artwork_sha256": "656a14f7e9e8e28ac729c62268a6e461e3608e29d128b870cf122b55fd3a0d8e"
     },
     {
       "reference": "kickoff:three-year#map",
-      "sha256": "ee0d15fbbfead83a002ba20b46ff24eb1be1b3e75307dfafde15ebb0e8503bff",
+      "sha256": "121894ea16be50f09daa800e8e124191b91b107366ea631b2345294e4dd684da",
       "artifact": "three-year",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": "9f423f6a2524ffb4e721f8dcbe85f898a5e059853e27cabb987d64f28311610d"
     },
     {
       "reference": "eoa:meeting-6#at-1hag",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
-      "artwork_sha256": "eb398d0538ae3e813aebd3cf3a24e2308941b978f494f1daa9505451939fb4f5"
+      "artwork_sha256": "35aa745afe1779dcfa00e03c6d8ad35390f6a4d0b450a6db753032089688d407"
     },
     {
       "reference": "kickoff:annual#map",
-      "sha256": "4199d689e3d907db8a3dd0b82015c5d66bd37272466a3b93c06f66e2001d0174",
+      "sha256": "671358a02927363986e74ebeb017b9861f9535d18ddd69bd55422c7e1dc25c9d",
       "artifact": "annual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "072eeaa1655501dbe4d7111d0f45abacb5adeb3a8e900ef69569d2b2c8e2fb78"
+      "artwork_sha256": "663f4dfefbd762e8d42d97e542d483f050680d4e3c5c15dd086c17553ab9c971"
     },
     {
       "reference": "eoa:meeting-6#at-qhag",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
-      "artwork_sha256": "57ae89a55421de7762929ab19173a7b46a671181a1185857aa59b6774179c22f"
+      "artwork_sha256": "69031a683e4d0c7b337cf2df6318aa60dfc723c392de2b7848131ba0119345c4"
     },
     {
       "reference": "kickoff:quarterly#map",
-      "sha256": "8a267391a67780020696402b2f829c8a6cac52ffbd57919d3d674938ec170e92",
+      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "20bbfa6d81154eaeb335847937e67c8c6a308dca75a8b5a83c9ea513e21d6522"
+      "artwork_sha256": "7129f0549825108501f535d1779e6adf41b24fe73f3fb824a72e46077df6d5f5"
     },
     {
       "reference": "eoa:meeting-6#at-sprint",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
-      "artwork_sha256": "9d997cff0b70f7de427c42bdcb21b884991a8681a125997fe6f76b31f4a20f61"
+      "artwork_sha256": "24a71a35a54e17fe1bc12501f843aaaaff41c3dbd0bac8557319f31b068508f6"
     },
     {
       "reference": "eoa:meeting-6#sprint-lanes",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:priorities#four-questions",
-      "sha256": "d49b8e378be63a0e94fb5acb3da734d2a71066a313aca3822ba9e10e8e72e452",
+      "sha256": "e60452d7f4e799b97ba4c931957a93a7f42d3f6cf9d7cfe1bbb3ef555a0c58b2",
       "artifact": "priorities",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:priorities#worked-priority",
-      "sha256": "d49b8e378be63a0e94fb5acb3da734d2a71066a313aca3822ba9e10e8e72e452",
+      "sha256": "e60452d7f4e799b97ba4c931957a93a7f42d3f6cf9d7cfe1bbb3ef555a0c58b2",
       "artifact": "priorities",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "b33a2468db743b529a67d99dfdc5791fb93b82ab5589e159d97e53e00ae22c1d"
+      "artwork_sha256": "36afce70046701aaecc2a10c99b3906867b9fe2b9f85768c7083df8cbc8ee12b"
     },
     {
       "reference": "eoa:meeting-6#present",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": null
     },
     {
       "reference": "eoa:meeting-6#feedback",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": null
     },
     {
       "reference": "eoa:meeting-6#housekeeping",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:closing#one-phrase",
-      "sha256": "9f7275038d5259305465a765f0946a884895db8b39e757a712a2d54bdf49e09c",
+      "sha256": "0633a1939685e92c3c3ac302333d516fe9440264e25b1fd2c0ecd2c743a94431",
       "artifact": "closing",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": "3fed1eec553fd1fb4184252c9d98222bd6e2c862a6ba077bd2c3d54d1b91927a"
     },
     {
       "reference": "kickoff:closing#deck-link",
-      "sha256": "9f7275038d5259305465a765f0946a884895db8b39e757a712a2d54bdf49e09c",
+      "sha256": "0633a1939685e92c3c3ac302333d516fe9440264e25b1fd2c0ecd2c743a94431",
       "artifact": "closing",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
