@@ -185,14 +185,14 @@
       "panels": [
         {
           "role": "01",
-          "heading": "Walk your plan",
-          "support": "From your column on the Mural board, BHAG to sprint lanes. Say which numbers are on track.",
+          "heading": "Give your business update",
+          "support": "Which numbers are on track? Which are off track?",
           "mark": "structure"
         },
         {
           "role": "02",
-          "heading": "Convince us",
-          "support": "Why is this going to work?",
+          "heading": "Walk us through your plan",
+          "support": "From your BHAG to your sprint lanes, show us why your plan will work.",
           "mark": "structure"
         },
         {
@@ -203,9 +203,10 @@
         }
       ],
       "notes": [
-        "1:50 to 3:50 PM. Five slots of 24 minutes: 12 to present, 12 for feedback. No break.",
-        "The coach skips a member who is not prepared. That member stays and gives feedback.",
-        "Open the board from the Mural invite. The board link stays off the slides, because the deck is public."
+        "You have 12 minutes, starting with your business update. Show us the numbers in your column on Mural. Which are on track? Where are you off track?",
+        "Then walk us through your plan, from your BHAG to your sprint lanes. Tell us why you think it will work and how you’ll get your team on board.",
+        "We’ll take another 12 minutes for feedback. If you haven’t prepared, say pass. Stay with us and give the other presenters feedback.",
+        "1:50 to 3:50 PM. Five 24-minute turns, no break. Open the board from the Mural invite."
       ]
     },
     {
