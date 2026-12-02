@@ -1,0 +1,357 @@
+{
+  "generator": "darlison-slides",
+  "playlist": "eoa-meeting-6",
+  "title": "EOA Meeting 6",
+  "unit_ids": [
+    "welcome",
+    "good-news",
+    "engagement",
+    "brian",
+    "flow-intro",
+    "example-map",
+    "widgets",
+    "levers",
+    "ladder",
+    "definition",
+    "test",
+    "at-3hag",
+    "map",
+    "at-1hag",
+    "map",
+    "at-qhag",
+    "map",
+    "at-sprint",
+    "sprint-lanes",
+    "four-questions",
+    "worked-priority",
+    "present",
+    "feedback",
+    "housekeeping",
+    "one-phrase",
+    "deck-link"
+  ],
+  "slides": [
+    {
+      "number": 1,
+      "name": "meeting-6-welcome",
+      "reference": "eoa:meeting-6#welcome"
+    },
+    {
+      "number": 2,
+      "name": "opening-good-news",
+      "reference": "kickoff:opening#good-news"
+    },
+    {
+      "number": 3,
+      "name": "opening-engagement",
+      "reference": "kickoff:opening#engagement"
+    },
+    {
+      "number": 4,
+      "name": "meeting-6-brian",
+      "reference": "eoa:meeting-6#brian"
+    },
+    {
+      "number": 5,
+      "name": "kffm-flow-intro",
+      "reference": "kickoff:kffm#flow-intro"
+    },
+    {
+      "number": 6,
+      "name": "kffm-example-map",
+      "reference": "kickoff:kffm#example-map"
+    },
+    {
+      "number": 7,
+      "name": "kffm-widgets",
+      "reference": "kickoff:kffm#widgets"
+    },
+    {
+      "number": 8,
+      "name": "kffm-levers",
+      "reference": "kickoff:kffm#levers"
+    },
+    {
+      "number": 9,
+      "name": "meeting-6-ladder",
+      "reference": "eoa:meeting-6#ladder"
+    },
+    {
+      "number": 10,
+      "name": "bhag-definition",
+      "reference": "kickoff:bhag#definition"
+    },
+    {
+      "number": 11,
+      "name": "bhag-test",
+      "reference": "kickoff:bhag#test"
+    },
+    {
+      "number": 12,
+      "name": "meeting-6-at-3hag",
+      "reference": "eoa:meeting-6#at-3hag"
+    },
+    {
+      "number": 13,
+      "name": "three-year-map",
+      "reference": "kickoff:three-year#map"
+    },
+    {
+      "number": 14,
+      "name": "meeting-6-at-1hag",
+      "reference": "eoa:meeting-6#at-1hag"
+    },
+    {
+      "number": 15,
+      "name": "annual-map",
+      "reference": "kickoff:annual#map"
+    },
+    {
+      "number": 16,
+      "name": "meeting-6-at-qhag",
+      "reference": "eoa:meeting-6#at-qhag"
+    },
+    {
+      "number": 17,
+      "name": "quarterly-map",
+      "reference": "kickoff:quarterly#map"
+    },
+    {
+      "number": 18,
+      "name": "meeting-6-at-sprint",
+      "reference": "eoa:meeting-6#at-sprint"
+    },
+    {
+      "number": 19,
+      "name": "meeting-6-sprint-lanes",
+      "reference": "eoa:meeting-6#sprint-lanes"
+    },
+    {
+      "number": 20,
+      "name": "priorities-four-questions",
+      "reference": "kickoff:priorities#four-questions"
+    },
+    {
+      "number": 21,
+      "name": "priorities-worked-priority",
+      "reference": "kickoff:priorities#worked-priority"
+    },
+    {
+      "number": 22,
+      "name": "meeting-6-present",
+      "reference": "eoa:meeting-6#present"
+    },
+    {
+      "number": 23,
+      "name": "meeting-6-feedback",
+      "reference": "eoa:meeting-6#feedback"
+    },
+    {
+      "number": 24,
+      "name": "meeting-6-housekeeping",
+      "reference": "eoa:meeting-6#housekeeping"
+    },
+    {
+      "number": 25,
+      "name": "closing-one-phrase",
+      "reference": "kickoff:closing#one-phrase"
+    },
+    {
+      "number": 26,
+      "name": "closing-deck-link",
+      "reference": "kickoff:closing#deck-link"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "eoa:meeting-6#welcome",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "80bee556c2dbac5c92a161eb9214007b5300f5536dbadad274024ce2c9325b9d"
+    },
+    {
+      "reference": "kickoff:opening#good-news",
+      "sha256": "a6ad95799c5d6e10ccfc63ee48797b65e3398b69e856bb3246da929b192ecc8e",
+      "artifact": "opening",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "bb1cd3f9d4e6b7f9b911ae7ffc806231fd2e23dcdd5df605fd4ad9f5a77aec28"
+    },
+    {
+      "reference": "kickoff:opening#engagement",
+      "sha256": "a6ad95799c5d6e10ccfc63ee48797b65e3398b69e856bb3246da929b192ecc8e",
+      "artifact": "opening",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "eoa:meeting-6#brian",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "a2b2aadaba2d4545d6403aa735d402b404f21c205f5c47015dd0dd8055b6ddc3"
+    },
+    {
+      "reference": "kickoff:kffm#flow-intro",
+      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "artifact": "kffm",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "fc80c1d13f26a0cf2699a783043700c0c3c55c08c1fe4097a26ab4ef4b0d111e"
+    },
+    {
+      "reference": "kickoff:kffm#example-map",
+      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "artifact": "kffm",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "1779ea43947b9326190aaeab8fb7754a40e95a1198a2d5288cbbc7c019066ddf"
+    },
+    {
+      "reference": "kickoff:kffm#widgets",
+      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "artifact": "kffm",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "330af193abc48ec22c27fdebe59011c2a6084c0a1c88e4246b783845cac43449"
+    },
+    {
+      "reference": "kickoff:kffm#levers",
+      "sha256": "e65a41a186669c591e4a611a898166b50a351afa99d58d3158862ad02d6a0cd8",
+      "artifact": "kffm",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "0d45c3b092221b45d1dd14a1b9822b63d936a60c602eabd5a24dc491df9143b8"
+    },
+    {
+      "reference": "eoa:meeting-6#ladder",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "784fc79fcae164ce980edbe5782d92ba9aa655d0e46b6c4aee0b64934a52984f"
+    },
+    {
+      "reference": "kickoff:bhag#definition",
+      "sha256": "35913169d08d511bf0eaff5c185ba3a27e31a9260d350c09227d7d4e4c97284b",
+      "artifact": "bhag",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "52bb00bc05012e216c34dfdd7e2186e20b9b1adabf3de69a818ecd2741d9614c"
+    },
+    {
+      "reference": "kickoff:bhag#test",
+      "sha256": "35913169d08d511bf0eaff5c185ba3a27e31a9260d350c09227d7d4e4c97284b",
+      "artifact": "bhag",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "eoa:meeting-6#at-3hag",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "3a3d1fc0a6ea9f6745fa2807b97e265890b61d15101f0e4258b6fd412f8201fa"
+    },
+    {
+      "reference": "kickoff:three-year#map",
+      "sha256": "ee0d15fbbfead83a002ba20b46ff24eb1be1b3e75307dfafde15ebb0e8503bff",
+      "artifact": "three-year",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "9f423f6a2524ffb4e721f8dcbe85f898a5e059853e27cabb987d64f28311610d"
+    },
+    {
+      "reference": "eoa:meeting-6#at-1hag",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "eb398d0538ae3e813aebd3cf3a24e2308941b978f494f1daa9505451939fb4f5"
+    },
+    {
+      "reference": "kickoff:annual#map",
+      "sha256": "4199d689e3d907db8a3dd0b82015c5d66bd37272466a3b93c06f66e2001d0174",
+      "artifact": "annual",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "072eeaa1655501dbe4d7111d0f45abacb5adeb3a8e900ef69569d2b2c8e2fb78"
+    },
+    {
+      "reference": "eoa:meeting-6#at-qhag",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "57ae89a55421de7762929ab19173a7b46a671181a1185857aa59b6774179c22f"
+    },
+    {
+      "reference": "kickoff:quarterly#map",
+      "sha256": "8a267391a67780020696402b2f829c8a6cac52ffbd57919d3d674938ec170e92",
+      "artifact": "quarterly",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
+      "artwork_sha256": "20bbfa6d81154eaeb335847937e67c8c6a308dca75a8b5a83c9ea513e21d6522"
+    },
+    {
+      "reference": "eoa:meeting-6#at-sprint",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": "9d997cff0b70f7de427c42bdcb21b884991a8681a125997fe6f76b31f4a20f61"
+    },
+    {
+      "reference": "eoa:meeting-6#sprint-lanes",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:priorities#four-questions",
+      "sha256": "d49b8e378be63a0e94fb5acb3da734d2a71066a313aca3822ba9e10e8e72e452",
+      "artifact": "priorities",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:priorities#worked-priority",
+      "sha256": "d49b8e378be63a0e94fb5acb3da734d2a71066a313aca3822ba9e10e8e72e452",
+      "artifact": "priorities",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "b33a2468db743b529a67d99dfdc5791fb93b82ab5589e159d97e53e00ae22c1d"
+    },
+    {
+      "reference": "eoa:meeting-6#present",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "eoa:meeting-6#feedback",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "eoa:meeting-6#housekeeping",
+      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "artifact": "eoa-meeting-6",
+      "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:closing#one-phrase",
+      "sha256": "9f7275038d5259305465a765f0946a884895db8b39e757a712a2d54bdf49e09c",
+      "artifact": "closing",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "3fed1eec553fd1fb4184252c9d98222bd6e2c862a6ba077bd2c3d54d1b91927a"
+    },
+    {
+      "reference": "kickoff:closing#deck-link",
+      "sha256": "9f7275038d5259305465a765f0946a884895db8b39e757a712a2d54bdf49e09c",
+      "artifact": "closing",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": null
+    }
+  ],
+  "public_path": "metronomics/eoa-meeting-6/",
+  "public_url": "https://byrondarlison.github.io/coaching-slides/metronomics/eoa-meeting-6/",
+  "shell": [
+    "shell.css",
+    "shell.js",
+    "fonts/",
+    "assets/"
+  ]
+}
