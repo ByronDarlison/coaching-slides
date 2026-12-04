@@ -1090,7 +1090,7 @@
         "notes": [
           "Every leader independently lists what the company must accomplish this quarter to deliver a 1HAG priority, then shares.",
           "At the annual, start with last quarter’s open priorities and the new 1HAG priorities. Add the lever the team picked and the first quarter of each swim lane.",
-          "Done is not the same as success. Each priority has a done-by date for the work and an achieved-by date for the result.",
+          "Done is not the same as success. Each priority has a done-by date for the work. A measure of success and its achieved-by date are optional.",
           "Run the six questions on each candidate. Hover over “six questions” to show them.",
           "The team ranks the survivors together. Pick the #1 priority first. Name one accountable leader. If only the CEO can own it, name the leadership gap first."
         ],
@@ -1098,7 +1098,7 @@
         "body": [
           "List candidates: open priorities, 1HAG priorities, the KFFM lever you picked and Q1 of your swim lanes.",
           "Test each with the six questions, then rank.",
-          "Agree on the owner, done-by date, measure of success and achieved-by date."
+          "Agree on the owner and the done-by date. A measure of success and an achieved-by date are optional."
         ]
       }
     },
@@ -1109,7 +1109,7 @@
       ],
       "override": {
         "body": [
-          "Connect each to a 1HAG priority. Give each an owner, a done-by date, a measure of success and an achieved-by date."
+          "Connect each to a 1HAG priority. Give each an owner and a done-by date. A measure of success and an achieved-by date are optional."
         ],
         "title": "What else must you get done this quarter?",
         "headline": "What else must you get done this quarter?",
@@ -1117,8 +1117,8 @@
           "List last quarter’s open priorities first. They stay on the new QHAG until their number has moved.",
           "Take the next candidates in rank order from the same list.",
           "Discuss disagreement, tradeoffs, dependencies and capacity. Agree on the rank together.",
-          "An owner claims the priority aloud. Agree on the done-by date, the measure and the achieved-by date.",
-          "The achieved-by date can fall after the quarter ends. The owner finishes the work this quarter. The priority stays open on the next QHAG until the number has moved.",
+          "An owner claims the priority aloud. Agree on the done-by date. A measure of success and an achieved-by date are optional.",
+          "When the team records a success measure, its achieved-by date can fall after the quarter ends. The owner finishes the work this quarter. The priority stays open on the next QHAG until the number has moved.",
           "Repeat for priorities 2 to 5 in order. Five is a ceiling. Stop when the list covers the critical work."
         ]
       }
