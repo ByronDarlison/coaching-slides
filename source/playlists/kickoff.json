@@ -36,7 +36,34 @@
         "1hag-check"
       ]
     },
-    "kickoff:quarterly",
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["definition", "map", "quarter-numbers"]
+    },
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["quarter-first"],
+      "override": {
+        "artwork": {
+          "src": "assets/qhag-p1-crop-2027.svg",
+          "alt": "The QHAG page’s block 2, Priorities, with priority #1 highlighted. Remove the first 2 days of activation, owner Jen, done by February 28, 2027. Success: days to activate 5 or fewer by March 31, 2027."
+        }
+      }
+    },
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["quarter-rest"],
+      "override": {
+        "artwork": {
+          "src": "assets/qhag-priorities-crop-2027.svg",
+          "alt": "The QHAG page’s block 2, Priorities, all three shown. #1 is above. The next is hire the first account executive, Andrew, done by March 15, 2027. Success: new MRR of $20K a month or more by June 30, 2027. The last is move the 100 largest customers to automatic billing, Allison, done by March 31, 2027. Success: days to collect 20 or fewer by June 30, 2027."
+        }
+      }
+    },
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["qhag-check"]
+    },
     "kickoff:individual",
     "kickoff:rhythm-teaching",
     "kickoff:meeting-rhythm",
