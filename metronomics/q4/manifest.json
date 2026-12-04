@@ -921,42 +921,42 @@
     },
     {
       "reference": "kickoff:q4-3hag#fresh",
-      "sha256": "68fc0fbd8e899e838b9d616aede54ca791f20c3c83697f770b2c820b42918118",
+      "sha256": "30c8389b4be5d1cb0af3f0ad292116a7271bd2d02c8bcc87809bc64e489ff25d",
       "artifact": "3hag",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 (3HAG: Evolve out + 1 Year); Byron Darlison, Where Are You Going?; Byron\u2019s master board, 3HAG, Q4 (rows: numbers, Profit per X, head count, statement, differentiators, known for); 3HAG playbook (fiscal year-end; keep supported choices).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q4-3hag#numbers",
-      "sha256": "68fc0fbd8e899e838b9d616aede54ca791f20c3c83697f770b2c820b42918118",
+      "sha256": "30c8389b4be5d1cb0af3f0ad292116a7271bd2d02c8bcc87809bc64e489ff25d",
       "artifact": "3hag",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 (3HAG: Evolve out + 1 Year); Byron Darlison, Where Are You Going?; Byron\u2019s master board, 3HAG, Q4 (rows: numbers, Profit per X, head count, statement, differentiators, known for); 3HAG playbook (fiscal year-end; keep supported choices).",
       "artwork_sha256": "7b228d395660664cb528ffe012c3e3791a6ebc33453f7fdd6176918cfd842a44"
     },
     {
       "reference": "kickoff:q4-3hag#statement",
-      "sha256": "68fc0fbd8e899e838b9d616aede54ca791f20c3c83697f770b2c820b42918118",
+      "sha256": "30c8389b4be5d1cb0af3f0ad292116a7271bd2d02c8bcc87809bc64e489ff25d",
       "artifact": "3hag",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 (3HAG: Evolve out + 1 Year); Byron Darlison, Where Are You Going?; Byron\u2019s master board, 3HAG, Q4 (rows: numbers, Profit per X, head count, statement, differentiators, known for); 3HAG playbook (fiscal year-end; keep supported choices).",
       "artwork_sha256": "a84728435e1776c467ad8b33f44ce2e72f69351cd0a5b8344df55519d84b2e3d"
     },
     {
       "reference": "kickoff:q4-3hag#differentiators-in",
-      "sha256": "68fc0fbd8e899e838b9d616aede54ca791f20c3c83697f770b2c820b42918118",
+      "sha256": "30c8389b4be5d1cb0af3f0ad292116a7271bd2d02c8bcc87809bc64e489ff25d",
       "artifact": "3hag",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 (3HAG: Evolve out + 1 Year); Byron Darlison, Where Are You Going?; Byron\u2019s master board, 3HAG, Q4 (rows: numbers, Profit per X, head count, statement, differentiators, known for); 3HAG playbook (fiscal year-end; keep supported choices).",
       "artwork_sha256": "179bed9d9d47a79eba2dbabc898a9448d7c00d1f11461670a3fed121b95418e2"
     },
     {
       "reference": "kickoff:q4-3hag#known-for",
-      "sha256": "68fc0fbd8e899e838b9d616aede54ca791f20c3c83697f770b2c820b42918118",
+      "sha256": "30c8389b4be5d1cb0af3f0ad292116a7271bd2d02c8bcc87809bc64e489ff25d",
       "artifact": "3hag",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 (3HAG: Evolve out + 1 Year); Byron Darlison, Where Are You Going?; Byron\u2019s master board, 3HAG, Q4 (rows: numbers, Profit per X, head count, statement, differentiators, known for); 3HAG playbook (fiscal year-end; keep supported choices).",
       "artwork_sha256": "0a36d89e556c70ac83c45352400e45fba12d2972a9584ccb49116e02b290f909"
     },
     {
       "reference": "kickoff:q4-3hag#pass",
-      "sha256": "68fc0fbd8e899e838b9d616aede54ca791f20c3c83697f770b2c820b42918118",
+      "sha256": "30c8389b4be5d1cb0af3f0ad292116a7271bd2d02c8bcc87809bc64e489ff25d",
       "artifact": "3hag",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 (3HAG: Evolve out + 1 Year); Byron Darlison, Where Are You Going?; Byron\u2019s master board, 3HAG, Q4 (rows: numbers, Profit per X, head count, statement, differentiators, known for); 3HAG playbook (fiscal year-end; keep supported choices).",
       "artwork_sha256": null
@@ -1117,14 +1117,14 @@
     },
     {
       "reference": "kickoff:priorities#quality",
-      "sha256": "e60452d7f4e799b97ba4c931957a93a7f42d3f6cf9d7cfe1bbb3ef555a0c58b2",
+      "sha256": "d84e9ccb4cad26baac5ef278fd112e1055c923252bcb9b047094df5691623b6c",
       "artifact": "priorities",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:annual#1hag-check",
-      "sha256": "671358a02927363986e74ebeb017b9861f9535d18ddd69bd55422c7e1dc25c9d",
+      "sha256": "75aec70a3be55c99673f2544af800ec290f71d53c14ee6a8d32d226a79d5ce83",
       "artifact": "annual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -1138,28 +1138,28 @@
     },
     {
       "reference": "kickoff:quarterly#quarter-numbers",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "1bd6b9ff96aca8e1c37f61cf57165f2ff7d2542c1061f8e92a715be5c9c90a00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": "8ac0818740840a2ee6ee3e21bf704f666a3c8247c08269f45769505a191fafb8"
     },
     {
       "reference": "kickoff:quarterly#quarter-first",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "1bd6b9ff96aca8e1c37f61cf57165f2ff7d2542c1061f8e92a715be5c9c90a00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": "b773d298ed7d7daa54e4a442a83496d13fb701ec97a7638057d6d78f57eb2cb5"
     },
     {
       "reference": "kickoff:quarterly#quarter-rest",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "1bd6b9ff96aca8e1c37f61cf57165f2ff7d2542c1061f8e92a715be5c9c90a00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": "7046491b2a29d4595fe46e589b7726b116dfcac141391d44e9a4943f59b5cd1c"
     },
     {
       "reference": "kickoff:quarterly#qhag-check",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "1bd6b9ff96aca8e1c37f61cf57165f2ff7d2542c1061f8e92a715be5c9c90a00",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": null

@@ -111,7 +111,53 @@
           "Every number has an owner, the same owner it will have in the 1HAG and QHAG.",
           "The numbers hang together: about 4,000 subscribers at roughly $250 a month is $12 million, and 4,000 subscribers paying monthly is 48,000 collected payments.",
           "The statement has no numbers. Each capability strengthens one function on the map. Known for is what customers would say."
-        ]
+        ],
+        "artwork": {
+          "src": "assets/3hag-map-baseline.svg",
+          "alt": "Example 3HAG page for the same subscription business as the KFFM example. Year 3 ends December 31, 2029. 1, Numbers, each with an owner. Gross revenue $12 million, Andrew. Profit margin 20%, Allison. Cash in the bank $3 million, Allison. Widgets: 20,000 subscription leads and 8,000 marketing qualified subscription leads, Chris. 2,000 new subscriptions, Andrew. 1,900 activated subscriptions, Jen. 48,000 collected payments, Allison. Profit per subscription $600 a year, Allison. Head count 70, Pat. 2, Statement: the subscription service our customers can’t imagine running without. 3, Key capabilities. Marketing that brings in qualified leads. A sales team that adds new MRR every month. Activation in a day, without hand-holding. Billing that collects on time, every time. 4, Known for: up and running in a day.",
+          "viewbox": [
+            1800,
+            880
+          ],
+          "hotspots": [
+            {
+              "x": 937.5,
+              "y": 90,
+              "w": 837.5,
+              "h": 210,
+              "term": "Statement",
+              "tip": "One sentence that describes the company you will become in 3 years. No numbers."
+            },
+            {
+              "x": 937.5,
+              "y": 320,
+              "w": 837.5,
+              "h": 340,
+              "term": "Key capabilities",
+              "tip": "The 3 to 5 things that must be in place to make the numbers and the statement true."
+            },
+            {
+              "x": 937.5,
+              "y": 680,
+              "w": 837.5,
+              "h": 180,
+              "term": "Known for",
+              "tip": "What people should think when they hear your company name, 3 years from now."
+            },
+            {
+              "x": 35,
+              "y": 708,
+              "w": 855,
+              "h": 46,
+              "term": "Profit per X",
+              "tip": "Jim Collins’s economic engine, from Good to Great. It is the one profit ratio that, raised steadily over time, does the most to drive your economics. Here, profit per subscription: profit divided by the average number of active subscriptions. Allison owns hitting the target.",
+              "icon": [
+                415,
+                730
+              ]
+            }
+          ]
+        }
       }
     },
     {
@@ -130,7 +176,29 @@
           "Same page as the 3HAG, one year out. Every number keeps its owner.",
           "The widget owners come straight from the KFFM: Chris owns the leads Marketing hands on, Andrew new subscriptions, Jen activations, Allison collected payments.",
           "Then 3 to 5 company priorities, each with one owner, a done-by date and a measure of success."
-        ]
+        ],
+        "artwork": {
+          "src": "assets/1hag-map-baseline.svg",
+          "alt": "Example 1HAG page for the same subscription business. Year 1 ends December 31, 2027. 1, Numbers, each with an owner. Gross revenue $6 million, Andrew. Profit margin 10%, Allison. Cash in the bank $1.5 million, Allison. Widgets: 10,000 subscription leads and 4,000 marketing qualified subscription leads, Chris. 1,000 new subscriptions, Andrew. 950 activated subscriptions, Jen. 24,000 collected payments, Allison. Profit per subscription $300 a year, Allison. Head count 40, Pat. 2, Priorities. #1 cut activation from 7 days to 2, Jen, done by June 30, 2027. It builds Activation in a day. Success: days to activate 2 or fewer achieved by September 30. #2 hire and ramp 2 account executives, Andrew, done by September 30, 2027. It builds A sales team that adds new MRR every month. Success: new MRR at or above $25K a month achieved by December 31. #3 move every customer to automatic billing, Allison, done by September 30, 2027. It builds Billing that collects on time. Success: days to collect 10 or fewer achieved by December 31.",
+          "viewbox": [
+            1800,
+            880
+          ],
+          "hotspots": [
+            {
+              "x": 35,
+              "y": 646,
+              "w": 917.5,
+              "h": 46,
+              "term": "Profit per X",
+              "tip": "Jim Collins’s economic engine, from Good to Great. It is the one profit ratio that, raised steadily over time, does the most to drive your economics. Here, profit per subscription: profit divided by the average number of active subscriptions. Allison owns hitting the target.",
+              "icon": [
+                430,
+                668
+              ]
+            }
+          ]
+        }
       }
     },
     {
@@ -165,7 +233,18 @@
       "id": "kickoff:priorities",
       "slides": [
         "worked-priority"
-      ]
+      ],
+      "override": {
+        "artwork": {
+          "src": "assets/priority-done-vs-success-baseline.svg",
+          "alt": "Annual priority #2: hire and ramp 2 account executives. Owner Andrew. It builds a sales team that adds new MRR every month and moves the Sales critical number, new MRR. Done by September 30, 2027: both hired, trained and selling. Success achieved by December 31, 2027: new MRR at or above $25K a month. The priority closes on the achieved-by date, not the done date."
+        },
+        "notes": [
+          "The owner commits to the done date. The achieved-by date is when the number must have moved.",
+          "Hiring is done when the people are selling. It succeeds when new MRR moves.",
+          "If the number has not moved by then, find out why and fix the cause."
+        ]
+      }
     },
     {
       "id": "eoa:meeting-6",
