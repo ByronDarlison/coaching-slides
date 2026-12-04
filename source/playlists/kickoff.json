@@ -97,8 +97,8 @@
           "Each 1HAG priority names a 3HAG capability, differentiator, KFFM lever, or another agreed reason.",
           "Each QHAG priority advances a 1HAG priority.",
           "Each individual priority supports a QHAG priority or the owner’s critical number.",
-          "1HAG and individual numbers move enough, and soon enough. Check a QHAG number only when Success was recorded.",
-          "The 1HAG targets keep you on track for the 3HAG, and the QHAG targets keep the 1HAG on track.",
+          "Recorded Success moves the number enough, soon enough.",
+          "1HAG targets advance the 3HAG. QHAG targets advance the 1HAG.",
           "The widget targets support the revenue.",
           "Head count is set on the 1HAG and QHAG."
         ]

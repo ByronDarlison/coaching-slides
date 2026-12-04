@@ -1146,7 +1146,7 @@
           "Every number and priority has one owner with capacity.",
           "Each priority advances a 1HAG priority.",
           "Each priority has a done-by date. A success target and achieved-by date are optional.",
-          "Check the work is done. With Success recorded, check the number moved enough, and soon enough to see.",
+          "Work is done. Recorded Success moves enough, soon enough.",
           "The targets keep you on track for the 1HAG.",
           "The months add up to the quarter, and head count is set."
         ]
