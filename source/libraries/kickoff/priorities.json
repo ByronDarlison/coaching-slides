@@ -14,11 +14,11 @@
       "group": "",
       "notes": [
         "Ask these six questions of every candidate. Keep the few that contribute most: ideally 3, up to 5. A routine task list is not a set of company priorities.",
-        "Builds: fix the cause, not the symptom. An annual priority builds a 3HAG capability or moves a KFFM lever. A quarterly priority advances a 1HAG priority.",
+        "For each annual candidate, ask what earns it a slot this year. Name the capability, agreed differentiator, KFFM lever or other agreed reason.",
         "Impact and speed are the two warning signs. If the impact takes a long time to show, or it barely moves a critical number, think twice. There can be good reasons to go ahead anyway, but weigh both every time.",
         "Owner: can one person be accountable? Do they have the time, given what they already carry? Do they have the skills, or the support, to succeed? If no one fits, the priority is not ready, or the first step is to find the owner.",
         "Risk: ask how badly we could mess this up.",
-        "Once chosen, ask an owner to claim each priority aloud. Agree on the done-by date, the measure and the achieved-by date. If two priorities compete for the same people or cash, agree on which one wins. The next slide shows why done and success are different dates.",
+        "Once chosen, ask one owner to claim the priority. Agree on the work due date and the date the measure must reach its target.",
         "Hover over “KFFM lever” to show the six levers."
       ],
       "tags": [
@@ -27,15 +27,15 @@
       ],
       "panels": [
         {
-          "role": "Builds",
-          "heading": "What does it build or move?",
-          "support": "A 3HAG capability, or a KFFM lever that brings cash in faster.",
+          "role": "Reason",
+          "heading": "Why does it earn a slot this year?",
+          "support": "Name a 3HAG capability, a KFFM lever or another agreed reason.",
           "mark": "structure"
         },
         {
           "role": "Impact",
-          "heading": "How much will it move a critical number?",
-          "support": "Name the number and the target. If it barely moves, think twice.",
+          "heading": "What result would show it worked?",
+          "support": "Name the measure and target. Use a critical number when it fits.",
           "mark": "structure"
         },
         {
@@ -128,9 +128,9 @@
       "layout": "comp-story",
       "group": "",
       "notes": [
-        "The owner commits to the done date. The achieved-by date is when the number must have moved.",
-        "Hiring is done when the people are selling. It succeeds when new MRR moves.",
-        "If the number has not moved by then, find out why and fix the cause."
+        "Andrew commits to the done-by date. By then, both people are hired, trained and selling.",
+        "The result has its own date. Its target is at least $25K a month in new recurring revenue.",
+        "Record a baseline if it helps you assess the improvement. You can check this priority directly against its target."
       ],
       "tags": [
         "kickoff",
@@ -139,7 +139,7 @@
       "eyebrow": "",
       "artwork": {
         "src": "assets/priority-done-vs-success.svg",
-        "alt": "Annual priority #2: hire and ramp 2 account executives. Owner Andrew. It builds a sales team that adds new MRR every month and moves the Sales critical number, new MRR. Done by September 30, 2027: both hired, trained and selling. Success achieved by December 31, 2027: new MRR at or above $25K a month. The priority closes on the achieved-by date, not the done date."
+        "alt": "Annual priority 2: hire and ramp 2 account executives. Andrew owns it. 3HAG capability: A sales team that adds new MRR every month. Done by September 30, 2027: both hired, trained and selling. Achieved by December 31, 2027: new monthly recurring revenue at or above $25K a month."
       },
       "art_full": true
     }
