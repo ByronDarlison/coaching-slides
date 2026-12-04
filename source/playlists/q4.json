@@ -1122,7 +1122,7 @@
         "title": "What else must you get done this quarter?",
         "headline": "What else must you get done this quarter?",
         "notes": [
-          "List last quarter’s open priorities first. They stay on the new QHAG until their number has moved.",
+          "List last quarter’s open priorities first. They stay until the work is done. When Success was recorded, they also stay until that number moves.",
           "Take the next candidates in rank order from the same list.",
           "Discuss disagreement, tradeoffs, dependencies and capacity. Agree on the rank together.",
           "An owner claims the priority aloud. Agree on the done-by date. A measure of success and an achieved-by date are optional.",
@@ -1141,7 +1141,15 @@
         "artwork": null,
         "art_side": false,
         "art_narrow": false,
-        "copy_stack": true
+        "copy_stack": true,
+        "body": [
+          "Every number and priority has one owner with capacity.",
+          "Each priority advances a 1HAG priority.",
+          "Each priority has a done-by date. A success target and achieved-by date are optional.",
+          "Check the work is done. With Success recorded, check the number moved enough, and soon enough to see.",
+          "The targets keep you on track for the 1HAG.",
+          "The months add up to the quarter, and head count is set."
+        ]
       }
     },
     {
