@@ -45,7 +45,7 @@
       ],
       "artwork": {
         "src": "assets/3hag-map.svg",
-        "alt": "Example 3HAG page for the same subscription business as the KFFM example. Year 3 ends December 31, 2029. 1, Numbers, each with an owner. Gross revenue $12 million, Andrew. Profit margin 20%, Allison. Cash in the bank $3 million, Allison. Widgets: 20,000 subscription leads and 8,000 marketing qualified subscription leads, Chris. 2,000 new subscriptions, Andrew. 1,900 activated subscriptions, Jen. 48,000 collected payments, Allison. Profit per subscription $600 a year, Allison. Head count 70, Pat. 2, Statement: the subscription service our customers can’t imagine running without. 3, Key capabilities. Marketing that brings in qualified leads. A sales team that adds new MRR every month. Activation in a day, without hand-holding. Billing that collects on time, every time. 4, Known for: up and running in a day.",
+        "alt": "Example 3HAG page for the same subscription business as the KFFM example. Year 3 ends December 31, 2029. 1, Numbers, each with an owner. Gross revenue $12 million, Andrew. Profit margin 20%, Allison. Cash in the bank $3 million, Allison. Widgets: 20,000 subscription leads and 8,000 marketing qualified subscription leads, Chris. 2,000 new subscriptions, Andrew. 1,900 activated subscriptions, Jen. 48,000 collected payments, Allison. Profit per subscription $600 a year, Allison. 2, Statement: the subscription service our customers can’t imagine running without. 3, Key capabilities. Marketing that brings in qualified leads. A sales team that adds new MRR every month. Activation in a day, without hand-holding. Billing that collects on time, every time. 4, Known for: up and running in a day.",
         "viewbox": [
           1800,
           880
@@ -94,7 +94,7 @@
         "This is what we will build together today: one page, four blocks. By the end of the day this page is yours.",
         "Same subscription business as the KFFM example. The five widgets are the five hand-offs on that map, counted for Year 3.",
         "Every number has an owner, the same owner it will have in the 1HAG and QHAG. In Metronome each 3-year target sits on a metric, and every metric has an owner.",
-        "The numbers hang together. About 4,000 subscribers at roughly $250 a month is $12 million. And 4,000 subscribers paying monthly is 48,000 collected payments.",
+        "Year 3 assumes about 4,000 active subscriptions on average at $250 a month, which yields $12 million in revenue. The separate target of 48,000 settled payments includes first payments and renewals. At 20% margin, the $2.4 million in profit is $600 per average active subscription for the year.",
         "The statement has no numbers. Each capability strengthens one function on the map. Known for is what customers would say."
       ]
     },

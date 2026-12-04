@@ -14,7 +14,7 @@
       "group": "",
       "notes": [
         "The 1HAG turns the 3HAG into this year’s targets and priorities.",
-        "Build every number and priority from the 3HAG above it.",
+        "Start with the 3HAG. Build the targets and choose the priorities that earn a slot this year.",
         "Point to the 3HAG we finished yesterday, then to the 1HAG we build now."
       ],
       "tags": [
@@ -23,7 +23,7 @@
       ],
       "support": "This year’s step toward the 3HAG.",
       "body": [
-        "Set this year’s targets and the few priorities that move the 3-year plan forward."
+        "Set the year’s targets and choose the few commitments that matter most."
       ],
       "eyebrow": "",
       "artwork": {
@@ -46,10 +46,10 @@
       ],
       "artwork": {
         "src": "assets/1hag-map.svg",
-        "alt": "Example 1HAG page for the same subscription business. Year 1 ends December 31, 2027. 1, Numbers, each with an owner. Gross revenue $6 million, Andrew. Profit margin 10%, Allison. Cash in the bank $1.5 million, Allison. Widgets: 10,000 subscription leads and 4,000 marketing qualified subscription leads, Chris. 1,000 new subscriptions, Andrew. 950 activated subscriptions, Jen. 24,000 collected payments, Allison. Profit per subscription $300 a year, Allison. Head count 40, Pat. 2, Priorities. #1 cut activation from 7 days to 2, Jen, done by June 30, 2027. It builds Activation in a day. Success: days to activate 2 or fewer achieved by September 30. #2 hire and ramp 2 account executives, Andrew, done by September 30, 2027. It builds A sales team that adds new MRR every month. Success: new MRR at or above $25K a month achieved by December 31. #3 move every customer to automatic billing, Allison, done by September 30, 2027. It builds Billing that collects on time. Success: days to collect 10 or fewer achieved by December 31.",
+        "alt": "Sample Company 1HAG for the year ending December 31, 2027. Numbers and owners: revenue $6 million, Andrew. Margin 10%, Allison. Cash $1.5 million, Allison. Subscription leads 10,000 and marketing qualified subscription leads 4,000, Chris. New subscriptions 1,000, Andrew. Activated subscriptions 950, Jen. Collected payments 24,000 and profit per subscription $300 a year, Allison. Head count 40, Pat. #1 Cut activation from 7 days to 2. Jen, done by June 30, 2027. 3HAG capability: Activation in a day, without hand-holding. Days to activate two or fewer achieved by September 30, 2027. #2 Hire and ramp 2 account executives. Andrew, done by September 30, 2027. 3HAG capability: A sales team that adds new MRR every month. Monthly new MRR of at least $25K achieved by December 31, 2027. #3 Move every customer to automatic billing. Allison, done by September 30, 2027. 3HAG capability: Billing that collects on time, every time. Days to collect ten or fewer achieved by December 31, 2027. Shaded sections show additions to the Metronomics Kick Off 1HAG.",
         "viewbox": [
           1800,
-          880
+          900
         ],
         "hotspots": [
           {
@@ -70,7 +70,9 @@
       "notes": [
         "Same page as the 3HAG, one year out. Every number keeps its owner.",
         "The widget owners come straight from the KFFM. Chris owns the leads Marketing hands on. Andrew owns new subscriptions, Jen activations and Allison collected payments.",
-        "Then ideally 3, up to 5 company priorities. Each has one owner, a done-by date, a measure of success and an achieved-by date."
+        "Aim for three company priorities and choose up to five. Name the owner and the reason for each.",
+        "Write when the work is due. Give the success measure its own target and achieved-by date.",
+        "Record where the measure starts if that helps the team. The target and achieved-by date define success."
       ]
     },
     {
@@ -81,8 +83,8 @@
       "group": "",
       "notes": [
         "Each leader independently proposes the targets before hearing anyone else’s answer.",
-        "Compare answers and assumptions. Agree on the period, gross revenue, ending cash, widgets and head count.",
-        "Use the same widget definitions as the 3-year plan. Distinguish new activity from cumulative totals.",
+        "Compare assumptions and agree on revenue, margin, ending cash, each widget and head count for the fiscal year.",
+        "Use the widget definitions from the 3HAG. Give head count its own line so everyone sees who owns it.",
         "Ask who owns each metric. Wait for each owner to claim responsibility aloud. Record the owner beside the target.",
         "Reconcile the targets with the 3HAG: is each one big enough to get you there in 3 years? If year 1 is a third of the way or less, ask what makes years 2 and 3 steeper. Discuss seasonality and assumptions rather than dividing targets mechanically."
       ],
@@ -93,10 +95,10 @@
       "eyebrow": "",
       "artwork": {
         "src": "assets/1hag-map-numbers.svg",
-        "alt": "The 1HAG page with block 1, Numbers and owners, highlighted.",
+        "alt": "The 1HAG example highlights Numbers and their owners, including year-end head count of 40, owned by Pat.",
         "viewbox": [
           1800,
-          880
+          900
         ],
         "hotspots": [
           {
@@ -125,18 +127,18 @@
     },
     {
       "id": "annual-first",
-      "title": "What must you build this year?",
-      "headline": "What must you build this year?",
+      "title": "What must you accomplish this year?",
+      "headline": "What must you accomplish this year?",
       "layout": "comp-story",
       "group": "",
       "notes": [
-        "Put the 3HAG key capabilities on the wall. For each one, every leader writes what this year must deliver to build it, then shares.",
-        "Add a priority that moves a KFFM lever only if cash needs it now.",
-        "Challenge vague aspirations and repeated revenue targets. Ask which specific work will produce the result.",
-        "Invite debate and explore disagreement. Do not let the CEO answer for everyone. At least 80 percent agreement supports 100 percent commitment.",
-        "List every candidate. Do not filter yet. The next slide picks the few that contribute most.",
-        "Stop when every capability has at least one candidate.",
-        "Each priority gets one owner. Name one accountable leader. If only the CEO can own it, name the leadership gap first."
+        "Let’s start with the 3HAG capabilities. What would we need to accomplish this year to build each capability?",
+        "Which part of the Key Function Flow Map needs attention? An urgent cash need could point you to the timing lever.",
+        "Take a supplier deadline. If database support ends this year, the upgrade can earn a slot on its own merits.",
+        "From the first annual, use the agreed differentiator name when the priority serves one.",
+        "What problem earns this a slot? What result will show it worked?",
+        "List the candidates before you rank them. If a capability can wait, say when you’ll come back to it.",
+        "Invite debate and explore disagreement. At least 80 percent agreement supports 100 percent commitment."
       ],
       "tags": [
         "kickoff",
@@ -145,13 +147,13 @@
       "support": "Start from your 3HAG key capabilities.",
       "eyebrow": "",
       "body": [
-        "For each capability: what must this year deliver to build it?",
-        "Add a priority that moves a KFFM lever if cash needs it.",
-        "List every candidate."
+        "What must you do this year to build each capability?",
+        "Name a KFFM lever or another agreed reason when it warrants a priority.",
+        "List the candidates before you rank them."
       ],
       "artwork": {
         "src": "assets/1hag-map-priorities.svg",
-        "alt": "The 1HAG page with block 2, the priorities, highlighted. Each priority shows what it builds, its owner, its done-by date, its measure of success and its achieved-by date."
+        "alt": "The 1HAG example highlights Priorities. Each shows its reason, owner, done-by date and success target with an achieved-by date."
       },
       "art_side": true,
       "art_large": true
@@ -165,7 +167,7 @@
       "notes": [
         "Each leader proposes the next most important accomplishment, then shares it.",
         "Discuss disagreement, tradeoffs, dependencies and capacity. Agree on the rank together.",
-        "An owner claims the priority aloud. Agree on the outcome, measure and due date.",
+        "An owner claims the priority aloud. Agree on its reason and due date, then give the success target its own date.",
         "Repeat for priorities 2 to 5 in order. Five is a ceiling. Stop when the list covers the critical work."
       ],
       "tags": [
@@ -174,7 +176,7 @@
       ],
       "support": "Ideally 3, up to 5 company priorities in total, including #1.",
       "body": [
-        "Give each an owner and a measure of success."
+        "Give each an owner, work due date and dated success target."
       ],
       "eyebrow": "",
       "artwork": {
@@ -191,8 +193,8 @@
       "group": "",
       "notes": [
         "Read the 1HAG aloud, top to bottom, then run the six checks.",
-        "Point at each priority. Ask what it builds or which lever it moves, and which critical number will show it worked. If none, question the priority.",
-        "Measure success by a critical number where possible.",
+        "Read the reason. Is it the capability or agreed differentiator, a named KFFM lever, or another reason we agreed on?",
+        "Use a critical number where possible. Record where it starts if that helps the team assess the result.",
         "Anything that fails goes on the homework list with an owner.",
         "At a quarterly, the status review already showed where the 1HAG stands. Test it against what the Market Map showed. Change only what fails or is no longer true."
       ],
@@ -203,9 +205,9 @@
       "support": "Read it aloud before you move on.",
       "body": [
         "Every number and priority has one owner with capacity.",
-        "Each priority builds a 3HAG capability or moves a KFFM lever.",
-        "Each measure has a target and an achieved-by date.",
-        "Each priority moves its number enough, and soon enough to see.",
+        "Each priority states why it earns a slot this year.",
+        "Each priority has a work due date and a dated success target.",
+        "Each success target matters and can be checked on time.",
         "The targets keep you on track for the 3HAG.",
         "The widgets support the revenue, and head count is set."
       ],

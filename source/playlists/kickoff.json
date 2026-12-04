@@ -36,8 +36,74 @@
         "1hag-check"
       ]
     },
-    "kickoff:quarterly",
-    "kickoff:individual",
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["definition", "map", "quarter-numbers"]
+    },
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["quarter-first"],
+      "override": {
+        "artwork": {
+          "src": "assets/qhag-p1-crop-2027.svg",
+          "alt": "The QHAG page’s block 2, Priorities, with priority #1 highlighted. Remove the first 2 days of activation, owner Jen, done by February 28, 2027. Success: days to activate 5 or fewer by March 31, 2027."
+        }
+      }
+    },
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["quarter-rest"],
+      "override": {
+        "artwork": {
+          "src": "assets/qhag-priorities-crop-2027.svg",
+          "alt": "The QHAG page’s block 2, Priorities, all three shown. #1 is above. The next is hire the first account executive, Andrew, done by March 15, 2027. Success: new MRR of $20K a month or more by June 30, 2027. The last is move the 100 largest customers to automatic billing, Allison, done by March 31, 2027. Success: days to collect 20 or fewer by June 30, 2027."
+        },
+        "notes": [
+          "At a quarterly, list last quarter’s open priorities first. They stay until the work is done. When Success was recorded, they also stay until that number moves.",
+          "Take the next candidates in rank order from the same list.",
+          "Discuss disagreement, tradeoffs, dependencies and capacity. Agree on the rank together.",
+          "An owner claims the priority aloud. Agree on the done-by date. Record a measure and an achieved-by date only when the team wants that result tracked.",
+          "When a success measure is recorded, its achieved-by date can fall after the quarter ends. The work is still done this quarter. If the number has not moved, the priority stays open on the next QHAG.",
+          "Repeat for priorities 2 to 5 in order. Five is a ceiling. Stop when the list covers the critical work."
+        ]
+      }
+    },
+    {
+      "id": "kickoff:quarterly",
+      "slides": ["qhag-check"],
+      "override": {
+        "body": [
+          "Every number and priority has one owner with capacity.",
+          "Each priority advances a 1HAG priority.",
+          "Each priority has a done-by date. A success target and achieved-by date are optional.",
+          "Check the work is done. With Success recorded, check the number moved enough, and soon enough to see.",
+          "The targets keep you on track for the 1HAG.",
+          "The months add up to the quarter, and head count is set."
+        ]
+      }
+    },
+    {
+      "id": "kickoff:individual",
+      "slides": ["definition", "my-priorities", "read-back"]
+    },
+    {
+      "id": "kickoff:individual",
+      "slides": ["plan-check"],
+      "override": {
+        "body": [
+          "Every number and priority has one owner with capacity.",
+          "The 1HAG and the QHAG each have ideally 3, up to 5 priorities.",
+          "Every priority has a done-by date. 1HAG and individual priorities need Success and Achieved by. A QHAG adds both only when used.",
+          "Each 1HAG priority names a 3HAG capability, differentiator, KFFM lever, or another agreed reason.",
+          "Each QHAG priority advances a 1HAG priority.",
+          "Each individual priority supports a QHAG priority or the owner’s critical number.",
+          "Recorded Success moves the number enough, soon enough.",
+          "1HAG targets advance the 3HAG. QHAG targets advance the 1HAG.",
+          "The widget targets support the revenue.",
+          "Head count is set on the 1HAG and QHAG."
+        ]
+      }
+    },
     "kickoff:rhythm-teaching",
     "kickoff:meeting-rhythm",
     "kickoff:cascade-messages",
