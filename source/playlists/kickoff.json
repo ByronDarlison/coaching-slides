@@ -74,7 +74,7 @@
       "override": {
         "body": [
           "Every number and priority has one owner with capacity.",
-          "Each priority advances a 1HAG priority.",
+          "Each priority names why it matters this quarter.",
           "Each priority has a done-by date. A success target and achieved-by date are optional.",
           "Check the work is done. With Success recorded, check the number moved enough, and soon enough to see.",
           "The targets keep you on track for the 1HAG.",
@@ -95,7 +95,7 @@
           "The 1HAG and the QHAG each have ideally 3, up to 5 priorities.",
           "Every priority has a done-by date. 1HAG and individual priorities need Success and Achieved by. A QHAG adds both only when used.",
           "Each 1HAG priority names a 3HAG capability, differentiator, KFFM lever, or another agreed reason.",
-          "Each QHAG priority advances a 1HAG priority.",
+          "Each QHAG priority names why it matters this quarter.",
           "Each individual priority supports a QHAG priority or the owner’s critical number.",
           "Recorded Success moves the number enough, soon enough.",
           "1HAG targets advance the 3HAG. QHAG targets advance the 1HAG.",

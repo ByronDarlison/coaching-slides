@@ -131,9 +131,9 @@
       "body": [
         "Every number and priority has one owner with capacity.",
         "The 1HAG and the QHAG each have ideally 3, up to 5 priorities.",
-        "Every priority has a done-by date, a measure of success and an achieved-by date.",
+        "Set done-by dates. Track 1HAG Success. QHAG Success is optional.",
         "Each 1HAG priority builds a 3HAG capability or moves a KFFM lever.",
-        "Each QHAG priority advances a 1HAG priority.",
+        "Each QHAG priority names why it matters this quarter.",
         "Each individual priority supports a QHAG priority or the owner’s critical number.",
         "Each priority moves its number enough, and soon enough to see.",
         "The 1HAG targets keep you on track for the 3HAG, and the QHAG targets keep the 1HAG on track.",
