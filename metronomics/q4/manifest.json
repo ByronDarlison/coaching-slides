@@ -1103,21 +1103,21 @@
     },
     {
       "reference": "kickoff:q4-plan#annual-numbers",
-      "sha256": "60cfee7102b0ef83b826b61a3ce0ec0571b771358498870880143fe5f69dd2a1",
+      "sha256": "092a2f288b408d4d7861f8b3f39ddee6e229ccefce699d96c56739800d25370c",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q4-plan#annual-first",
-      "sha256": "60cfee7102b0ef83b826b61a3ce0ec0571b771358498870880143fe5f69dd2a1",
+      "sha256": "092a2f288b408d4d7861f8b3f39ddee6e229ccefce699d96c56739800d25370c",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:priorities#quality",
-      "sha256": "d84e9ccb4cad26baac5ef278fd112e1055c923252bcb9b047094df5691623b6c",
+      "sha256": "c92ce754a1f3dd14c8090f2ddd96ae2b12e6b5c81497678386b5e93e52357b4d",
       "artifact": "priorities",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -1138,28 +1138,28 @@
     },
     {
       "reference": "kickoff:quarterly#quarter-numbers",
-      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": "a8d37852c90021e808d3531cc3ad440a9796031bbbcc9d84c8191c4fff3d1857"
     },
     {
       "reference": "kickoff:quarterly#quarter-first",
-      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": "11a7e30c1193a98761d75cfb521e23d96fa48da9a1717324b67308541f5dddf2"
     },
     {
       "reference": "kickoff:quarterly#quarter-rest",
-      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": "680296d5fc002afa49330eba4fded3f2956e0b029d2b0f38d805eb6a4f0ef009"
     },
     {
       "reference": "kickoff:quarterly#qhag-check",
-      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": null
@@ -1201,7 +1201,7 @@
     },
     {
       "reference": "kickoff:q4-plan#email-check",
-      "sha256": "60cfee7102b0ef83b826b61a3ce0ec0571b771358498870880143fe5f69dd2a1",
+      "sha256": "092a2f288b408d4d7861f8b3f39ddee6e229ccefce699d96c56739800d25370c",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
@@ -1215,7 +1215,7 @@
     },
     {
       "reference": "kickoff:q4-plan#individual",
-      "sha256": "60cfee7102b0ef83b826b61a3ce0ec0571b771358498870880143fe5f69dd2a1",
+      "sha256": "092a2f288b408d4d7861f8b3f39ddee6e229ccefce699d96c56739800d25370c",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
