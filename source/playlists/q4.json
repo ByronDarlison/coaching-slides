@@ -974,15 +974,15 @@
       "override": {
         "panels": [
           {
-            "role": "Builds",
-            "heading": "What does it build or move?",
-            "support": "A differentiator, or a KFFM lever that brings cash in faster.",
+            "role": "Reason",
+            "heading": "Why does this work matter now?",
+            "support": "Name a differentiator, a KFFM lever or another agreed reason.",
             "mark": "structure"
           },
           {
             "role": "Impact",
-            "heading": "How much will it move a critical number?",
-            "support": "Name the number and the target. If it barely moves, think twice.",
+            "heading": "What result would show it worked?",
+            "support": "Name the measure and target. Use a critical number when it fits.",
             "mark": "structure"
           },
           {
@@ -1012,8 +1012,8 @@
         ],
         "notes": [
           "Ask these six questions of every candidate. Keep the few that contribute most: ideally 3, up to 5. A routine task list is not a set of company priorities.",
-          "Builds: fix the cause, not the symptom. An annual priority builds a differentiator or moves a KFFM lever.",
-          "Impact and speed are the two warning signs. If the impact takes a long time to show, or it barely moves a critical number, think twice. There can be good reasons to go ahead anyway, but weigh both every time.",
+          "Reason: name the differentiator, the KFFM lever or the other agreed need that earns the priority a slot this year.",
+          "Impact and speed are two warning signs. Weigh how much the agreed measure will move and when the team can expect to see it.",
           "Owner: can one person be accountable? Do they have the time, given what they already carry? Do they have the skills, or the support, to succeed? If no one fits, the priority is not ready, or the first step is to find the owner. If only the CEO can own it, name the leadership gap first.",
           "Risk: ask how badly this could go wrong.",
           "Once chosen, ask an owner to claim each priority aloud. Agree on the done-by date, the measure and the achieved-by date. If two priorities compete for the same people or cash, agree on which one wins. Done and success are different dates. The owner finishes the work by one date. The number reaches its target by its own date, often later.",
