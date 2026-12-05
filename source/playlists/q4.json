@@ -1090,13 +1090,14 @@
           "alt": "The QHAG page’s block 2, Priorities, with priority #1 highlighted. Remove the first 2 days of activation, owner Jen, done by February 28, 2027. Success: days to activate 5 or fewer by March 31, 2027."
         },
         "notes": [
-          "Every leader independently lists what the company must accomplish this quarter to deliver a 1HAG priority, then shares.",
+          "Every leader lists what must get done this quarter and why, then shares.",
+          "Ask the team to name each priority’s Connection. It can be a 1HAG priority, a 3HAG capability or differentiator, a KFFM lever, or another agreed reason the work matters this quarter.",
           "At the annual, start with last quarter’s open priorities and the new 1HAG priorities. Add the lever the team picked and the first quarter of each swim lane.",
           "Done is not the same as success. Each priority has a done-by date for the work. A measure of success and its achieved-by date are optional.",
           "Run the six questions on each candidate. Hover over “six questions” to show them.",
           "The team ranks the survivors together. Pick the #1 priority first. Name one accountable leader. If only the CEO can own it, name the leadership gap first."
         ],
-        "support": "What must you get done now to deliver the 1HAG?",
+        "support": "What work matters most this quarter?",
         "body": [
           "List candidates: open priorities, 1HAG priorities, the KFFM lever you picked and Q1 of your swim lanes.",
           "Test each with the six questions, then rank.",
@@ -1115,7 +1116,7 @@
           "alt": "The QHAG page’s block 2, Priorities, all three shown. #1 is above. The next is hire the first account executive, Andrew, done by March 15, 2027. Success: new MRR of $20K a month or more by June 30, 2027. The last is move the 100 largest customers to automatic billing, Allison, done by March 31, 2027. Success: days to collect 20 or fewer by June 30, 2027."
         },
         "body": [
-          "Connect each to a 1HAG priority. Give each an owner and a done-by date. A measure of success and an achieved-by date are optional."
+          "Name why each priority matters this quarter. Give it one owner and a done-by date. Success and its achieved-by date are optional."
         ],
         "title": "What else must you get done this quarter?",
         "headline": "What else must you get done this quarter?",
@@ -1142,7 +1143,7 @@
         "copy_stack": true,
         "body": [
           "Every number and priority has one owner with capacity.",
-          "Each priority advances a 1HAG priority.",
+          "Each priority names why it matters this quarter.",
           "Each priority has a done-by date. A success target and achieved-by date are optional.",
           "Work is done. Recorded Success moves enough, soon enough.",
           "The targets keep you on track for the 1HAG.",

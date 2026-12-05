@@ -225,7 +225,7 @@
           "items": [
             "Every row on the board has a number and one owner.",
             "Ideally 3, up to 5 priorities, ranked, number one first.",
-            "Each 1HAG priority builds a 3HAG key capability. Each QHAG priority advances a 1HAG priority.",
+            "Each 1HAG priority builds a 3HAG key capability. Each QHAG priority names why it matters this quarter.",
             "The widget targets support the revenue.",
             "The 13-week sprint lanes and weekly widget forecast reach the quarter’s priorities and widget targets."
           ],

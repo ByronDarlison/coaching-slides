@@ -22,7 +22,7 @@
       ],
       "support": "This quarter’s step toward the 1HAG.",
       "body": [
-        "Set this quarter’s targets, month by month, and the priorities that deliver the annual plan."
+        "Set monthly targets that support the annual plan and pick the work that matters this quarter."
       ],
       "eyebrow": "",
       "artwork": {
@@ -45,7 +45,7 @@
       ],
       "artwork": {
         "src": "assets/qhag-map.svg",
-        "alt": "Example QHAG page for the same subscription business, Q1 January to March 2027. 1, Numbers for the quarter and each month, each with an owner. Gross revenue $1.2 million, Andrew. Profit margin 5%, Allison. Cash $1.0 million, Allison. Widgets: 2,100 subscription leads and 840 marketing qualified subscription leads, Chris. 210 new subscriptions, Andrew. 195 activated subscriptions, Jen. 4,800 collected payments, Allison. Profit per subscription $38 for the quarter ($10, $13 and $15 by month), Allison. Head count 32, Pat. 2, Priorities, each supporting an annual priority. #1 remove the first 2 days of activation, Jen, done by February 28. Success: days to activate 5 or fewer achieved by March 31. #2 hire the first account executive, Andrew, done by March 15. Success: new MRR at or above $20K a month achieved by June 30. #3 move the 100 largest customers to automatic billing, Allison, done by March 31. Success: days to collect 20 or fewer achieved by June 30.",
+        "alt": "Example QHAG page for the same subscription business, Q1 January to March 2027. 1, Numbers for the quarter and each month, each with an owner. Gross revenue $1.2 million, Andrew. Profit margin 5%, Allison. Cash $1.0 million, Allison. Widgets: 2,100 subscription leads and 840 marketing qualified subscription leads, Chris. 210 new subscriptions, Andrew. 195 activated subscriptions, Jen. 4,800 collected payments, Allison. Profit per subscription $38 for the quarter ($10, $13 and $15 by month), Allison. Head count 32, Pat. 2, Priorities, each with a reason it belongs this quarter. #1 remove the first 2 days of activation, Jen, done by February 28. Success: days to activate 5 or fewer achieved by March 31. #2 hire the first account executive, Andrew, done by March 15. Success: new MRR at or above $20K a month achieved by June 30. #3 move the 100 largest customers to automatic billing, Allison, done by March 31. Success: days to collect 20 or fewer achieved by June 30.",
         "viewbox": [
           1800,
           880
@@ -69,7 +69,7 @@
       "notes": [
         "Same page again, for the next quarter, month by month. Every number has an owner.",
         "Don’t just divide the year by four. Ask how the quarter really builds, month by month.",
-        "Each quarterly priority moves an annual priority forward."
+        "Name why each priority belongs in this quarter’s plan."
       ]
     },
     {
@@ -134,11 +134,11 @@
       "layout": "comp-story",
       "group": "",
       "notes": [
-        "Every leader independently lists what the company must accomplish this quarter to deliver a 1HAG priority, then shares.",
+        "Each leader lists what must get done this quarter and why. Have everyone write before sharing.",
         "At a quarterly, add the worries and opportunities circled on the Market Map to the candidates.",
         "Run the six questions from the “Pick the priorities that contribute most to success” slide on each candidate. Hover over “six questions” to show them. In a 90-day window, “How soon will we see it?” counts for more.",
         "The team ranks the survivors together. At least 80 percent agreement supports 100 percent commitment.",
-        "Challenge vague aspirations and repeated revenue targets. Ask which specific work will produce the result.",
+        "Ask the team to name each priority’s Connection. It can be a 1HAG priority, a 3HAG capability or differentiator, a KFFM lever, or another agreed reason the work matters this quarter. Challenge vague work and keep the team’s exact wording.",
         "Invite debate and explore disagreement. Do not let the CEO answer for everyone. Ask holdouts what the team may have missed. Seek full commitment after discussion.",
         "Ask an owner to claim the #1 priority aloud. Check they have the capacity and skills. Name one accountable leader. If only the CEO can own it, name the leadership gap first.",
         "Agree on the done-by date. A measure of success and its achieved-by date are optional."
@@ -147,10 +147,10 @@
         "kickoff",
         "day-2"
       ],
-      "support": "What must be accomplished now to deliver the annual plan?",
+      "support": "What work matters most this quarter?",
       "eyebrow": "",
       "body": [
-        "List candidates from your 1HAG priorities. Test each with the six questions, then rank.",
+        "List the work that matters this quarter and why. Test each with the six questions, then rank.",
         "Agree on the owner and the done-by date. A measure of success and its achieved-by date are optional."
       ],
       "artwork": {
@@ -180,7 +180,7 @@
       "layout": "comp-story",
       "group": "",
       "notes": [
-        "At a quarterly, list last quarter’s open priorities first. They stay on the new QHAG until their number has moved.",
+        "List last quarter’s open priorities first. Keep them until the work is done and, if Success was recorded, until its number moves.",
         "Take the next candidates in rank order from the same list.",
         "Discuss disagreement, tradeoffs, dependencies and capacity. Agree on the rank together.",
         "An owner claims the priority aloud. Agree on the done-by date. Record a measure and an achieved-by date only when the team wants that result tracked.",
@@ -193,7 +193,7 @@
       ],
       "support": "Ideally 3, up to 5 company priorities in total, including #1.",
       "body": [
-        "Connect each to an annual priority. Give each an owner and a done-by date. A measure of success and an achieved-by date are optional."
+        "Name why each priority matters this quarter. Give it one owner and a done-by date. Success and its achieved-by date are optional."
       ],
       "eyebrow": "",
       "artwork": {
@@ -222,9 +222,9 @@
       "support": "Read it aloud before you move on.",
       "body": [
         "Every number and priority has one owner with capacity.",
-        "Each priority advances a 1HAG priority.",
+        "Each priority names why it matters this quarter.",
         "Each priority has a done-by date. A success target and achieved-by date are optional.",
-        "Each priority moves its number enough, and soon enough to see.",
+        "If Success is tracked, check it moves the number enough, soon enough.",
         "The targets keep you on track for the 1HAG.",
         "The months add up to the quarter, and head count is set."
       ],

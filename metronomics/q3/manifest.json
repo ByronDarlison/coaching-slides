@@ -605,7 +605,7 @@
       "reference": "kickoff:q3-values#review",
       "sha256": "d0bc171b83e755a66cc8e92112a0e17475fb64e0e313d0f5909987df8e62c9d5",
       "artifact": "core-values",
-      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins\u2019 Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
+      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins’ Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
       "artwork_sha256": null
     },
     {
@@ -619,21 +619,21 @@
       "reference": "kickoff:q3-values#example",
       "sha256": "d0bc171b83e755a66cc8e92112a0e17475fb64e0e313d0f5909987df8e62c9d5",
       "artifact": "core-values",
-      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins\u2019 Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
+      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins’ Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q3-values#agree",
       "sha256": "d0bc171b83e755a66cc8e92112a0e17475fb64e0e313d0f5909987df8e62c9d5",
       "artifact": "core-values",
-      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins\u2019 Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
+      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins’ Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q3-values#go-deeper",
       "sha256": "d0bc171b83e755a66cc8e92112a0e17475fb64e0e313d0f5909987df8e62c9d5",
       "artifact": "core-values",
-      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins\u2019 Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
+      "seed": "Shannon Byrne Susko, CULTURAL: Team Core Values Discovery, and Discovering or Confirming your Team Core Values with your Whole Leadership Team (adapted from Jim Collins’ Mission to Mars), Metronomics. Byron Darlison, Values: How Not To Chase Your Tail (darlison.com).",
       "artwork_sha256": "43c74df3a7a7d1ede92010432e38a243cfa353f487cdd437295bd65583610164"
     },
     {
@@ -862,28 +862,28 @@
     },
     {
       "reference": "kickoff:quarterly#quarter-numbers",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "8ac0818740840a2ee6ee3e21bf704f666a3c8247c08269f45769505a191fafb8"
+      "artwork_sha256": "a8d37852c90021e808d3531cc3ad440a9796031bbbcc9d84c8191c4fff3d1857"
     },
     {
       "reference": "kickoff:quarterly#quarter-first",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "b773d298ed7d7daa54e4a442a83496d13fb701ec97a7638057d6d78f57eb2cb5"
+      "artwork_sha256": "da73c1714e2446dd01a95aa5639d7d1dd366527dc45292f298abaf6795d744e2"
     },
     {
       "reference": "kickoff:quarterly#quarter-rest",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "7046491b2a29d4595fe46e589b7726b116dfcac141391d44e9a4943f59b5cd1c"
+      "artwork_sha256": "125efc13fb8e396dbe44198fb64baf6e11aded2b2c0ddc17347101b900debe2b"
     },
     {
       "reference": "kickoff:quarterly#qhag-check",
-      "sha256": "5853063fd1b6bb726df63560c85eebff8c6958d12fa09f3a94f3c11d4a8cab00",
+      "sha256": "7d1d600f6f84780b607db21f3039a9ea87b0b55cef3b1dd3b5b64edc239d2780",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": null
@@ -925,21 +925,21 @@
     },
     {
       "reference": "kickoff:individual#my-priorities",
-      "sha256": "56578485b6748721f3ed8148abcc3190d7f3cf76c38eeefb3a5f1cd66dace258",
+      "sha256": "9c6307e329b86a5c18b570f9ac416caf7db8c5282222eaa1e10dd44ca212f3a0",
       "artifact": "individual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:individual#read-back",
-      "sha256": "56578485b6748721f3ed8148abcc3190d7f3cf76c38eeefb3a5f1cd66dace258",
+      "sha256": "9c6307e329b86a5c18b570f9ac416caf7db8c5282222eaa1e10dd44ca212f3a0",
       "artifact": "individual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": "87dfa61319485e66de3186cfba77d797d0868467600a1e1d1ec9b3055702db32"
     },
     {
       "reference": "kickoff:individual#plan-check",
-      "sha256": "56578485b6748721f3ed8148abcc3190d7f3cf76c38eeefb3a5f1cd66dace258",
+      "sha256": "9c6307e329b86a5c18b570f9ac416caf7db8c5282222eaa1e10dd44ca212f3a0",
       "artifact": "individual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -983,7 +983,7 @@
       "reference": "kickoff:q3-meetings#weekly-email",
       "sha256": "266ae75a758fc9221ee6426adceb108e7f3e32a0fd54c7b4ac4eef7d2df6c28a",
       "artifact": "meetings",
-      "seed": "Shannon Byrne Susko, Meeting By Meeting (master deck, pages 357 to 372): Weekly Email, as recorded on the strategy site\u2019s Meetings page.",
+      "seed": "Shannon Byrne Susko, Meeting By Meeting (master deck, pages 357 to 372): Weekly Email, as recorded on the strategy site’s Meetings page.",
       "artwork_sha256": null
     },
     {
