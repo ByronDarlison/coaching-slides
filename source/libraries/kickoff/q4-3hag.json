@@ -64,14 +64,13 @@
     {
       "id": "statement",
       "title": "What will the company be in 3 years?",
-      "support": "Write one sentence that describes the company you will become.",
+      "support": "Write one sentence that describes the company you will become, rather than repeating its financial targets.",
       "art_side": true,
       "artwork": {
         "src": "assets/q4-3hag-focus-statement.svg",
         "alt": "The 3HAG page with block 2, the statement, highlighted. Block 3 reads Differentiators and lists the four from the Activity Fit Map example."
       },
       "body": [
-        "Keep numbers in the targets.",
         "Your core business describes the company today. This describes where it is going."
       ],
       "notes": [

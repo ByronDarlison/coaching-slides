@@ -157,9 +157,8 @@
         "kickoff",
         "day-1"
       ],
-      "support": "Write one sentence that describes the company you will become.",
+      "support": "Write one sentence that describes the company you will become, rather than repeating its financial targets.",
       "body": [
-        "Keep numbers in the targets."
       ],
       "eyebrow": "",
       "artwork": {
