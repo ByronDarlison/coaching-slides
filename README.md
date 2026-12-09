@@ -26,13 +26,24 @@ These decks are designed for Byron's Entrepreneurs' Organization Accelerator acc
 
 ### Metronomics session decks
 
-The [`metronomics`](metronomics/) directory contains the two-day Kick Off, Quarter 1 and Quarter 2 decks, and EOA Meeting 6. They are built from the slide library in [`source`](source/).
+The [`metronomics`](metronomics/) directory contains the planning session decks for the first year, and EOA Meeting 6. They are built from the slide library in [`source`](source/).
+
+| Deck | Length | View |
+| --- | --- | --- |
+| Kick Off | Two days | [metronomics/kickoff](https://byrondarlison.github.io/coaching-slides/metronomics/kickoff/) |
+| Quarter 1 | One day | [metronomics/q1](https://byrondarlison.github.io/coaching-slides/metronomics/q1/) |
+| Quarter 2 | One day | [metronomics/q2](https://byrondarlison.github.io/coaching-slides/metronomics/q2/) |
+| Quarter 3 | One day | [metronomics/q3](https://byrondarlison.github.io/coaching-slides/metronomics/q3/) |
+| Quarter 4 Annual | Two days | [metronomics/q4](https://byrondarlison.github.io/coaching-slides/metronomics/q4/) |
+
+In a deck, the arrow keys move between slides. Press N for the coach notes, F for full screen and S to hide the sidebar.
 
 ### Slide library and build tools
 
 The [`source`](source/) directory holds everything needed to build a deck:
 
 - `libraries/` and `metronomics/library/`: the slides, one file per topic, with their artwork;
+- `libraries/kickoff/generators/`: the scripts that draw the diagrams, one beside each drawing;
 - `playlists/`: each deck as an ordered list of slides;
 - `shared/deck/`: the stage, type, colors and controls every deck uses;
 - `tools/`: the command that builds a deck from a playlist, with its tests; and
@@ -70,7 +81,8 @@ Each playlist in `source/playlists/` is one deck:
 | --- | --- |
 | `kickoff.json` | The two-day Kick Off |
 | `kickoff-day-1.json`, `kickoff-day-2.json` | Each Kick Off day on its own |
-| `q1.json`, `q2.json` | The Quarter 1 and Quarter 2 sessions |
+| `q1.json`, `q2.json`, `q3.json` | The Quarter 1, Quarter 2 and Quarter 3 sessions |
+| `q4.json` | The two-day Quarter 4 Annual |
 | `eoa-meeting-6.json` | EOA Meeting 6 |
 | `mixed-example.json` | A small example that draws on three libraries |
 
@@ -106,7 +118,7 @@ coaching-slides/
 │   ├── owners-outcome-primer/
 │   └── meeting-1/ ... meeting-10/
 ├── metronomics/
-│   └── kickoff/ q1/ q2/ eoa-meeting-6/
+│   └── kickoff/ q1/ q2/ q3/ q4/ eoa-meeting-6/
 ├── source/
 │   ├── libraries/ playlists/ metronomics/
 │   ├── shared/deck/
