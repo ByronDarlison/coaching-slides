@@ -108,7 +108,7 @@
       "notes": [
         "Q3 introduced the CEO’s weekly email. Check whether it is going out.",
         "Rate it the same way as the meetings: 0 below, 1 meets, 2 exceeds expectations.",
-        "Team members send their status to the CEO by Thursday noon."
+        "Team members send their status to the CEO one business day before the email."
       ],
       "headline": "Is the CEO’s weekly email going out?",
       "layout": "comp-story",
