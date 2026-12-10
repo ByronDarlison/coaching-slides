@@ -825,7 +825,7 @@
     },
     {
       "reference": "kickoff:three-year#read-back",
-      "sha256": "d26f88dbc18ce296ef0b88debda9c2a5617757b5fb27969858db8e1adfdea596",
+      "sha256": "98c9269b8a70683335e123c0d545b743f66669f93d21ae717c6cf8f0029cba94",
       "artifact": "three-year",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -1007,7 +1007,7 @@
     },
     {
       "reference": "kickoff:rhythm-teaching#daily-weekly",
-      "sha256": "9ff0395610d3d114a24adf2f8d811c13b230a69bec54fe9231466af0e9395494",
+      "sha256": "a2a06cf324aa44524623006c0c5fe4be3c96469bd0da4dca70f8cd3f57732e02",
       "artifact": "rhythm-teaching",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
