@@ -26,6 +26,17 @@
       "path": "assets/shared/3hag.png",
       "prompt": "Create a polished replacement illustration for a coaching slide. Use case: style-transfer. Image 1 is the overriding CHARACTER STYLE reference: rounded anonymous featureless oval heads, no nose/chin/ears, simple softly curved grey bodies, minimal anatomy, light grey flat fill and clean thin medium-grey contours, no clothing seams, no gender cues. Image 2 is the old illustration: preserve its conceptual scene but REDESIGN it in the simpler character style of Image 1. Elegant restrained editorial line illustration, generous whitespace, pure #FFFFFF background edge to edge. Small flat green #54B570 accents only where meaningful. No 3D, no realism, no texture, no gradients, no frames, no decorative scenery. Wide 16:9 composition, comfortably contained with 8% margins. Scene: one generic figure at left looking down a simple gently rising path toward exactly three milestone flags. First two flags are light grey; the third destination flag is green. Space the milestones distinctly along the path into the distance. Give the figure a natural ready-to-step posture rather than a rigid realistic silhouette. No text.",
       "output": "metronomics/library/assets/3hag.png"
+    },
+    {
+      "key": "session-score-hands",
+      "tool": "Nano Banana (gemini-3.1-flash-image-preview)",
+      "date": "2026-12-12",
+      "references": [
+        "shared/references/character-style-reference.png",
+        "libraries/kickoff/assets/one-phrase-close.jpg"
+      ],
+      "prompt": "Create a polished illustration for a coaching slide. Use case: style-transfer. Image 1 is the overriding CHARACTER STYLE reference: rounded anonymous featureless oval heads, no nose/chin/ears, simple softly curved grey bodies, minimal anatomy, light grey flat fill and clean thin medium-grey contours, no clothing seams, no gender cues. Image 2 is the companion slide's illustration: match its figures, line weight, soft grey ground shadows and spacing so the two slides read as a pair, but REMOVE all speech bubbles. Elegant restrained editorial line illustration, generous whitespace, pure #FFFFFF background edge to edge. No green or other color on any figure or hand; everything is neutral grey. No 3D, no realism, no texture, no gradients, no frames, no text, no numbers, no decorative scenery. Wide 16:9 composition, comfortably contained with 8% margins. Scene: four generic figures stand side by side, facing the viewer, each holding BOTH hands raised high above the head at the same moment, palms facing the viewer, showing a score by the number of fingers extended, counted across both hands, like people voting with their fingers. Fingers must be clearly separated and easy to count. Figure 1 (far left): ten fingers extended, both hands fully open, five and five. Figure 2: six fingers extended, left hand fully open with five fingers, right hand showing only the index finger, the other right-hand fingers folded down. Figure 3: seven fingers extended, left hand fully open with five fingers, right hand showing index and middle finger, the rest folded. Figure 4 (far right): eight fingers extended, left hand fully open with five fingers, right hand showing index, middle and ring finger, the rest folded. Calm, even, honest moment.",
+      "output": "libraries/kickoff/assets/session-score-hands.jpg"
     }
   ]
 }

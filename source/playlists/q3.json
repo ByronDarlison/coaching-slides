@@ -771,6 +771,7 @@
       "id": "kickoff:closing",
       "slides": [
         "one-phrase",
+        "session-score",
         "deck-link"
       ]
     }
