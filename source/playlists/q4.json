@@ -1287,6 +1287,7 @@
     {
       "id": "kickoff:closing",
       "slides": [
+        "session-score",
         "deck-link"
       ]
     }
