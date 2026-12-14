@@ -19,15 +19,15 @@
       "notes": [
         "At a quarterly from Q2 on, all five meetings should be running.",
         "The five: daily huddle, weekly 1:1s, weekly leadership team meeting, monthly town hall and quarterly planning.",
-        "Rate every meeting that is running."
+        "Check each meeting that is running. Ask if it is working. Answer Yes or No. For a No, say what changes."
       ],
       "copy_stack": true,
       "support": "Go down each meeting together, in about 10 minutes.",
       "body": [
-        "Running? Yes or no, with the date.",
-        "Working? Is the time, the length and the agenda right?",
-        "Write what to change, or no change.",
-        "Rate each meeting that is running: 0 below, 1 meets, 2 exceeds expectations."
+        "Running? Yes or No, with the date.",
+        "Is this meeting working: Yes or No?",
+        "For a running meeting, check the time, the length and the agenda.",
+        "For a No, write what changes."
       ]
     }
   ]

@@ -138,11 +138,11 @@
         "support": "In Metronome: open KFFM. Put it on the screen.",
         "notes": [
           "If the KFFM is not in Metronome yet, show the team’s own KFFM from the board. Agree on a date to enter it.",
-          "Each owner colors their own function by where its critical number stands against target. Green is on track, yellow is at risk and red needs attention. Red is a conversation, not a verdict."
+          "Each owner compares their critical number with its Green and Red thresholds. Use Green, Yellow or Red for the function. Use a Red result to start a conversation."
         ],
         "body": [
           "The 3 to 5 key functions are still the right ones.",
-          "Each owner rates their function red, yellow or green, by its critical number.",
+          "Each owner uses Green, Yellow or Red for their function, based on its critical number.",
           "What will it take to turn it green?"
         ],
         "checklist": false,
@@ -927,7 +927,8 @@
         "notes": [
           "At the annual, the 1HAG is closing. Review the whole year first, then the last quarter.",
           "Updating status in Metronome was prep for today. Confirm it is current before you read the numbers. Record any gap.",
-          "Close each priority on two questions: was it done, and did it succeed?",
+          "Review the final metric results as Green, Yellow or Red against their thresholds.",
+          "Close each priority on two questions. Was it done? Did it succeed? Record Yes, No or Not due.",
           "Ask where the estimates were wrong and what the team learned. Use that evidence to set next year’s numbers.",
           "Allow about 40 minutes."
         ]
@@ -1202,7 +1203,7 @@
       "override": {
         "headline": "How are your meetings going?",
         "title": "How are your meetings going?",
-        "support": "In Metronome: open Meetings. Rate each against what you expect of it: 0 below, 1 meets, 2 exceeds.",
+        "support": "In Metronome: open Meetings. Is this meeting working: Yes or No? For a No, say what changes.",
         "panels": [
           {
             "role": "Daily",
@@ -1230,8 +1231,8 @@
           }
         ],
         "notes": [
-          "Allow about 10 minutes. For each meeting ask: is it running, is it working, and what should change?",
-          "Rate each meeting that is running: 0 below, 1 meets, 2 exceeds expectations.",
+          "Allow about 10 minutes. Check which meetings are running.",
+          "Check each meeting that is running. Ask if it is working. Answer Yes or No. For a No, say what changes.",
           "Today is the annual. This check covers the meetings that run between planning sessions.",
           "Daily huddle: good news, then the metrics review. Then each leader says whether their priorities are on track. Then the #1 thing to get done today, stucks, and anything that can’t wait.",
           "Weekly 1:1: good news, metrics and the top 3 priorities for the week. Then feedback both ways and the dynamic part.",

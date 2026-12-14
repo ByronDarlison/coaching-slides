@@ -504,7 +504,7 @@
     },
     {
       "reference": "kickoff:quarterly-status#review",
-      "sha256": "93a4de035e6c8b7e46a1d562e8680f6ee98403a7511ebaceabd50f5051f3c63a",
+      "sha256": "11a8eb661c16392437e271e828f66ef627b1bf2dd41a58c409e71e02b4a41888",
       "artifact": "status-review",
       "seed": "Verified note: qhag, Steps 1 (Shannon).",
       "artwork_sha256": null
@@ -525,7 +525,7 @@
     },
     {
       "reference": "kickoff:q1-functions#numbers",
-      "sha256": "7eff67b6e7f19af34d9e411f36f63aec8729ac7aeb5813bd8a41f142467b01f2",
+      "sha256": "b99f867c3f06a5816fce7a6a978061173eb268417951a2c51cf49667391daf63",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": null
@@ -539,7 +539,7 @@
     },
     {
       "reference": "kickoff:q1-functions#scorecard-intro",
-      "sha256": "7eff67b6e7f19af34d9e411f36f63aec8729ac7aeb5813bd8a41f142467b01f2",
+      "sha256": "b99f867c3f06a5816fce7a6a978061173eb268417951a2c51cf49667391daf63",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": "57a97362b962a7831839ec0565d9e056b05b0135e3c620861a077feeeec5ae47"
@@ -553,21 +553,21 @@
     },
     {
       "reference": "kickoff:quarterly-kffm#map",
-      "sha256": "d5792c1b2346153aae785e2842150ff9c0e46f127c84870c6f97c00f8107e961",
+      "sha256": "9120febdc91638625d0482f0d9d2d968da5fc59c3fdcc518c6032f1500d5db07",
       "artifact": "kffm-review",
       "seed": "Verified note: kffm (Shannon). Byron, 16-Nov-2026: KFFM deep dive.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:kffm#levers",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "686e2c918e5fb87e1de9852a170ee861299a2d19d78fa5d96da443e9ea9fed38"
+      "artwork_sha256": "06107b07aeeba3eb13b7c574997389544ce924bfa5366b2a1200259628ae3424"
     },
     {
       "reference": "kickoff:quarterly-kffm#lever",
-      "sha256": "d5792c1b2346153aae785e2842150ff9c0e46f127c84870c6f97c00f8107e961",
+      "sha256": "9120febdc91638625d0482f0d9d2d968da5fc59c3fdcc518c6032f1500d5db07",
       "artifact": "kffm-review",
       "seed": "Verified note: kffm (Shannon). Byron, 16-Nov-2026: KFFM deep dive.",
       "artwork_sha256": null
@@ -896,7 +896,7 @@
     },
     {
       "reference": "kickoff:q2-meetings#town-hall",
-      "sha256": "369232d901a68580856115fea8188fcecd70ade9173682a99840e72296a78d7c",
+      "sha256": "fb8a0e3910b93b8d7f4b8204e310b4265c97b86a70a0b6478ee790371dd52221",
       "artifact": "meetings",
       "seed": "Byron Darlison, The Eight Meetings That Run Your Company (darlison.com): Monthly Town Hall.",
       "artwork_sha256": null

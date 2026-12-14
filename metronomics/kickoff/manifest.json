@@ -582,59 +582,59 @@
     },
     {
       "reference": "kickoff:kffm#flow-intro",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "dfcc2644f43b4d0e7c4e0436ed4dbb3235bb98e673bf9f24f0a4622910091193"
+      "artwork_sha256": "ffc01a57a1e6687daa2a09ba70cd35a62fac9ef1234ac5417b5f49ee3c417f35"
     },
     {
       "reference": "kickoff:kffm#example-map",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "e9c2a491283f65f76450fbfc6c854e8b92e9f4a1ade20b496d224f566de26eaa"
+      "artwork_sha256": "a2abd22f49d9de8cb4092b0f85eaaa532af253a4ef174e2fb0cc3743035cdc03"
     },
     {
       "reference": "kickoff:kffm#widgets",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "15b09e01dcd609239f0926f5ca6cf29182f8311d0d603af7b32da2f8b4dae073"
+      "artwork_sha256": "a4300d90f95e7ad2dd3a3dcb6c8d55ee0abee1ea091ef35170e8a6275fc7e91f"
     },
     {
       "reference": "kickoff:kffm#status",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "fbdfbf872ae57c1c5b5e539502c2c28b5d442512e93bea2bfe6733a6ade40267"
+      "artwork_sha256": "3d70240a37952b4eae481dde76f90b059c07dc59d952bc9c06c6afb07eebd844"
     },
     {
       "reference": "kickoff:kffm#days-to-cash",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "d6022cee71f565e3a3c0fa6d38afd10541e3880b06f1825b68bd399bd4fd6330"
+      "artwork_sha256": "dd3a33f17e38f091f0b254ed082cda3c1af61e9e757ed7bfb832a06c7ad654de"
     },
     {
       "reference": "kickoff:kffm#draw-map",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:kffm#levers",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "686e2c918e5fb87e1de9852a170ee861299a2d19d78fa5d96da443e9ea9fed38"
+      "artwork_sha256": "06107b07aeeba3eb13b7c574997389544ce924bfa5366b2a1200259628ae3424"
     },
     {
       "reference": "kickoff:kffm#ai-roadmap",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "bf4284610badf64eebe2e4a9cd7d1ad003c6676856a3e05034fa1f4d35462b89"
+      "artwork_sha256": "37736468f2a294c1e7728ce545e4617a93a939708d96777d990db17eb674ef7e"
     },
     {
       "reference": "kickoff:purpose#path-purpose",

@@ -19,8 +19,8 @@
       "copy_stack": true,
       "support": "Put the KFFM on the weekly agenda in Metronome.",
       "body": [
-        "Each owner reports their critical number: green, yellow or red.",
-        "For each red critical number, its owner writes the situation, cause, correction and follow-up."
+        "Each owner reports their critical number: Green, Yellow or Red.",
+        "For each Red critical number, its owner writes the situation, cause, correction and follow-up."
       ],
       "notes": [
         "The KFFM is in Metronome with its metrics, from last quarter’s homework.",

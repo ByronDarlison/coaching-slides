@@ -106,8 +106,8 @@
         "body": [
           "What: one page per function, saying what success looks like.",
           "Why: everyone knows what they own and how we measure it.",
-          "How often: every 90 days, scored 0, 1 or 2.",
-          "Who: the owner, then their team lead. Then they compare.",
+          "How often: every 90 days.",
+          "Who: the owner rates first, then their leader. Then they compare.",
           "In Metronome: open Scorecards."
         ]
       }
@@ -582,13 +582,13 @@
         ],
         "notes": [
           "Give it about 10 minutes, on the board’s Meeting Rhythm Check-In.",
-          "Rate each meeting that is running: 0 below, 1 meets, 2 exceeds expectations.",
+          "Check each meeting that is running. Ask if it is working. Answer Yes or No. For a No, say what changes.",
           "Quarterly Planning is running too: today is the first one the Kick Off booked.",
           "The Monthly Town Hall starts this quarter. Book it before you leave, with its standing agenda, a year ahead.",
           "The daily huddle’s facilitator rotates.",
           "The scoreboard shows last week’s widget forecast, the actual and this week’s forecast."
         ],
-        "support": "In Metronome: open Meetings. Running? Working? What to change? Rate 0 to 2."
+        "support": "In Metronome: open Meetings. Is this meeting working: Yes or No? For a No, say what changes."
       }
     },
     {

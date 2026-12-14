@@ -31,7 +31,7 @@ def arrow(x1,y1,x2,y2,label=None,lx=None,ly=None,a='middle'):
         x0={'middle':lx-w/2,'end':lx-w+11,'start':lx-11}[a]; WL.append((x0,ly-19,w,h,ls,lx,ly,a))
         for i,s in enumerate(ls): t(lx,ly+i*21,s,17,600,B,a)
 def sticky(x,y,w,h,lines):
-    # White with a blue border: yellow is the legend's "At risk" (Byron, 16-Nov-2026).
+    # White with a blue border: Yellow is a metric rating (Byron, 16-Nov-2026).
     o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="white" stroke="{B}" stroke-width="3"/>')
     # centre the block: top of the first line's capitals to the last baseline
     cap=lines[0][1]*0.72; span=(len(lines)-1)*38; b0=y+(h-span-cap)/2+cap
@@ -58,7 +58,7 @@ t(20,ys+36,'Supporting functions',20,700,MUTE,'start')
 for i,(n,k,cn) in enumerate([('Development','y','Releases on time'),('IT','g','System uptime'),('People','r','Days to fill a role')]):
     # 222 wide (was 210): room for the critical number at the levers drawing's larger type (rule 32).
     c,f=ST[k]; x=20+i*236; n0=len(o); o.append(f'<rect x="{x}" y="{ys+56}" width="222" height="96" rx="10" fill="{f}" stroke="{c}" stroke-width="3"/>'); t(x+111,ys+96,n,22,700,B); t(x+111,ys+128,'('+cn+')',18,700,INK); BX.extend(o[n0:])
-for i,(k,l) in enumerate([('g','On track'),('y','At risk'),('r','Needs attention')]):
+for i,(k,l) in enumerate([('g','Green'),('y','Yellow'),('r','Red')]):
     c,f=ST[k]; yy=ys+46+i*30; o.append(f'<rect x="820" y="{yy}" width="24" height="24" rx="4" fill="{f}" stroke="{c}" stroke-width="2"/>'); t(858,yy+19,l,20,600,INK,'start')
 t(832,ys+46+3*30+19,'( )',20,700,INK); t(858,ys+46+3*30+19,'Critical number',20,600,INK,'start')
 n1=len(o); sticky(X2+W_-310,ys+44,310,104,[('Time to cash',24,700),('72 days',28,700)]); TC.extend(o[n1:])
@@ -88,7 +88,7 @@ def callout(title,lines,h):
         if sw: c,f=ST[sw]; r+=f'<rect x="{x0+32}" y="{yy-24}" width="28" height="28" rx="6" fill="{f}" stroke="{c}" stroke-width="2.5"/>'
         r+=f'<text x="{x0+(76 if sw else 32)}" y="{yy}" font-size="27" font-weight="500" fill="{INK}">{l}</text>'
     return r
-st=callout('Rated by the critical number',[('g','On track'),('y','At risk'),('r','Needs attention')],250)
+st=callout('Rated by the critical number',[('g','Green'),('y','Yellow'),('r','Red')],250)
 open(A+'kffm-status.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img">{style}<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="{B}"/></marker></defs><rect width="{W}" height="{H}" fill="white"/>'+''.join(o)+dim+''.join(BX)+st+'</svg>')
 
 dc=callout('Days to cash',[(None,'Add the days each function takes:'),(None,'14 + 21 + 7 + 30 = 72 days'),(None,'from subscription lead to cash.')],250)

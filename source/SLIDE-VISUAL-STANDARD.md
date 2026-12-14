@@ -88,7 +88,7 @@ Learned building the Metronomics Q1 deck (Byron, 16-Nov-2026):
 19. **A reused slide names its subject (Byron, 17-Nov-2026).** A slide moved out of its home section loses the slides that introduced it. Give it a title that names the thing: "Does your BHAG still hold?", not "Is the ambition clear, connected and exciting?". Use a playlist `override`.
 20. **Name every label in a drawing.** A box that holds a priority says "Company priority #1" above it. A finished week says "Complete", never "Done" beside a "Done by" date. One idea keeps one word across every drawing in the deck.
 21. **A path map with more than eight stages uses two rows.** One row of ten shrinks the labels below what a projector shows.
-22. **A new meeting gets its own agenda slide.** Give a newly taught meeting its own agenda slide. The Q3 check rates four existing meetings on one slide.
+22. **A new meeting gets its own agenda slide.** Give a newly taught meeting its own agenda slide. The Q3 check asks whether each of four existing meetings works. Answer Yes or No.
 
 Learned reviewing the Q3 deck (Byron, 23-Nov-2026):
 
