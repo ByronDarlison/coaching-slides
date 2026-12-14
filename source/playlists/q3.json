@@ -148,7 +148,13 @@
           "By this session, each leader's direct reports have a scorecard too. Each leader rates their direct reports against it on the A-Player grid. If any are missing, say so now and agree on a date.",
           "A scorecard is one page for a function. It says what success looks like. It holds a purpose in one sentence and up to 5 functional accountabilities, each starting Owns. It also holds exactly 2 metrics, 6 to 8 key competencies and the company’s Core Values. The 2 metrics are one widget the owner controls and one fiscal metric the role owns.",
           "The company’s Core Values go on every scorecard. If the team has agreed on them, check they are there. If not, they go on once the team agrees on them.",
-          "Leaders review scorecards every 90 days. The scores: 0 below, 1 meets, 2 exceeds. The owner scores first, then their team lead, then they talk about the differences.",
+          "Leaders review scorecards every 90 days.",
+          "The owner rates first, then their leader. Then they discuss the differences.",
+          "Rate each accountability, Core Value and competency Always, Sometimes or Never.",
+          "Rate metrics Green, Yellow or Red using the final results against the Green and Red thresholds.",
+          "Rate priorities Yes, No or Not due.",
+          "Did the previous improvement commitment achieve the intended result? Answer Yes or No.",
+          "The manager reviews all the ratings and decides A, B or C.",
           "Homework: complete the annual reviews on the function scorecards in Metronome."
         ]
       }
@@ -168,11 +174,11 @@
         "support": "In Metronome: open KFFM. Put it on the screen.",
         "notes": [
           "If the KFFM is not in Metronome yet, show the team’s own KFFM from the board. Agree on a date to enter it.",
-          "Each owner colors their own function by where its critical number stands against target. Green is on track, yellow is at risk and red needs attention. Red is a conversation, not a verdict."
+          "Each owner compares their critical number with its Green and Red thresholds. Use Green, Yellow or Red for the function. Use a Red result to start a conversation."
         ],
         "body": [
           "The 3 to 5 key functions are still the right ones.",
-          "Each owner rates their function red, yellow or green, by its critical number.",
+          "Each owner uses Green, Yellow or Red for their function, based on its critical number.",
           "What will it take to turn it green?"
         ]
       }
@@ -211,12 +217,12 @@
           "Make that lever a candidate for a QHAG priority.",
           "Then open Meetings. Add a KFFM item to the weekly leadership meeting.",
           "Each week, look at the flow: where is it stuck?",
-          "For each red critical number, its owner writes the situation, cause, correction and follow-up."
+          "For each Red critical number, its owner writes the situation, cause, correction and follow-up."
         ],
         "notes": [
           "The team picks the lever that moves cash fastest this quarter. Take it into the QHAG as a priority candidate.",
           "New at this session: the KFFM joins the weekly leadership meeting. That is where the team watches the lever it picked.",
-          "The weekly meeting reviews the numbers on the KFFM in Metronome. It does not redraw the KFFM. The KFFM changes at the quarterly.",
+          "The weekly meeting reviews the numbers on the KFFM in Metronome. Use Green, Yellow or Red for each critical number. It does not redraw the KFFM. The KFFM changes at the quarterly.",
           "Homework: review the KFFM in every weekly leadership meeting.",
           "In Metronome, the weekly leadership meeting takes an agenda item of type KFFM. It shows the key functions and their flow inside the meeting. The scoreboard already reviews the numbers. The KFFM item shows the same numbers in flow order. The team sees what a red function is holding up."
         ]
@@ -701,7 +707,7 @@
       "override": {
         "headline": "How are your meetings going?",
         "title": "How are your meetings going?",
-        "support": "In Metronome: open Meetings. Running? Working? What to change? Rate 0 to 2.",
+        "support": "In Metronome: open Meetings. Is this meeting working: Yes or No? For a No, say what changes.",
         "panels": [
           {
             "role": "Daily",
@@ -730,7 +736,7 @@
         ],
         "notes": [
           "Give it about 10 minutes, on the board’s Meeting Rhythm Check-In.",
-          "Rate each meeting that is running: 0 below, 1 meets, 2 exceeds expectations.",
+          "Check each meeting that is running. Ask if it is working. Answer Yes or No. For a No, say what changes.",
           "Quarterly Planning is the fifth meeting. The team is in it now.",
           "Daily huddle: good news, then the metrics review. Then each leader says whether their priorities are on track. Then the #1 thing to get done today, stucks, and anything that can’t wait.",
           "Weekly 1:1: good news, metrics and the top 3 priorities for the week. Then feedback both ways and the dynamic part.",

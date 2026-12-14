@@ -45,13 +45,13 @@
       ],
       "art_full": true,
       "notes": [
-        "Core Values first: how often does this person live every value? The lowest value sets the row. One value never lived puts the person in the bottom row.",
+        "Start with Core Values. Rate each one Always, Sometimes or Never. Use the lowest Core Value rating for the row.",
         "Then performance: where do they stand against their function scorecard?",
-        "Ahead does not mean above target. It means the person meets or exceeds every part of the scorecard."
+        "Use your judgment after you review the whole scorecard. The choices are A (Ahead), B (Behind) and C (Being Carried)."
       ],
       "artwork": {
         "src": "assets/a-player-grid.svg",
-        "alt": "A three by three grid. Core Values run down the side. Most of the time: every Core Value is lived most of the time. Some of the time: the lowest-rated Core Value is lived some of the time. None of the time: at least one Core Value is lived none of the time. Performance Expectations run along the bottom. Being Carried: not meeting most of the scorecard. Behind: meets most of the scorecard. Ahead: meets or exceeds all of the scorecard. The grid is empty."
+        "alt": "A three by three grid. Core Values run down the side from top to bottom: Always, Sometimes, Never. The lowest Core Value rating sets the row. Performance Expectations run along the bottom from left to right: C (Being Carried), B (Behind), A (Ahead). The grid is empty."
       }
     },
     {
@@ -88,7 +88,7 @@
       "notes": [
         "Do not wait for scorecards before the first assessment. Start with the evidence the team has.",
         "Record the date, the teams you assessed and the stage of evidence.",
-        "If most people land on Behind, check the scorecards before you blame the people. Vague scorecards produce B-Players."
+        "If most people land in B (Behind), check the scorecards before you blame the people. Vague scorecards make performance hard to judge."
       ],
       "support": "Say which stage you are at. Then use that evidence."
     },
@@ -132,7 +132,7 @@
       ],
       "artwork": {
         "src": "assets/a-player-placed.svg",
-        "alt": "A three by three grid. Core Values run down the side. Most of the time: every Core Value is lived most of the time. Some of the time: the lowest-rated Core Value is lived some of the time. None of the time: at least one Core Value is lived none of the time. Performance Expectations run along the bottom. Being Carried: not meeting most of the scorecard. Behind: meets most of the scorecard. Ahead: meets or exceeds all of the scorecard. The grid places Jen’s direct reports. Most of the time and Ahead: Maya, Omar and Priya. Most of the time and Behind: Leo. Most of the time and Being Carried: Nora. Some of the time and Ahead: Ravi."
+        "alt": "A three by three grid. Core Values run down the side from top to bottom: Always, Sometimes, Never. The lowest Core Value rating sets the row. Performance Expectations run along the bottom from left to right: C (Being Carried), B (Behind), A (Ahead). The grid places Jen’s direct reports. Always and A (Ahead): Maya, Omar and Priya. Always and B (Behind): Leo. Always and C (Being Carried): Nora. Sometimes and A (Ahead): Ravi."
       }
     },
     {
@@ -148,18 +148,18 @@
       "art_full": true,
       "notes": [
         "Show the zones only after the team has placed everyone. Once they show, nobody moves a note.",
-        "A: most of the time, and Ahead. B: most of the time, and Behind. Every other box is a C.",
+        "Always and Ahead is A. Always and Behind is B. Every other box is C.",
         "In the example, three of six are A-Players. The goal is 90% or more."
       ],
       "artwork": {
         "src": "assets/a-player-zones.svg",
-        "alt": "A three by three grid. Core Values run down the side. Most of the time: every Core Value is lived most of the time. Some of the time: the lowest-rated Core Value is lived some of the time. None of the time: at least one Core Value is lived none of the time. Performance Expectations run along the bottom. Being Carried: not meeting most of the scorecard. Behind: meets most of the scorecard. Ahead: meets or exceeds all of the scorecard. The zones are shown. Most of the time and Ahead is A, with Maya, Omar and Priya. Most of the time and Behind is B, with Leo. The other seven boxes are C, with Nora and Ravi."
+        "alt": "A three by three grid. Core Values run down the side from top to bottom: Always, Sometimes, Never. The lowest Core Value rating sets the row. Performance Expectations run along the bottom from left to right: C (Being Carried), B (Behind), A (Ahead). Always and Ahead is A, with Maya, Omar and Priya. Always and Behind is B, with Leo. The other seven boxes are C, with Nora and Ravi."
       }
     },
     {
       "id": "toxic",
-      "title": "A high performer who breaks a Core Value is still a C.",
-      "headline": "A high performer who breaks a Core Value is still a C.",
+      "title": "Ahead and Sometimes still lands in a C box.",
+      "headline": "Ahead and Sometimes still lands in a C box.",
       "layout": "comp-story",
       "group": "",
       "eyebrow": "",
@@ -168,19 +168,19 @@
       ],
       "art_full": true,
       "notes": [
-        "Ravi delivers, but lives the values only some of the time.",
-        "You cannot coach Core Values. Ask which value this person does not live.",
+        "Ravi delivers, but lives the values only sometimes.",
+        "You cannot coach Core Values. Ask which value Ravi lives only sometimes.",
         "Then ask the hard question: would you lower the bar and give up that value?"
       ],
       "artwork": {
         "src": "assets/a-player-ravi.svg",
-        "alt": "The same grid with the zones shown and everyone dimmed except Ravi. Ravi sits in some of the time and Ahead, a C box. Callout beside Ravi: Still a C. A high performer who breaks a Core Value."
+        "alt": "The same grid with the zones shown and everyone dimmed except Ravi. Ravi sits in Sometimes and Ahead, a C box. Callout beside Ravi: Still a C. Lives the values only sometimes."
       }
     },
     {
       "id": "plans",
-      "title": "Everyone below A gets a plan. Leave a B in place and you become one.",
-      "headline": "Everyone below A gets a plan. Leave a B in place and you become one.",
+      "title": "Everyone below A gets a plan.",
+      "headline": "Everyone below A gets a plan.",
       "layout": "comp-story",
       "group": "",
       "eyebrow": "",
@@ -190,13 +190,13 @@
       "art_full": true,
       "art_fit": true,
       "notes": [
-        "Rank the Bs: B1, B2 and so on. Agree on each one’s path back to A within 90 days.",
+        "Decide which B needs help first. Agree on each one’s path back to A within 90 days.",
         "A C needs a plan right away. Do not wait for the next quarterly.",
         "For a values gap, the decision is about fit. For a performance gap, it is about improving.",
         "Review every plan at the agreed check-ins, and again next quarter.",
         "Homework: each leader makes a plan and takes action on any C-Player.",
-        "A leader with B-Players who stay at B for too long drops to that same level. The leader ends up doing the team’s work, not coaching the team to do it. Moving Bs back to As is not optional.",
-        "A leader scores as the lowest score on their team."
+        "If B-Players stay at B, the leader can end up doing the team’s work. Keep coaching Bs back to A.",
+        "Assess the leader’s own performance using the whole scorecard."
       ],
       "artwork": {
         "src": "assets/a-player-plans.svg",

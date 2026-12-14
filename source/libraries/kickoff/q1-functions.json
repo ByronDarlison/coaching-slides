@@ -68,13 +68,20 @@
       "body": [
         "What: one page per function, saying what success looks like.",
         "Why: everyone knows what they own and how we measure it.",
-        "How often: every 90 days, scored 0, 1 or 2.",
-        "Who: the owner, then their team lead. Then they compare."
+        "How often: every 90 days.",
+        "Who: the owner rates first, then their leader. Then they compare."
       ],
       "notes": [
-        "The scores: 0 below, 1 meets, 2 exceeds. The owner scores first, then their team lead, then they talk about the differences.",
+        "The owner rates first, then their leader. Then they discuss the differences.",
+        "Rate each accountability, Core Value and competency Always, Sometimes or Never.",
+        "Rate metrics Green, Yellow or Red using the final results against the Green and Red thresholds.",
+        "Rate priorities Yes, No or Not due.",
+        "Did the previous improvement commitment achieve the intended result? Answer Yes or No.",
+        "The manager reviews all the ratings and decides A, B or C.",
+        "Give a specific example or the actual result for Sometimes, Never, Yellow, Red or No.",
+        "Use the whole review. Never average the ratings.",
         "A scorecard is not a job description or a list of priorities. It belongs to a function on the Team View. Where that function is on the KFFM, the numbers agree.",
-        "The review is a two-way conversation. The learning is where the two scores differ. At the end, the team member gives their leader feedback.",
+        "The review is a two-way conversation. The learning is where the two ratings differ. At the end, the team member gives their leader feedback.",
         "First time, keep it to the team member and their team lead. Metronome runs the reviews."
       ]
     },

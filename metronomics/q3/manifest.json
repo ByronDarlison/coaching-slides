@@ -532,7 +532,7 @@
     },
     {
       "reference": "kickoff:quarterly-status#review",
-      "sha256": "93a4de035e6c8b7e46a1d562e8680f6ee98403a7511ebaceabd50f5051f3c63a",
+      "sha256": "11a8eb661c16392437e271e828f66ef627b1bf2dd41a58c409e71e02b4a41888",
       "artifact": "status-review",
       "seed": "Verified note: qhag, Steps 1 (Shannon).",
       "artwork_sha256": null
@@ -553,7 +553,7 @@
     },
     {
       "reference": "kickoff:q1-functions#numbers",
-      "sha256": "7eff67b6e7f19af34d9e411f36f63aec8729ac7aeb5813bd8a41f142467b01f2",
+      "sha256": "b99f867c3f06a5816fce7a6a978061173eb268417951a2c51cf49667391daf63",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": null
@@ -567,7 +567,7 @@
     },
     {
       "reference": "kickoff:q1-functions#scorecard-intro",
-      "sha256": "7eff67b6e7f19af34d9e411f36f63aec8729ac7aeb5813bd8a41f142467b01f2",
+      "sha256": "b99f867c3f06a5816fce7a6a978061173eb268417951a2c51cf49667391daf63",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": "57a97362b962a7831839ec0565d9e056b05b0135e3c620861a077feeeec5ae47"
@@ -581,21 +581,21 @@
     },
     {
       "reference": "kickoff:quarterly-kffm#map",
-      "sha256": "d5792c1b2346153aae785e2842150ff9c0e46f127c84870c6f97c00f8107e961",
+      "sha256": "9120febdc91638625d0482f0d9d2d968da5fc59c3fdcc518c6032f1500d5db07",
       "artifact": "kffm-review",
       "seed": "Verified note: kffm (Shannon). Byron, 16-Nov-2026: KFFM deep dive.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:kffm#levers",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "686e2c918e5fb87e1de9852a170ee861299a2d19d78fa5d96da443e9ea9fed38"
+      "artwork_sha256": "06107b07aeeba3eb13b7c574997389544ce924bfa5366b2a1200259628ae3424"
     },
     {
       "reference": "kickoff:q3-kffm#weekly",
-      "sha256": "dd669e1eab5699f980dc37ed708f1ba4c7a7d272bc30dff24ae1bae4bea76e47",
+      "sha256": "87a4aa9269d9443b9c9ea2c28fcd80e7630498b9a3290fb629faecad3c56c151",
       "artifact": "kffm-weekly",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-3 (Quarter 3 checklist) and Road Map Q-3, Metronomics. Byron Darlison, The Eight Meetings That Run Your Company (darlison.com).",
       "artwork_sha256": null
@@ -665,63 +665,63 @@
     },
     {
       "reference": "kickoff:q3-aplayer#objective",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
       "artwork_sha256": "1a5f7ecfcba47de967c7d94576b107d69487ea1e3d22f49aa2456c81ab3b5588"
     },
     {
       "reference": "kickoff:q3-aplayer#grid",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
-      "artwork_sha256": "846cfd9067bcaf7082cd9350a02fc558d16c3fff9849814703ff8fdfe9499149"
+      "artwork_sha256": "6aa5bdda6d8d86cf27ec2f7172516c828673c4fe2240d182ce04dd702251904c"
     },
     {
       "reference": "kickoff:q3-aplayer#evidence",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q3-aplayer#place",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q3-aplayer#placed",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
-      "artwork_sha256": "5bf17613c2d3358b077fc58775dcdd7ed4056df68488b4d173ad579dbf7b2c2d"
+      "artwork_sha256": "56df2b2f488ef0972d975c0a1abc2c4fc180e54c36f7a8af30a86b68a4ac7c6d"
     },
     {
       "reference": "kickoff:q3-aplayer#zones",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
-      "artwork_sha256": "2619d294d71c6be43857551678e472ceffb8b330e037c0ac57660558e372d223"
+      "artwork_sha256": "52ac5b0c75e48a689373a0ed02653a750b86e6677f41ab1948215f27be79ea8d"
     },
     {
       "reference": "kickoff:q3-aplayer#toxic",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
-      "artwork_sha256": "e6d97c132672c68f12d07e20cf45f423ecf8fa6207e791f646c2585744317e64"
+      "artwork_sha256": "c1c821665642a5f109f7acd6c33809f6abcb00f4442706b52dfd671b8a965aa8"
     },
     {
       "reference": "kickoff:q3-aplayer#plans",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
       "artwork_sha256": "5c04ae29445a125c334b63e6d61dc11ffdbae0b7488aef004c46ea6fe99a6822"
     },
     {
       "reference": "kickoff:q3-aplayer#go-deeper",
-      "sha256": "45102ec51d50bc891cbd9365790c82b54c8b3400ac65e046da8961d9ec58c8df",
+      "sha256": "0d8be5ef827f0eb747bc00a714516bdc5a211a921c02615b8880f5f237b5b451",
       "artifact": "a-player-assessment",
       "seed": "Shannon Byrne Susko, HUMAN: Team Assessment (Evolved), the Team Assessment Instructions and ABC Team Assessment, Updated Guidance (November 2025), Metronomics. Byron Darlison, Who On Your Team Is An A-Player? (darlison.com).",
       "artwork_sha256": "cf0bc2069e7771d6d59d02e6fd1bf5263f6cef199d15fe54f2e5056d4da7d6db"

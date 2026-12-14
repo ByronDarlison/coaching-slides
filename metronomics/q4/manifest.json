@@ -689,14 +689,14 @@
     },
     {
       "reference": "kickoff:q4-functions#team-view",
-      "sha256": "60b360eada7ed1690aa816138eee7746b97f6cdeea80cbdfa021a7119848ee9c",
+      "sha256": "0336740c3ed7016e9ebc76034133a710b7d271fe8dbc972a7921786cd15eeac7",
       "artifact": "function-chart",
       "seed": "Byron\u2019s master board, Organizational Function Chart, Q4; Shannon Byrne Susko, 7 Systems One Pager, April 2026.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q4-functions#reviews",
-      "sha256": "60b360eada7ed1690aa816138eee7746b97f6cdeea80cbdfa021a7119848ee9c",
+      "sha256": "0336740c3ed7016e9ebc76034133a710b7d271fe8dbc972a7921786cd15eeac7",
       "artifact": "function-chart",
       "seed": "Byron\u2019s master board, Organizational Function Chart, Q4; Shannon Byrne Susko, 7 Systems One Pager, April 2026.",
       "artwork_sha256": null
@@ -710,17 +710,17 @@
     },
     {
       "reference": "kickoff:quarterly-kffm#map",
-      "sha256": "d5792c1b2346153aae785e2842150ff9c0e46f127c84870c6f97c00f8107e961",
+      "sha256": "9120febdc91638625d0482f0d9d2d968da5fc59c3fdcc518c6032f1500d5db07",
       "artifact": "kffm-review",
       "seed": "Verified note: kffm (Shannon). Byron, 16-Nov-2026: KFFM deep dive.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:kffm#levers",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "686e2c918e5fb87e1de9852a170ee861299a2d19d78fa5d96da443e9ea9fed38"
+      "artwork_sha256": "06107b07aeeba3eb13b7c574997389544ce924bfa5366b2a1200259628ae3424"
     },
     {
       "reference": "kickoff:q4-kffm#weekly-check",
@@ -745,7 +745,7 @@
     },
     {
       "reference": "kickoff:q4-people#plans-check",
-      "sha256": "d22381d6afc979a2914afc91f89f05da994a4200215a724abd863e25e3db69da",
+      "sha256": "bccbb28dd63d38c57a0d4b0492c0be20d996157c1f148f3c04dd49acd3774cde",
       "artifact": "team-assessment",
       "seed": "Shannon Byrne Susko, Circle post Foundation Year: Q-4 and training of 26-Sep-2026; Byron, 24-Nov-2026; facilitation note team-assessment (accountable leader, next check-in, decision date).",
       "artwork_sha256": null
@@ -1074,7 +1074,7 @@
     },
     {
       "reference": "kickoff:quarterly-status#review",
-      "sha256": "93a4de035e6c8b7e46a1d562e8680f6ee98403a7511ebaceabd50f5051f3c63a",
+      "sha256": "11a8eb661c16392437e271e828f66ef627b1bf2dd41a58c409e71e02b4a41888",
       "artifact": "status-review",
       "seed": "Verified note: qhag, Steps 1 (Shannon).",
       "artwork_sha256": null
@@ -1109,14 +1109,14 @@
     },
     {
       "reference": "kickoff:q4-plan#annual-numbers",
-      "sha256": "5eb1ba89ee896ff9c942129cb0dd682c6b2a019b04162ee3a871d0de8d1a1d2b",
+      "sha256": "91142f39cd66ddc28a00cc03ec39e4eee3a6476de8f627648ce496666a1a2504",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q4-plan#annual-first",
-      "sha256": "5eb1ba89ee896ff9c942129cb0dd682c6b2a019b04162ee3a871d0de8d1a1d2b",
+      "sha256": "91142f39cd66ddc28a00cc03ec39e4eee3a6476de8f627648ce496666a1a2504",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
@@ -1207,7 +1207,7 @@
     },
     {
       "reference": "kickoff:q4-plan#email-check",
-      "sha256": "5eb1ba89ee896ff9c942129cb0dd682c6b2a019b04162ee3a871d0de8d1a1d2b",
+      "sha256": "91142f39cd66ddc28a00cc03ec39e4eee3a6476de8f627648ce496666a1a2504",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null
@@ -1221,7 +1221,7 @@
     },
     {
       "reference": "kickoff:q4-plan#individual",
-      "sha256": "5eb1ba89ee896ff9c942129cb0dd682c6b2a019b04162ee3a871d0de8d1a1d2b",
+      "sha256": "91142f39cd66ddc28a00cc03ec39e4eee3a6476de8f627648ce496666a1a2504",
       "artifact": "aligned-priorities",
       "seed": "Shannon Byrne Susko, training of 26-Sep-2026 (individual priorities outside the meeting from the annual); Byron, 30-Sep-2026 (new 1HAG beside the previous one with its results); Byron, 17-Nov-2026 (weekly CEO email).",
       "artwork_sha256": null

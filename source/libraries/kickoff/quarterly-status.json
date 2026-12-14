@@ -19,13 +19,15 @@
       "notes": [
         "Owners lock their statuses in Metronome the day before. If they were not locked, read them as they stand and do not edit them.",
         "Keep it brief. It can take 30 to 45 minutes while a team is learning.",
-        "Use the survey’s lessons and brutal facts. Let the team learn from what went red."
+        "Review the final metric results as Green, Yellow or Red against their thresholds.",
+        "For each priority, check whether the work was done and whether it succeeded. Use Not due if it was not yet due.",
+        "Use the survey’s lessons and brutal facts. Let the team learn from what went Red."
       ],
       "support": "In Metronome: open One Page Plans. Review the 1HAG and last QHAG.",
       "body": [
         "Fiscal numbers: gross revenue, margin and ending cash.",
         "Non-fiscal numbers: widgets and head count.",
-        "Each priority: was it done, and did it succeed?",
+        "Each priority: was it achieved? Yes, No or Not due.",
         "Where was your estimate wrong, and what did you learn?",
         "Bring the brutal facts."
       ],

@@ -111,15 +111,11 @@ write("mars-steps.svg", mars_steps())
 
 
 # ---------------------------------------------------------------- A-Player Team Assessment
-# Axis labels and explanations are the master board's "A-Player Team Assessment" area
-# (Shannon's ABC Team Assessment, Updated Guidance, November 2025). "Being Carried": Byron, 17-Nov-2026.
-# Row descriptions: Byron, 25-Nov-2026. One value never lived puts a person in the bottom row.
-VALUE_ROWS = [("Most of the time", ["Every Core Value", "is lived most", "of the time."]),
-              ("Some of the time", ["The lowest-rated", "Core Value is lived", "some of the time."]),
-              ("None of the time", ["At least one", "Core Value is lived", "none of the time."])]
-PERF_COLS = [("Being Carried", ["Not meeting most", "of the scorecard"]),
-             ("Behind", ["Meets most", "of the scorecard"]),
-             ("Ahead", ["Meets or exceeds all", "of the scorecard"])]
+# Axis labels follow Byron's rating standard. The lowest Core Value rating sets the row.
+VALUE_ROWS = [("Always", ["Every Core Value", "is rated Always."]),
+              ("Sometimes", ["The lowest Core Value", "is rated Sometimes."]),
+              ("Never", ["At least one Core Value", "is rated Never."])]
+PERF_COLS = ["C (Being Carried)", "B (Behind)", "A (Ahead)"]
 # person: (row, col, slot)
 TEAM = {"Maya": (0, 2, 0), "Omar": (0, 2, 1), "Priya": (0, 2, 2), "Leo": (0, 1, 0), "Ravi": (1, 2, 0), "Nora": (0, 0, 0)}
 GX, GY, CW, CH = 312, 60, 368, 142
@@ -153,10 +149,9 @@ def grid(people=False, zones=False, dim=None, note=None):
             o.append(f'<rect x="{x}" y="{y}" width="{CW}" height="{CH}" fill="{fill}" stroke="{stroke}" stroke-width="3"/>')
             if zones:
                 o.append(t(x + CW - 20, y + 40, z, 36, 700, G if z == "A" else "#8a7a12" if z == "B" else ORANGE, "end"))
-    for c, (name, hint) in enumerate(PERF_COLS):
+    for c, name in enumerate(PERF_COLS):
         x, y = cell_xy(3, c)
         o.append(t(x + CW / 2, y + 40, name, 28, 700, INK))
-        o.append(lines(x + CW / 2, y + 72, hint, 23, 27, 500, MUTE))
     o.append(t(GX + 1.5 * CW, GY + 3 * CH + 150, "Performance Expectations", 30, 700, B))
     if people:
         for name, (r, c, slot) in TEAM.items():
@@ -178,7 +173,7 @@ write("a-player-grid.svg", grid())
 write("a-player-placed.svg", grid(people=True))
 write("a-player-zones.svg", grid(people=True, zones=True))
 write("a-player-ravi.svg", grid(people=True, zones=True, dim={"Ravi"}, note=(
-    GX + CW + 8, GY + CH + 6, CW - 34, "Still a C", ["A high performer who", "breaks a Core Value."], (GX + 2 * CW + 14, GY + CH + 88))))
+    GX + CW + 8, GY + CH + 6, CW - 34, "Still a C", ["Lives the values", "only sometimes."], (GX + 2 * CW + 14, GY + CH + 88))))
 
 PLANS = [("Leo", "B", ["Close the gap to Ahead", "on the scorecard."], "Jen", "Weekly 1:1", "Within 90 days"),
          ("Ravi", "C", ["Name the value and the behavior.", "Decide: does Ravi fit?"], "Jen", "Weekly 1:1", "Within 30 days"),
