@@ -1,0 +1,380 @@
+[
+  {
+    "tool": "mypy",
+    "file": "scripts/audit-decks.py",
+    "code": "attr-defined",
+    "count": 2,
+    "reason": "Module has no attribute \"BASE_DIR\". Module has no attribute \"MONTHLY_DIR\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "scripts/slide-test.py",
+    "code": "var-annotated",
+    "count": 2,
+    "reason": "Need type annotation for \"oks\" (hint: \"oks: list[<type>] = ...\"). Need type annotation for \"issues\" (hint: \"issues: list[<type>] = ...\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "scripts/test_slide_parser.py",
+    "code": "arg-type",
+    "count": 1,
+    "reason": "Argument 1 to \"module_from_spec\" has incompatible type \"ModuleSpec | None\"; expected \"ModuleSpec\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "scripts/test_slide_parser.py",
+    "code": "union-attr",
+    "count": 2,
+    "reason": "Item \"None\" of \"ModuleSpec | None\" has no attribute \"loader\". Item \"None\" of \"Loader | Any | None\" has no attribute \"exec_module\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "assignment",
+    "count": 8,
+    "reason": "Incompatible types in assignment (expression has type \"int\", variable has type \"str\") (4 occurrences). Incompatible types in assignment (expression has type \"float | None\", variable has type \"float\"). Incompatible types in assignment (expression has type \"str\", variable has type \"int\"). Incompatible types in assignment (expression has type \"int | str\", variable has type \"str\"). Incompatible types in assignment (expression has type \"Path\", variable has type \"str\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "attr-defined",
+    "count": 2,
+    "reason": "\"str\" has no attribute \"read_text\". \"str\" has no attribute \"write_text\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "call-overload",
+    "count": 3,
+    "reason": "No overload variant of \"__getitem__\" of \"list\" matches argument type \"str\" (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "index",
+    "count": 2,
+    "reason": "Invalid index type \"str\" for \"dict[int, float]\"; expected type \"int\" (2 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "operator",
+    "count": 2,
+    "reason": "Unsupported operand types for - (\"str\" and \"int\"). Unsupported operand types for + (\"str\" and \"int\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "union-attr",
+    "count": 3,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\" (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "code": "var-annotated",
+    "count": 5,
+    "reason": "Need type annotation for \"o\" (hint: \"o: list[<type>] = ...\"). Need type annotation for \"WL\" (hint: \"WL: list[<type>] = ...\"). Need type annotation for \"AR\" (hint: \"AR: list[<type>] = ...\"). Need type annotation for \"DY\" (hint: \"DY: list[<type>] = ...\"). Need type annotation for \"BXG\" (hint: \"BXG: list[<type>] = ...\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/kickoff/drawings/qhag_crops.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/q3/drawings/q3_drawings.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/artwork/trim_picture_margins.py",
+    "code": "assignment",
+    "count": 2,
+    "reason": "Incompatible types in assignment (expression has type \"float\", variable has type \"int\") (2 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/attribution_sheet_example.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/hag_ladder.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/hag_ladder_focus.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q3_path_map.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "arg-type",
+    "count": 1,
+    "reason": "Argument 1 to \"len\" has incompatible type \"object\"; expected \"Sized\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "assignment",
+    "count": 1,
+    "reason": "Incompatible types in assignment (expression has type \"list[str]\", variable has type \"str\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "attr-defined",
+    "count": 2,
+    "reason": "\"object\" has no attribute \"items\". \"object\" has no attribute \"__iter__\"; maybe \"__dir__\" or \"__str__\"? (not iterable).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "has-type",
+    "count": 3,
+    "reason": "Cannot determine type of \"sc\". Cannot determine type of \"sr\". Cannot determine type of \"sfan\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "index",
+    "count": 1,
+    "reason": "Value of type \"object\" is not indexable.",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "misc",
+    "count": 1,
+    "reason": "\"object\" object is not iterable.",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "code": "operator",
+    "count": 1,
+    "reason": "Unsupported operand types for * (\"object\" and \"float\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_common.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_hedgehog.py",
+    "code": "var-annotated",
+    "count": 1,
+    "reason": "Need type annotation for \"REGIONS\" (hint: \"REGIONS: dict[<type>, <type>] = ...\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_swim_lanes.py",
+    "code": "arg-type",
+    "count": 1,
+    "reason": "Argument 1 to \"append\" of \"list\" has incompatible type \"tuple[str, int, int, float]\"; expected \"tuple[str, int, int, int]\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/libraries/kickoff/generators/q4_swim_lanes.py",
+    "code": "assignment",
+    "count": 3,
+    "reason": "Incompatible types in assignment (expression has type \"dict[int, list[str]]\", variable has type \"list[str]\"). Incompatible types in assignment (expression has type \"float\", variable has type \"int\"). Incompatible types in assignment (expression has type \"dict[int, str]\", variable has type \"list[str]\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/compile_deck.py",
+    "code": "arg-type",
+    "count": 1,
+    "reason": "Argument 1 to \"join\" of \"str\" has incompatible type \"list[Any] | list[Any | None]\"; expected \"Iterable[str]\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/compile_deck.py",
+    "code": "union-attr",
+    "count": 2,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\" (2 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/compile_deck.py",
+    "code": "var-annotated",
+    "count": 1,
+    "reason": "Need type annotation for \"cells\" (hint: \"cells: list[<type>] = ...\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/qr_svg.py",
+    "code": "arg-type",
+    "count": 3,
+    "reason": "Argument 1 to \"_rs_divisor\" has incompatible type \"int | None\"; expected \"int\". Argument 1 to \"range\" has incompatible type \"int | None\"; expected \"SupportsIndex\". Argument 2 to \"insert\" of \"list\" has incompatible type \"None\"; expected \"int\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/qr_svg.py",
+    "code": "operator",
+    "count": 7,
+    "reason": "Unsupported operand types for * (\"int\" and \"None\"). Unsupported operand types for * (\"None\" and \"int\"). Unsupported left operand type for * (\"None\"). Unsupported operand types for - (\"None\" and \"int\"). Unsupported operand types for % (\"int\" and \"None\"). Unsupported operand types for // (\"int\" and \"None\"). Unsupported operand types for - (\"int\" and \"None\").",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/qr_svg.py",
+    "code": "union-attr",
+    "count": 1,
+    "reason": "Item \"None\" of \"_Grid | None\" has no attribute \"mod\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/test_compile_deck.py",
+    "code": "arg-type",
+    "count": 2,
+    "reason": "Argument 1 to \"update\" of \"MutableMapping\" has incompatible type \"dict[str, object]\"; expected \"SupportsKeysAndGetItem[str, Sequence[Collection[str]]]\". Argument 3 to \"_library\" has incompatible type \"dict[str, bytes]\"; expected \"dict[str, bytes | str]\".",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "mypy",
+    "file": "source/tools/test_compile_deck.py",
+    "code": "union-attr",
+    "count": 5,
+    "reason": "Item \"None\" of \"Match[str] | None\" has no attribute \"group\" (5 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "source/shared/deck/shell.js",
+    "code": "TS2322",
+    "count": 3,
+    "reason": "Type 'Timeout' is not assignable to type 'number' (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "source/shared/deck/shell.js",
+    "code": "TS2339",
+    "count": 11,
+    "reason": "Property 'dataset' does not exist on type 'Element' (7 occurrences). Property 'closest' does not exist on type 'EventTarget' (3 occurrences). Property 'blur' does not exist on type 'Element'.",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "tests/visual/visual-regression.js",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'style' does not exist on type 'Element' (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  }
+]

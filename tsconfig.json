@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "target": "es2023",
+    "lib": [
+      "es2023",
+      "dom"
+    ]
+  },
+  "include": [
+    "**/*.js",
+    "**/*.mjs",
+    "**/*.cjs",
+    "**/*.ts"
+  ],
+  "exclude": [
+    "**/node_modules/",
+    "delivered/eoa-meeting-6/2026-12-01/shell.js",
+    "delivered/kickoff/2026-11-17-ko/shell.js",
+    "delivered/kickoff/2026-11-30-sd/shell.js",
+    "eoa/meeting-4/shell.js",
+    "eoa/meeting-5/shell.js",
+    "metronomics/eoa-meeting-6/shell.js",
+    "metronomics/kickoff/shell.js",
+    "metronomics/q1/shell.js",
+    "metronomics/q2/shell.js",
+    "metronomics/q3/shell.js",
+    "metronomics/q4/shell.js",
+    "shared/shell/shell.js"
+  ]
+}
