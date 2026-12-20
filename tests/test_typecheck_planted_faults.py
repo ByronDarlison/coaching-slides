@@ -34,15 +34,15 @@ def typecheck_copy(tmp_path):
     # Other test runs may skip the proof when the type checkers are unavailable.
     missing = []
     if not (ROOT / "node_modules" / ".bin" / "tsc").is_file():
-        missing.append("TypeScript (run npm ci)")
+        missing.append("TypeScript (install the pinned workflow dependencies)")
     if not shutil.which("mypy"):
         missing.append("mypy")
-    if not (ROOT / "tests/visual/node_modules/playwright").is_dir():
-        missing.append("visual test dependencies (run npm ci --prefix tests/visual)")
     if (ROOT / "lint/package-lock.json").is_file() and not (
         ROOT / "lint/node_modules/@eslint/js"
     ).is_dir():
         missing.append("lint configuration dependencies (run npm ci --prefix lint)")
+    if not (ROOT / "tests/visual/node_modules/playwright").is_dir():
+        missing.append("visual test dependencies (run npm ci --prefix tests/visual)")
     if missing:
         message = f"Type-check proof requires {', '.join(missing)}"
         if os.environ.get("TYPECHECK_PROOF_REQUIRED") == "1":
@@ -61,14 +61,14 @@ def typecheck_copy(tmp_path):
         ROOT / "node_modules", target_is_directory=True
     )
 
-    (tmp_path / "tests/visual/node_modules").symlink_to(
-        ROOT / "tests/visual/node_modules", target_is_directory=True
-    )
-
     if (ROOT / "lint/node_modules").is_dir():
         (tmp_path / "lint/node_modules").symlink_to(
             ROOT / "lint/node_modules", target_is_directory=True
         )
+
+    (tmp_path / "tests/visual/node_modules").symlink_to(
+        ROOT / "tests/visual/node_modules", target_is_directory=True
+    )
 
     # Use a new index and object store; neither the real worktree nor its index
     # is changed. Clearing Git routing variables also isolates linked worktrees.
@@ -130,6 +130,12 @@ def test_clean_copy_passes(typecheck_copy):
             "function identity(value) { return value; }\nidentity(1, 2);\n",
             "Unbaselined error: tsc typecheck-probe.mjs TS2554",
         ),
+        (
+            "tsc-tsx-type",
+            "typecheck-probe.tsx",
+            'const value: number = "wrong";\nexport { value };\n',
+            "Unbaselined error: tsc typecheck-probe.tsx TS2322",
+        ),
     ],
 )
 def test_planted_fault_fails(typecheck_copy, case, filename, source, expected):
@@ -145,7 +151,8 @@ def test_planted_fault_fails(typecheck_copy, case, filename, source, expected):
 
 
 @pytest.mark.parametrize(
-    "case", ["expired", "stale", "late-expiry", "invalid-issue", "duplicate"]
+    "case",
+    ["expired", "stale", "late-expiry", "invalid-issue", "foreign-issue", "duplicate"],
 )
 def test_baseline_fault_fails(typecheck_copy, case):
     root, env = typecheck_copy
@@ -185,6 +192,8 @@ def test_baseline_fault_fails(typecheck_copy, case):
             entry["expires"] = "2027-04-01"
         elif case == "invalid-issue":
             entry["issue"] = "follow up later"
+        elif case == "foreign-issue":
+            entry["issue"] = "ByronDarlison/software-engine#774"
         else:
             entries.append(entry.copy())
         expected = "Invalid or duplicate baseline entry:"

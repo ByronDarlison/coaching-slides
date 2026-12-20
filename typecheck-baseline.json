@@ -352,6 +352,33 @@
   },
   {
     "tool": "tsc",
+    "file": "eoa/meeting-4/shell.js",
+    "code": "TS2339",
+    "count": 6,
+    "reason": "Property 'closest' does not exist on type 'EventTarget' (3 occurrences). Property 'dataset' does not exist on type 'Element' (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "eoa/meeting-5/shell.js",
+    "code": "TS2339",
+    "count": 6,
+    "reason": "Property 'closest' does not exist on type 'EventTarget' (3 occurrences). Property 'dataset' does not exist on type 'Element' (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "shared/shell/shell.js",
+    "code": "TS2339",
+    "count": 5,
+    "reason": "Property 'closest' does not exist on type 'EventTarget' (2 occurrences). Property 'dataset' does not exist on type 'Element' (3 occurrences).",
+    "issue": "ByronDarlison/coaching-slides#112",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
     "file": "source/shared/deck/shell.js",
     "code": "TS2322",
     "count": 3,

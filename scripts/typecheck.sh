@@ -54,27 +54,21 @@ def tracked_sources():
         if "node_modules" in Path(filename).parts:
             continue  # Installed or vendored Node dependencies.
         if filename in {
-            # Frozen delivery copies.
-            "delivered/eoa-meeting-6/2026-12-01/shell.js",
-            "delivered/kickoff/2026-11-17-ko/shell.js",
-            "delivered/kickoff/2026-11-30-sd/shell.js",
-            # Copied and published presentation shells.
-            "eoa/meeting-4/shell.js",
-            "eoa/meeting-5/shell.js",
-            "metronomics/eoa-meeting-6/shell.js",
-            "metronomics/kickoff/shell.js",
-            "metronomics/q1/shell.js",
-            "metronomics/q2/shell.js",
-            "metronomics/q3/shell.js",
-            "metronomics/q4/shell.js",
-            # Earlier vendored copy (see shared/shell/README.md).
-            "shared/shell/shell.js",
+            "delivered/eoa-meeting-6/2026-12-01/shell.js",  # Frozen delivery copy.
+            "delivered/kickoff/2026-11-17-ko/shell.js",  # Frozen delivery copy.
+            "delivered/kickoff/2026-11-30-sd/shell.js",  # Frozen delivery copy.
+            "metronomics/eoa-meeting-6/shell.js",  # Byte-identical to the frozen 2026-12-01 delivery copy.
+            "metronomics/kickoff/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
+            "metronomics/q1/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
+            "metronomics/q2/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
+            "metronomics/q3/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
+            "metronomics/q4/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
         }:
             continue
         path = Path(filename)
         if path.suffix in {".py", ".pyi"}:
             python.append(filename)
-        elif path.suffix in {".js", ".mjs", ".cjs", ".ts"}:
+        elif path.suffix in {".js", ".mjs", ".cjs", ".ts", ".tsx"}:
             javascript.append(filename)
     return python, javascript
 
@@ -233,7 +227,7 @@ def reconcile_baseline(python, javascript):
             or count <= 0
             or not entry["reason"].strip()
             or not re.fullmatch(
-                r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+#[1-9]\d*", entry["issue"]
+                r"ByronDarlison/coaching-slides#[1-9]\d*", entry["issue"]
             )
             or expiry.isoformat() != entry["expires"]
             or expiry > date(2027, 3, 31)

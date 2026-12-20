@@ -20,21 +20,19 @@
     "**/*.js",
     "**/*.mjs",
     "**/*.cjs",
-    "**/*.ts"
+    "**/*.ts",
+    "**/*.tsx"
   ],
   "exclude": [
     "**/node_modules/",
     "delivered/eoa-meeting-6/2026-12-01/shell.js",
     "delivered/kickoff/2026-11-17-ko/shell.js",
     "delivered/kickoff/2026-11-30-sd/shell.js",
-    "eoa/meeting-4/shell.js",
-    "eoa/meeting-5/shell.js",
     "metronomics/eoa-meeting-6/shell.js",
     "metronomics/kickoff/shell.js",
     "metronomics/q1/shell.js",
     "metronomics/q2/shell.js",
     "metronomics/q3/shell.js",
-    "metronomics/q4/shell.js",
-    "shared/shell/shell.js"
+    "metronomics/q4/shell.js"
   ]
 }
