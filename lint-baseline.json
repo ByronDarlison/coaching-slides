@@ -1,0 +1,1424 @@
+[
+  {
+    "tool": "eslint",
+    "file": "delivered/eoa-meeting-6/2026-12-01/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "delivered/kickoff/2026-11-17-ko/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "delivered/kickoff/2026-11-30-sd/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "eoa/meeting-4/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "eoa/meeting-5/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "metronomics/eoa-meeting-6/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "metronomics/kickoff/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "metronomics/q1/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "metronomics/q2/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "metronomics/q3/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "metronomics/q4/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "shared/shell/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "source/shared/deck/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "delivered/eoa-meeting-6/2026-12-01/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "delivered/kickoff/2026-11-17-ko/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "delivered/kickoff/2026-11-30-sd/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "eoa/meeting-4/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "eoa/meeting-5/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/eoa-meeting-6/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/kickoff/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/q1/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/q2/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/q3/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/q4/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "shared/shell/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "source/shared/deck/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "source/tools/test_shell.cjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "tests/visual/visual-regression.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_new_slideshows.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_new_slideshows.py",
+    "rule": "F401",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_new_slideshows.py",
+    "rule": "F841",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_slideshows.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_slideshows.py",
+    "rule": "F541",
+    "count": 6,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_slideshows.py",
+    "rule": "F841",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "build_slideshows.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/article-shipped.py",
+    "rule": "PLW1510",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/audit-decks.py",
+    "rule": "BLE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/audit-decks.py",
+    "rule": "F401",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/audit-decks.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/eoa-sync-shared.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/eoa-sync-shared.py",
+    "rule": "RUF059",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/eoa_shared_slides.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/eoa_shared_slides.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/slide-test.py",
+    "rule": "BLE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/slide-test.py",
+    "rule": "ISC004",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/test_slide_parser.py",
+    "rule": "F541",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "scripts/test_slide_parser.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "rule": "PIE808",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "rule": "RUF059",
+    "count": 4,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "rule": "SIM115",
+    "count": 10,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/kickoff/drawings/qhag_crops.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "rule": "I001",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "rule": "PIE810",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "rule": "RUF059",
+    "count": 3,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "rule": "RUF100",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "rule": "I001",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "rule": "RUF059",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "rule": "RUF100",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q3/drawings/q3_drawings.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q3/drawings/q3_drawings.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q3/drawings/q3_drawings.py",
+    "rule": "I001",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/q3/drawings/q3_drawings.py",
+    "rule": "RUF100",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/artwork/trim_picture_margins.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/attribution_sheet_example.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/attribution_sheet_example.py",
+    "rule": "FURB167",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/attribution_sheet_example.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder_focus.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder_focus.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder_focus.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/hag_ladder_focus.py",
+    "rule": "ISC004",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q3_path_map.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q3_path_map.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q3_path_map.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_3hag_focus.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_3hag_focus.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "rule": "C408",
+    "count": 2,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_attribution_line.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_attribution_line.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_attribution_template.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_common.py",
+    "rule": "FURB167",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_common.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_five_dysfunctions.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_five_dysfunctions.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_forecast_check.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_forecast_check.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_golden_circle.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_golden_circle.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_hedgehog.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_hedgehog.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_painted_picture.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_painted_picture.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_path_map.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_path_map.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_sticky.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_sticky.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_swim_lanes.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_swim_lanes.py",
+    "rule": "F401",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/libraries/kickoff/generators/q4_swim_lanes.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/shared/check-shell.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/check_drawings.py",
+    "rule": "PLW1510",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/compile_deck.py",
+    "rule": "FURB167",
+    "count": 3,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/compile_deck.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/compile_deck.py",
+    "rule": "UP031",
+    "count": 10,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/qr_svg.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/refresh_standard_preview.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/refresh_standard_preview.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/test_compile_deck.py",
+    "rule": "EXE001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/test_compile_deck.py",
+    "rule": "FURB167",
+    "count": 4,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/test_compile_deck.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/test_compile_deck.py",
+    "rule": "RUF100",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff",
+    "file": "source/tools/test_playlists.py",
+    "rule": "I001",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "build_new_slideshows.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "build_slideshows.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "scripts/article-shipped.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "scripts/audit-decks.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "scripts/eoa-sync-shared.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "scripts/eoa_shared_slides.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "scripts/slide-test.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "scripts/test_slide_parser.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/artwork/kickoff/drawings/kffm_drawings.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/artwork/kickoff/drawings/qhag_crops.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/artwork/q1/drawings/q1_drawings.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/artwork/q2/drawings/q2_drawings.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/artwork/q3/drawings/q3_drawings.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/artwork/trim_picture_margins.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/attribution_sheet_example.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/hag_ladder.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/hag_ladder_focus.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q3_path_map.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_3hag_focus.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_activity_fit_map.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_attribution_line.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_attribution_template.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_common.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_five_dysfunctions.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_forecast_check.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_golden_circle.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_hedgehog.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_painted_picture.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_path_map.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_sticky.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/libraries/kickoff/generators/q4_swim_lanes.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/shared/check-shell.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/tools/check_drawings.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/tools/compile_deck.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/tools/qr_svg.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/tools/refresh_standard_preview.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/tools/test_compile_deck.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "ruff-format",
+    "file": "source/tools/test_playlists.py",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  }
+]

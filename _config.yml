@@ -1,0 +1,15 @@
+# Keep the development-only lint files out of the GitHub Pages output.
+# Preserve the default Jekyll 3 exclusions when adding these entries.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - lint
+  - lint-baseline.json
+  - ruff.toml
+  - scripts/lint.sh
+  - tests/test_lint_planted_faults.py
