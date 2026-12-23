@@ -106,8 +106,8 @@
         "body": [
           "What: one page per function, saying what success looks like.",
           "Why: everyone knows what they own and how we measure it.",
-          "How often: every 90 days, scored 0, 1 or 2.",
-          "Who: the owner, then their team lead. Then they compare.",
+          "How often: every 90 days.",
+          "Who: the owner rates first, then their leader. Then they compare.",
           "In Metronome: open Scorecards."
         ]
       }
@@ -291,7 +291,22 @@
         "artwork": null,
         "art_side": false,
         "art_narrow": false,
-        "copy_stack": true
+        "copy_stack": true,
+        "body": [
+          "Every number and priority has one owner with capacity.",
+          "Each priority builds a 3HAG capability or moves a KFFM lever.",
+          "Each measure has a target and an achieved-by date.",
+          "Each priority moves its number enough, and soon enough to see.",
+          "The targets keep you on track for the 3HAG.",
+          "The widgets support the revenue, and head count is set."
+        ],
+        "notes": [
+          "Read the 1HAG aloud, top to bottom, then run the six checks.",
+          "Point at each priority. Ask what it builds or which lever it moves, and which critical number will show it worked. If none, question the priority.",
+          "Measure success by a critical number where possible.",
+          "Anything that fails goes on the homework list with an owner.",
+          "At a quarterly, the status review already showed where the 1HAG stands. Test it against what the Market Map showed. Change only what fails or is no longer true."
+        ]
       }
     },
     {
@@ -326,15 +341,15 @@
       "override": {
         "panels": [
           {
-            "role": "Builds",
-            "heading": "What does it build or move?",
-            "support": "It advances a 1HAG priority, or moves a KFFM lever that brings cash in faster.",
+            "role": "Reason",
+            "heading": "Why does this work matter now?",
+            "support": "Name the link to the plan, a KFFM lever or another agreed reason.",
             "mark": "structure"
           },
           {
             "role": "Impact",
-            "heading": "How much will it move a critical number?",
-            "support": "Name the number and the target. If it barely moves, think twice.",
+            "heading": "What result would show it worked?",
+            "support": "Name the measure and target. Use a critical number when it fits.",
             "mark": "structure"
           },
           {
@@ -361,6 +376,15 @@
             "support": "Think through the second-order consequences.",
             "mark": "action"
           }
+        ],
+        "notes": [
+          "Ask these six questions of every candidate. Keep the few that contribute most: ideally 3, up to 5. A routine task list is not a set of company priorities.",
+          "Builds: fix the cause, not the symptom. An annual priority builds a 3HAG capability or moves a KFFM lever. A quarterly priority names why it matters this quarter.",
+          "Impact and speed are the two warning signs. If the impact is small or will take a long time to show, think twice. There can be good reasons to go ahead anyway, but weigh both every time.",
+          "Owner: can one person be accountable? Do they have the time, given what they already carry? Do they have the skills, or the support, to succeed? If no one fits, the priority is not ready, or the first step is to find the owner.",
+          "Risk: ask how badly we could mess this up.",
+          "Once chosen, ask an owner to claim each priority aloud. Agree on the done-by date, the measure and the achieved-by date. If two priorities compete for the same people or cash, agree on which one wins. The next slide shows why done and success are different dates.",
+          "Hover over “KFFM lever” to show the six levers."
         ]
       }
     },
@@ -368,19 +392,60 @@
       "id": "kickoff:priorities",
       "slides": [
         "worked-priority"
-      ]
+      ],
+      "override": {
+        "artwork": {
+          "src": "assets/priority-done-vs-success-baseline.svg",
+          "alt": "Annual priority #2: hire and ramp 2 account executives. Owner Andrew. It builds a sales team that adds new MRR every month and moves the Sales critical number, new MRR. Done by September 30, 2027: both hired, trained and selling. Success achieved by December 31, 2027: new MRR at or above $25K a month. The priority closes on the achieved-by date, not the done date."
+        },
+        "notes": [
+          "The owner commits to the done date. The achieved-by date is when the number must have moved.",
+          "Hiring is done when the people are selling. It succeeds when new MRR moves.",
+          "If the number has not moved by then, find out why and fix the cause."
+        ]
+      }
     },
     {
       "id": "kickoff:quarterly",
       "slides": [
         "quarter-first"
-      ]
+      ],
+      "override": {
+        "body": [
+          "List the work that matters this quarter and why. Test each with the six questions, then rank.",
+          "Agree on one owner and the done-by date. Success and its achieved-by date are optional."
+        ],
+        "notes": [
+          "Every leader lists what must get done this quarter and why, then shares.",
+          "Ask the team to name each priority’s Connection. It can be a 1HAG priority, a 3HAG capability or differentiator, a KFFM lever, or another agreed reason the work matters this quarter.",
+          "At a quarterly, add the worries and opportunities circled on the Market Map to the candidates.",
+          "Run the six questions from the “Pick the priorities that contribute most to success” slide on each candidate. Hover over “six questions” to show them. In a 90-day window, “How soon will we see it?” counts for more.",
+          "The team ranks the survivors together. At least 80 percent agreement supports 100 percent commitment.",
+          "Challenge vague aspirations and repeated revenue targets. Ask which specific work will produce the result.",
+          "Invite debate and explore disagreement. Do not let the CEO answer for everyone. Ask holdouts what the team may have missed. Seek full commitment after discussion.",
+          "Ask an owner to claim the #1 priority aloud. Check they have the capacity and skills. Name one accountable leader. If only the CEO can own it, name the leadership gap first.",
+          "Agree on the done-by date. Success and its achieved-by date are optional."
+        ]
+      }
     },
     {
       "id": "kickoff:quarterly",
       "slides": [
         "quarter-rest"
-      ]
+      ],
+      "override": {
+        "body": [
+          "Name why each priority matters this quarter. Give it one owner and a done-by date. Success and its achieved-by date are optional."
+        ],
+        "notes": [
+          "List last quarter’s open priorities first. Keep them until the work is done and, if Success was recorded, until its number moves.",
+          "Take the next candidates in rank order from the same list.",
+          "Discuss disagreement, tradeoffs, dependencies and capacity. Agree on the rank together.",
+          "An owner claims the priority aloud. Agree on the done-by date. Success and its achieved-by date are optional.",
+          "Finish the work this quarter. If the team records Success, its achieved-by date can fall after the quarter ends. Keep it open until that number moves.",
+          "Repeat for priorities 2 to 5 in order. Five is a ceiling. Stop when the list covers the critical work."
+        ]
+      }
     },
     {
       "id": "kickoff:quarterly",
@@ -392,7 +457,21 @@
         "artwork": null,
         "art_side": false,
         "art_narrow": false,
-        "copy_stack": true
+        "copy_stack": true,
+        "body": [
+          "Every number and priority has one owner with capacity.",
+          "Each priority names why it matters this quarter.",
+          "Each priority has a done-by date. Success and its achieved-by date are optional.",
+          "When you track Success, check that it moves the number enough, soon enough.",
+          "The targets keep you on track for the 1HAG.",
+          "The months add up to the quarter, and head count is set."
+        ],
+        "notes": [
+          "Read the QHAG aloud, top to bottom, then run the six checks.",
+          "Each priority is done by quarter end. Its success is measured by a critical number, preferably.",
+          "Revenue and the widgets you count add up: the 3 months equal the quarter. Cash and head count are balances: the quarter ends at month 3’s number. Margin is for the whole quarter: the quarter’s profit over the quarter’s revenue.",
+          "Anything that fails goes on the homework list with an owner."
+        ]
       }
     },
     {
@@ -426,8 +505,8 @@
         "body": [
           "Each individual priority supports a QHAG priority or the owner’s critical number.",
           "The 1HAG and the QHAG each have ideally 3, up to 5 priorities.",
-          "Every priority has a done-by date and a measure of success.",
-          "Each QHAG priority advances a 1HAG priority."
+          "Every priority has a done-by date. Success is optional on the QHAG.",
+          "Each QHAG priority names why it matters this quarter."
         ]
       }
     },
@@ -467,7 +546,8 @@
             "mark": "structure",
             "items": [
               "Good news",
-              "Metrics: yesterday’s widget actual and today’s forecast",
+              "Metrics review",
+              "Are your priorities on track?",
               "The #1 thing to get done today",
               "Stucks, and anything that can’t wait"
             ]
@@ -502,13 +582,13 @@
         ],
         "notes": [
           "Give it about 10 minutes, on the board’s Meeting Rhythm Check-In.",
-          "Rate each meeting that is running: 0 below, 1 meets, 2 exceeds expectations.",
+          "Check each meeting that is running. Ask if it is working. Answer Yes or No. For a No, say what changes.",
           "Quarterly Planning is running too: today is the first one the Kick Off booked.",
           "The Monthly Town Hall starts this quarter. Book it before you leave, with its standing agenda, a year ahead.",
           "The daily huddle’s facilitator rotates.",
           "The scoreboard shows last week’s widget forecast, the actual and this week’s forecast."
         ],
-        "support": "In Metronome: open Meetings. Running? Working? What to change? Rate 0 to 2."
+        "support": "In Metronome: open Meetings. Is this meeting working: Yes or No? For a No, say what changes."
       }
     },
     {
@@ -528,6 +608,7 @@
       "id": "kickoff:closing",
       "slides": [
         "one-phrase",
+        "session-score",
         "deck-link"
       ]
     }

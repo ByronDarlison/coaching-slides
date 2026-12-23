@@ -277,10 +277,10 @@
     },
     {
       "reference": "kickoff:quarterly#map",
-      "sha256": "8a267391a67780020696402b2f829c8a6cac52ffbd57919d3d674938ec170e92",
+      "sha256": "c30c0935e1887262c00b770dbc111a9f3a885e7897dbe538ba0088cbe332f3f8",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "20bbfa6d81154eaeb335847937e67c8c6a308dca75a8b5a83c9ea513e21d6522"
+      "artwork_sha256": "90bc4e4f0130551c5993c30a922258c49a8463ff90361f95e0b33c2efcfdaa25"
     },
     {
       "reference": "eoa:meeting-6#at-sprint",
@@ -319,7 +319,7 @@
     },
     {
       "reference": "eoa:meeting-6#feedback",
-      "sha256": "eecc2b06fa6c453fd4dfe943639acb8dce7bdc6dc90cdd9ae143ef6bccbccca4",
+      "sha256": "14b0f19ae298a487df03ac3a6bf9c0598722d777235eef8aa1f1665366d45a1f",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": null

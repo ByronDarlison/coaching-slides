@@ -73,6 +73,7 @@
     "homework",
     "outcomes-check",
     "one-phrase",
+    "session-score",
     "deck-link"
   ],
   "slides": [
@@ -428,6 +429,11 @@
     },
     {
       "number": 71,
+      "name": "closing-session-score",
+      "reference": "kickoff:closing#session-score"
+    },
+    {
+      "number": 72,
       "name": "closing-deck-link",
       "reference": "kickoff:closing#deck-link"
     }
@@ -484,7 +490,7 @@
     },
     {
       "reference": "kickoff:q2-time#assessment",
-      "sha256": "477cffe5efddcd890735c901762fed44158d5a6f649db327047dfa13c7f49813",
+      "sha256": "0e9fb84626ddf9dbadeb6eb8c574515d0322e17748cea5ff4809f6b39dabe3ac",
       "artifact": "leadership-time-assessment",
       "seed": "Byron's facilitation note: Leadership Time Assessment. Rollout chart ruling, 26 October and 16 November 2026.",
       "artwork_sha256": "3b7d00679fa7d4075578f7c0f14534a46e0cbab7777cc98fda06f0d0a694f0fb"
@@ -498,7 +504,7 @@
     },
     {
       "reference": "kickoff:quarterly-status#review",
-      "sha256": "93a4de035e6c8b7e46a1d562e8680f6ee98403a7511ebaceabd50f5051f3c63a",
+      "sha256": "11a8eb661c16392437e271e828f66ef627b1bf2dd41a58c409e71e02b4a41888",
       "artifact": "status-review",
       "seed": "Verified note: qhag, Steps 1 (Shannon).",
       "artwork_sha256": null
@@ -512,14 +518,14 @@
     },
     {
       "reference": "kickoff:function-chart#gaps",
-      "sha256": "beefda463194ff3f027f8c64455fa5ce05087c7cb148c1655d66940d400fdcc4",
+      "sha256": "bb4356de1a0f7d20a3666b13e2959653b21ac9fc63148d9fc588f5ba1595abe3",
       "artifact": "function-chart",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q1-functions#numbers",
-      "sha256": "f2fb8bbbc0947c4ae8ee2b9673093a110aebed7cdf82d9f78d36e760aa42c7d5",
+      "sha256": "b99f867c3f06a5816fce7a6a978061173eb268417951a2c51cf49667391daf63",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": null
@@ -533,7 +539,7 @@
     },
     {
       "reference": "kickoff:q1-functions#scorecard-intro",
-      "sha256": "f2fb8bbbc0947c4ae8ee2b9673093a110aebed7cdf82d9f78d36e760aa42c7d5",
+      "sha256": "b99f867c3f06a5816fce7a6a978061173eb268417951a2c51cf49667391daf63",
       "artifact": "team-view",
       "seed": "Shannon Byrne Susko, HUMAN: Team View - Functional and HUMAN: Function Scorecard, Metronomics.",
       "artwork_sha256": "57a97362b962a7831839ec0565d9e056b05b0135e3c620861a077feeeec5ae47"
@@ -547,21 +553,21 @@
     },
     {
       "reference": "kickoff:quarterly-kffm#map",
-      "sha256": "d5792c1b2346153aae785e2842150ff9c0e46f127c84870c6f97c00f8107e961",
+      "sha256": "9120febdc91638625d0482f0d9d2d968da5fc59c3fdcc518c6032f1500d5db07",
       "artifact": "kffm-review",
       "seed": "Verified note: kffm (Shannon). Byron, 16-Nov-2026: KFFM deep dive.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:kffm#levers",
-      "sha256": "e5f35f460007d421f22f7865cc5cae3c9286abb5f924e4fd28302163145b982e",
+      "sha256": "04a8ce50bd82076444b31d81fd517b8a9c051483f1acba9dfd9a1be029385cfd",
       "artifact": "kffm",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
-      "artwork_sha256": "686e2c918e5fb87e1de9852a170ee861299a2d19d78fa5d96da443e9ea9fed38"
+      "artwork_sha256": "06107b07aeeba3eb13b7c574997389544ce924bfa5366b2a1200259628ae3424"
     },
     {
       "reference": "kickoff:quarterly-kffm#lever",
-      "sha256": "d5792c1b2346153aae785e2842150ff9c0e46f127c84870c6f97c00f8107e961",
+      "sha256": "9120febdc91638625d0482f0d9d2d968da5fc59c3fdcc518c6032f1500d5db07",
       "artifact": "kffm-review",
       "seed": "Verified note: kffm (Shannon). Byron, 16-Nov-2026: KFFM deep dive.",
       "artwork_sha256": null
@@ -617,7 +623,7 @@
     },
     {
       "reference": "kickoff:bhag#test",
-      "sha256": "852ac507642ceed69344e9a7c667d42bb2301b16a2ece7fdc7679ca9b25825e3",
+      "sha256": "1b8ef0485ab24ac80240ef82b936d37959fe2e4635a587af31e293ccf67e5841",
       "artifact": "bhag",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -722,7 +728,7 @@
     },
     {
       "reference": "kickoff:three-year#read-back",
-      "sha256": "121894ea16be50f09daa800e8e124191b91b107366ea631b2345294e4dd684da",
+      "sha256": "98c9269b8a70683335e123c0d545b743f66669f93d21ae717c6cf8f0029cba94",
       "artifact": "three-year",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -736,7 +742,7 @@
     },
     {
       "reference": "kickoff:annual#1hag-check",
-      "sha256": "8e5114c812a7a119170838f3e83a7799f71438bd353eb8bce87183587b7b119c",
+      "sha256": "75aec70a3be55c99673f2544af800ec290f71d53c14ee6a8d32d226a79d5ce83",
       "artifact": "annual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
@@ -750,35 +756,35 @@
     },
     {
       "reference": "kickoff:quarterly#quarter-numbers",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "5100f8b09d051fc31dea516dc761af07cfb75d0a9dd15b60566df02094ff1c3b"
+      "artwork_sha256": "a8d37852c90021e808d3531cc3ad440a9796031bbbcc9d84c8191c4fff3d1857"
     },
     {
       "reference": "kickoff:priorities#quality",
-      "sha256": "cc675c70c4660678aaafbb5a807a1deb722fbbbaf076ab1a4daec644f6c6ebf1",
+      "sha256": "c92ce754a1f3dd14c8090f2ddd96ae2b12e6b5c81497678386b5e93e52357b4d",
       "artifact": "priorities",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:quarterly#quarter-first",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "555bd1b0acd5f4a609ed91bf2f9153f0b04ac3a24ac202e47d53b01f6df3cb7d"
+      "artwork_sha256": "da73c1714e2446dd01a95aa5639d7d1dd366527dc45292f298abaf6795d744e2"
     },
     {
       "reference": "kickoff:quarterly#quarter-rest",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
-      "artwork_sha256": "5321086edb43e52b8d2db7133588d33bdfa0f34c58d16bbc26b1a515f14b46a3"
+      "artwork_sha256": "125efc13fb8e396dbe44198fb64baf6e11aded2b2c0ddc17347101b900debe2b"
     },
     {
       "reference": "kickoff:quarterly#qhag-check",
-      "sha256": "4505e89ad12c7f820224682faabc32676dd7276fc8f475eb672a2c50b2684c8d",
+      "sha256": "511e653cedf36961339bf98a96c3524084fc47b299d39db8c317f0ac1e351255",
       "artifact": "quarterly",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics. Month-by-month QHAG numbers: Byron's ruling, 11 October 2026.",
       "artwork_sha256": null
@@ -792,7 +798,7 @@
     },
     {
       "reference": "eoa:meeting-6#sprint-lanes",
-      "sha256": "6dcfd332c782d67e9d4d1deb077351f0ba5e59451b13502d46c728895158cccc",
+      "sha256": "2fe10453f5da2ea37de4842cf61cd29754102e7c1807feaf693a87dbb140132f",
       "artifact": "eoa-meeting-6",
       "seed": "Byron Darlison, EO Accelerator Meeting 6, December 2026.",
       "artwork_sha256": null
@@ -862,35 +868,35 @@
     },
     {
       "reference": "kickoff:individual#my-priorities",
-      "sha256": "56578485b6748721f3ed8148abcc3190d7f3cf76c38eeefb3a5f1cd66dace258",
+      "sha256": "129d1b882573fef86060b17551999d47ff02a154d696d2ab5a52e2f5e62b1836",
       "artifact": "individual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:individual#read-back",
-      "sha256": "56578485b6748721f3ed8148abcc3190d7f3cf76c38eeefb3a5f1cd66dace258",
+      "sha256": "129d1b882573fef86060b17551999d47ff02a154d696d2ab5a52e2f5e62b1836",
       "artifact": "individual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": "87dfa61319485e66de3186cfba77d797d0868467600a1e1d1ec9b3055702db32"
     },
     {
       "reference": "kickoff:individual#plan-check",
-      "sha256": "56578485b6748721f3ed8148abcc3190d7f3cf76c38eeefb3a5f1cd66dace258",
+      "sha256": "129d1b882573fef86060b17551999d47ff02a154d696d2ab5a52e2f5e62b1836",
       "artifact": "individual",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:rhythm-teaching#daily-weekly",
-      "sha256": "9ff0395610d3d114a24adf2f8d811c13b230a69bec54fe9231466af0e9395494",
+      "sha256": "a2a06cf324aa44524623006c0c5fe4be3c96469bd0da4dca70f8cd3f57732e02",
       "artifact": "rhythm-teaching",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null
     },
     {
       "reference": "kickoff:q2-meetings#town-hall",
-      "sha256": "369232d901a68580856115fea8188fcecd70ade9173682a99840e72296a78d7c",
+      "sha256": "fb8a0e3910b93b8d7f4b8204e310b4265c97b86a70a0b6478ee790371dd52221",
       "artifact": "meetings",
       "seed": "Byron Darlison, The Eight Meetings That Run Your Company (darlison.com): Monthly Town Hall.",
       "artwork_sha256": null
@@ -918,14 +924,21 @@
     },
     {
       "reference": "kickoff:closing#one-phrase",
-      "sha256": "0633a1939685e92c3c3ac302333d516fe9440264e25b1fd2c0ecd2c743a94431",
+      "sha256": "ecb121d21eda5160a7ebb0bcb10d6a6d527157e5f570320d911f20b08f238391",
       "artifact": "closing",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": "3fed1eec553fd1fb4184252c9d98222bd6e2c862a6ba077bd2c3d54d1b91927a"
     },
     {
+      "reference": "kickoff:closing#session-score",
+      "sha256": "ecb121d21eda5160a7ebb0bcb10d6a6d527157e5f570320d911f20b08f238391",
+      "artifact": "closing",
+      "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
+      "artwork_sha256": "e3817db5bae54d67797a986329764f36384c58496c4a9531f52a52248f9f5891"
+    },
+    {
       "reference": "kickoff:closing#deck-link",
-      "sha256": "0633a1939685e92c3c3ac302333d516fe9440264e25b1fd2c0ecd2c743a94431",
+      "sha256": "ecb121d21eda5160a7ebb0bcb10d6a6d527157e5f570320d911f20b08f238391",
       "artifact": "closing",
       "seed": "Shannon Byrne Susko, Master Deck with 2 Day Kick Off, November 2024, Metronomics.",
       "artwork_sha256": null

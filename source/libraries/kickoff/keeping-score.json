@@ -44,8 +44,8 @@
       "layout": "comp-decision",
       "group": "",
       "notes": [
-        "Ask what action the team would take if a measure moved off track.",
-        "Agree on the definition, owner and update rhythm so everyone reads the same score."
+        "Ask what action the team would take if a measure moved to Yellow or Red.",
+        "Agree on the definition, owner and update rhythm so everyone reads the result the same way."
       ],
       "tags": [
         "kickoff",

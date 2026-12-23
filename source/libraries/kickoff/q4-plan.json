@@ -40,8 +40,8 @@
         {
           "term": "six questions",
           "tip": [
-            "What does it build or move?",
-            "How much will it move a critical number?",
+            "Why does this work matter now?",
+            "What result would show it worked?",
             "How soon will we see it?",
             "Who can own it and succeed?",
             "What will it cost?",
@@ -103,12 +103,12 @@
       "body": [
         "Running: has it gone out every week?",
         "Working: does it carry good news, the numbers, priority status and a positive close?",
-        "What to change? Rate it 0 to 2."
+        "Is the email working: Yes or No? For a No, say what changes."
       ],
       "notes": [
         "Q3 introduced the CEO’s weekly email. Check whether it is going out.",
-        "Rate it the same way as the meetings: 0 below, 1 meets, 2 exceeds expectations.",
-        "Team members send their status to the CEO by Thursday noon."
+        "Ask if the email is doing its job. Answer Yes or No. A No names what changes.",
+        "Team members send their status to the CEO one business day before the email."
       ],
       "headline": "Is the CEO’s weekly email going out?",
       "layout": "comp-story",

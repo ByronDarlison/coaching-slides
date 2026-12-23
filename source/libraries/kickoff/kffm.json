@@ -130,7 +130,7 @@
       ],
       "artwork": {
         "src": "assets/kffm-status.svg",
-        "alt": "The KFFM example with everything dimmed except the function boxes and their colors. A callout reads: rated by the critical number. On track, at risk, needs attention.",
+        "alt": "The KFFM example with everything dimmed except the function boxes and their colors. A callout reads: rated by the critical number. Green, Yellow, Red.",
         "viewbox": [
           1440,
           710
@@ -138,7 +138,7 @@
         "hotspots": []
       },
       "notes": [
-        "At the Kick Off, every box starts gray. At a quarterly, each owner re-rates their function. Each owner colors their own function by where its critical number stands against target. Green is on track, yellow is at risk and red needs attention.",
+        "At the Kick Off, every box starts gray. At a quarterly, each owner re-rates their function. Each owner compares their critical number with its Green and Red thresholds. Use Green, Yellow or Red for the function.",
         "Then ask: what would it take to turn it green?",
         "Red is a conversation, not a verdict on the person."
       ],
@@ -189,7 +189,7 @@
         "5. Label the widget between each function.",
         "6. Add the days each function takes.",
         "7. Give each function its critical number.",
-        "8. Color each one: green, yellow or red."
+        "8. Color each one: Green, Yellow or Red."
       ],
       "notes": [
         "Good enough today beats perfect later. We finish a first version before we leave. Then we revisit the map at every quarterly planning session and improve it.",

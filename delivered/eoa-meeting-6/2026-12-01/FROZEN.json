@@ -1,0 +1,10 @@
+{
+  "deck": "eoa-meeting-6",
+  "label": "2026-12-01",
+  "frozen_on": "2026-12-02",
+  "copied_from": "metronomics/eoa-meeting-6/",
+  "master_manifest_sha256": "8b808a101bcb4828d07bfc166c2702145244cf63b751c989cf4a42d02c6e0675",
+  "replaced": [],
+  "qr_opens": "https://byrondarlison.github.io/coaching-slides/delivered/eoa-meeting-6/2026-12-01/",
+  "rule": "Frozen after delivery. Rebuilds and publishes never touch it. Replace only when Byron asks."
+}

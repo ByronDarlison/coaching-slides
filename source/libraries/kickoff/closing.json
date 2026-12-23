@@ -27,6 +27,26 @@
       }
     },
     {
+      "id": "session-score",
+      "title": "How would you score today?",
+      "headline": "How would you score today?",
+      "layout": "comp-rule",
+      "group": "",
+      "notes": [
+        "Count to three so everyone shows their score at once, which keeps it honest. Read the spread aloud. Ask each person at 8 or below for one thing that would have made it a 10. Thank them, don’t defend the session. Write every score and comment in your session notes."
+      ],
+      "tags": [
+        "kickoff",
+        "day-2"
+      ],
+      "support": "1 to 10. Show your fingers together. 8 or below: what would make it a 10?",
+      "eyebrow": "",
+      "artwork": {
+        "src": "assets/session-score-hands.jpg",
+        "alt": "Four neutral gray figures stand side by side with their hands in the air, showing scores on their fingers at the same moment: 10, 6, 7 and 8."
+      }
+    },
+    {
       "id": "deck-link",
       "title": "Take these slides with you.",
       "headline": "Take these slides with you.",

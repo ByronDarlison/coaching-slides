@@ -25,7 +25,7 @@
       "body": [
         "The 3 to 5 key functions are still the right ones.",
         "Each function has one owner.",
-        "Each function is rated red, yellow or green."
+        "Each function is rated Green, Yellow or Red by its critical number."
       ],
       "copy_stack": true
     },
