@@ -122,4 +122,4 @@ Items join the standing review block the month after they are coached:
 
 ## Speaker notes
 
-Follow the [shared slideshow standard](source/SLIDE-VISUAL-STANDARD.md#sequences-cards-and-emphasis) for tool Instructions references, room actions and session-specific notes.
+Follow the [shared slideshow standard](source/SLIDE-VISUAL-STANDARD.md#sequences-cards-and-emphasis) for speaker notes (full explanation in Byron's words, with session-specific cues and tool Instructions references after the narration) and room actions.

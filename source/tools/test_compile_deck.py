@@ -8,6 +8,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -21,7 +22,7 @@ import compile_deck  # noqa: E402
 
 
 def test_tool_instructions_on_a_text_slide() -> None:
-    slide = {"id": "exercise", "layout": "comp-story", "headline": "Work in pairs.",
+    slide: dict[str, Any] = {"id": "exercise", "layout": "comp-story", "headline": "Work in pairs.",
              "instructions": [{"tool": "Core Values", "href": "https://coach.darlison.com/#core-values"},
                               {"tool": "Core Purpose", "href": "https://coach.darlison.com/#core-purpose"}]}
     html = compile_deck.render_slide(slide, 1)
