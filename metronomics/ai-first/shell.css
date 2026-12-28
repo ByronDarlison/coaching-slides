@@ -1499,3 +1499,12 @@ h1 .term .hotspot-tip { letter-spacing: normal; text-wrap: wrap; }
   .slide-footer { font-size: max(0.95rem, min(1.05vw, 1.867vh, 20.2px)); }
   .footer-logo { width: max(210px, min(16vw, 28.44vh, 307px)); }
 }
+
+/* A tall window as narrow as a projector's has the projector's stage: 1280 by 900 draws the same slide as 1280 by 720.
+   Take the vertical space and the side copy's size from the stage's width there, not from the window's height, so nothing clips above the footer. */
+@media (min-width: 900px) and (max-width: 1400px) and (min-height: 721px) {
+  .slide-content { --stage-w: calc(100vw - var(--deck-nav-space, 0px) - 4.5rem); }
+  .slide-content { padding-top: min(clamp(1.35rem, 3.2vh, 2rem), var(--stage-w) * .0237); padding-bottom: min(3.78rem, var(--stage-w) * .0545); }
+  .story-frame--side:not(.story-frame--art-narrow):not(.story-frame--copy):not(.story-frame--art-large) .story-copy { gap: min(1.5vh, 10.8px); }
+  .story-frame--side:not(.story-frame--art-narrow):not(.story-frame--copy):not(.story-frame--art-large) .story-copy .support { font-size: clamp(1rem, min(1.75vw, 2.8vh, var(--stage-w) * .0207), 1.45rem); }
+}

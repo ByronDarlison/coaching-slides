@@ -197,13 +197,14 @@ On exit, restore the prior sidebar choice and preserve the selected slide.
 
 Check every populated slide for clipping, overlap, readable hierarchy, and artwork loading.
 Inspect settled rendered screenshots, including the full content of scrolling phone slides.
-Check these nine sizes:
+Check these ten sizes:
 
 - 1686 × 1267, owner desktop
 - 1920 × 1080, full HD
 - 1440 × 900, wide desktop
 - 1366 × 768, projector
 - 1280 × 720, presentation
+- 1280 × 900, a laptop window with the sidebar open (28-Dec-2026: text cut off here and nowhere else)
 - 1024 × 768, tablet landscape
 - 768 × 1024, tablet portrait
 - 390 × 844, phone portrait
