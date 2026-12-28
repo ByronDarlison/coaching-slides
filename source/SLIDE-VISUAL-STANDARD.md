@@ -38,6 +38,7 @@ The approved opening example shows generic figures collaborating on a shared pla
 ## Footer
 
 Place `darlison.com` at bottom left on every slide.
+It links to https://www.darlison.com/ and opens in a new tab (Byron, 28-Dec-2026).
 For Metronomics presentations, place the Metronomics logo at bottom right on every slide.
 Use the logo instead of the words “Metronomics Coaching”.
 Keep both marks quiet and clear of content and controls.

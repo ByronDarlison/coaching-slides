@@ -94,7 +94,7 @@ def test_compile_kickoff_loads_shell(tmp_path: Path) -> None:
     assert "brand-line" not in html
     assert "brand-line" not in (dest / "shell.css").read_text(encoding="utf-8")
     assert "http://" not in html.lower()
-    assert "https://" not in html.lower()
+    assert "https://" not in compile_deck.DECK_LINK.sub("<a", html).lower()  # links a person clicks are allowed
     assert "PASS: slideshow shell" in result.stdout
     manifest = json.loads((dest / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["public_path"] == "metronomics/kickoff/"
@@ -368,7 +368,7 @@ def test_comp_figure_inlines_svg_without_network_references(tmp_path: Path) -> N
     out = compile_deck.compile_playlist("about", tmp_path / "out", playlist)
     html = (out / "index.html").read_text(encoding="utf-8")
     assert '<svg class="figure-svg" role="img" aria-label="A line that turns up" viewBox="0 0 10 10">' in html
-    assert "xmlns" not in html and "http" not in html.lower().replace("http-equiv", "")
+    assert "xmlns" not in html and "http" not in compile_deck.DECK_LINK.sub("<a", html).lower().replace("http-equiv", "")
     assert 'Flat. <span class="title-accent">Up.</span>' in html
 
 
@@ -972,7 +972,7 @@ def test_freezing_rewrites_every_link_on_the_qr_slide(tmp_path: Path, master: st
     copy_url = compile_deck.frozen_url("probe", "2026-11-24")
     section = re.search(r'<section[^>]*data-deck-qr="true".*?</section>', page, re.S).group(0)
     # Every destination on the slide is the frozen address, exactly: both links, the text shown, the description, the code.
-    assert re.findall(r'href="([^"]*)"', section) == [copy_url, copy_url]
+    assert re.findall(r'href="([^"]*)"', section) == [copy_url, copy_url, "https://www.darlison.com/"]
     assert f'rel="noopener">{compile_deck.display_url(copy_url)}</a></p>' in section
     assert f'alt="{compile_deck.deck_qr_alt(copy_url)}"' in section
     assert f'aria-label="{compile_deck.display_url(copy_url)}, opens in a new tab"' in section
@@ -993,7 +993,7 @@ def test_freeze_reads_the_master_address_from_the_slide_and_never_from_other_tex
     target = compile_deck.freeze_copy(site, "probe", "2026-11-24", False, today="2026-11-24")  # the default route
     section = re.search(r'<section[^>]*data-deck-qr="true".*?</section>', (target / "index.html").read_text(encoding="utf-8"), re.S).group(0)
     copy_url = compile_deck.frozen_url("probe", "2026-11-24")
-    assert re.findall(r'href="([^"]*)"', section) == [copy_url, copy_url]
+    assert re.findall(r'href="([^"]*)"', section) == [copy_url, copy_url, "https://www.darlison.com/"]
     assert f"Not the address: {decoy}</p>" in section  # ordinary text is left alone
 
 
@@ -1013,3 +1013,12 @@ def test_a_deck_address_with_brackets_is_refused_before_anything_is_built(tmp_pa
         playlist.write_text(json.dumps({**data, "public_url": address}), encoding="utf-8")
         with pytest.raises(compile_deck.CompileError, match=message):
             compile_deck.compile_playlist("about", tmp_path / "out", playlist)
+
+
+def test_footer_domain_links_to_the_site() -> None:
+    linked = compile_deck.footer_domain("darlison.com")
+    assert 'href="https://www.darlison.com/"' in linked and ">darlison.com</a>" in linked
+    assert 'target="_blank"' in linked
+    compile_deck.check_no_network(linked)
+    assert 'href="https://example.org/"' in compile_deck.footer_domain("example.org")
+    assert compile_deck.footer_domain("Private <workshop>") == "<span>Private &lt;workshop&gt;</span>"
