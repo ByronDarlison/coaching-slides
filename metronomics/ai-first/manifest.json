@@ -1,0 +1,279 @@
+{
+  "generator": "darlison-slides",
+  "playlist": "ai-first",
+  "title": "AI-first is table stakes",
+  "unit_ids": [
+    "welcome",
+    "where",
+    "growth",
+    "race",
+    "paths",
+    "guidance",
+    "uses",
+    "example",
+    "sentence",
+    "redirect",
+    "differently",
+    "bakery",
+    "setup",
+    "flywheel",
+    "ceo-first",
+    "workflow",
+    "own-it",
+    "weekly",
+    "close",
+    "article"
+  ],
+  "slides": [
+    {
+      "number": 1,
+      "name": "ai-first-welcome",
+      "reference": "kickoff:ai-first#welcome"
+    },
+    {
+      "number": 2,
+      "name": "ai-first-where",
+      "reference": "kickoff:ai-first#where"
+    },
+    {
+      "number": 3,
+      "name": "ai-first-growth",
+      "reference": "kickoff:ai-first#growth"
+    },
+    {
+      "number": 4,
+      "name": "ai-first-race",
+      "reference": "kickoff:ai-first#race"
+    },
+    {
+      "number": 5,
+      "name": "ai-first-paths",
+      "reference": "kickoff:ai-first#paths"
+    },
+    {
+      "number": 6,
+      "name": "ai-first-guidance",
+      "reference": "kickoff:ai-first#guidance"
+    },
+    {
+      "number": 7,
+      "name": "ai-first-uses",
+      "reference": "kickoff:ai-first#uses"
+    },
+    {
+      "number": 8,
+      "name": "ai-first-example",
+      "reference": "kickoff:ai-first#example"
+    },
+    {
+      "number": 9,
+      "name": "ai-first-sentence",
+      "reference": "kickoff:ai-first#sentence"
+    },
+    {
+      "number": 10,
+      "name": "ai-first-redirect",
+      "reference": "kickoff:ai-first#redirect"
+    },
+    {
+      "number": 11,
+      "name": "ai-first-differently",
+      "reference": "kickoff:ai-first#differently"
+    },
+    {
+      "number": 12,
+      "name": "ai-first-bakery",
+      "reference": "kickoff:ai-first#bakery"
+    },
+    {
+      "number": 13,
+      "name": "ai-first-setup",
+      "reference": "kickoff:ai-first#setup"
+    },
+    {
+      "number": 14,
+      "name": "ai-first-flywheel",
+      "reference": "kickoff:ai-first#flywheel"
+    },
+    {
+      "number": 15,
+      "name": "ai-first-ceo-first",
+      "reference": "kickoff:ai-first#ceo-first"
+    },
+    {
+      "number": 16,
+      "name": "ai-first-workflow",
+      "reference": "kickoff:ai-first#workflow"
+    },
+    {
+      "number": 17,
+      "name": "ai-first-own-it",
+      "reference": "kickoff:ai-first#own-it"
+    },
+    {
+      "number": 18,
+      "name": "ai-first-weekly",
+      "reference": "kickoff:ai-first#weekly"
+    },
+    {
+      "number": 19,
+      "name": "ai-first-close",
+      "reference": "kickoff:ai-first#close"
+    },
+    {
+      "number": 20,
+      "name": "ai-first-article",
+      "reference": "kickoff:ai-first#article"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "kickoff:ai-first#welcome",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "e13364c4aeb48648ec608d4bf75a7a5575e018307a2af7ea853f02616f165ecb"
+    },
+    {
+      "reference": "kickoff:ai-first#where",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#growth",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "3b6c3195d7c1ef6d07813206675f748bed2bf0585c9da22358a8088f02f761a2"
+    },
+    {
+      "reference": "kickoff:ai-first#race",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#paths",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "e49e7d67d8e00e989ef0b0f4edc954d6e77b81a79ed846ae07fe720ef75bfac7"
+    },
+    {
+      "reference": "kickoff:ai-first#guidance",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#uses",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#example",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "49542cb67fd18088dd4b63bec83eec0f54989c5904512e5c630b47abd694d5f4"
+    },
+    {
+      "reference": "kickoff:ai-first#sentence",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "c1b21421ec51f158c84e9d436c11cda237991850a5e028ca99f9c11a04a2bdf9"
+    },
+    {
+      "reference": "kickoff:ai-first#redirect",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#differently",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "21526421ec8268b64a18f6312d0bbf56367e4b52e5cb6a3fc56c0fa461141548"
+    },
+    {
+      "reference": "kickoff:ai-first#bakery",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#setup",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "d2eab1a67e85512f492d68e4e0d354f4e35ce7e7e8673351af394e0b5dd2b922"
+    },
+    {
+      "reference": "kickoff:ai-first#flywheel",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "c8ca3e3a67b70d26b20c9c0f4264bf564f2e5797d3eaa76ecae94d7ed38a295d"
+    },
+    {
+      "reference": "kickoff:ai-first#ceo-first",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#workflow",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#own-it",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#weekly",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#close",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": null
+    },
+    {
+      "reference": "kickoff:ai-first#article",
+      "sha256": "6f2baa2c9830cf88e8cc36db203019c8eb1a694ca2392bbe48e5f804b3df349c",
+      "artifact": "ai-first",
+      "seed": "Byron Darlison, AI-First Is Table Stakes. Here\u2019s What Makes the Game Yours, darlison.com, December 2026.",
+      "artwork_sha256": "c8e3b8a7cb5fd23c4dc191fa111768562315b0905755ffb6605b0fb948772ab5"
+    }
+  ],
+  "public_path": "metronomics/ai-first/",
+  "public_url": "https://byrondarlison.github.io/coaching-slides/metronomics/ai-first/",
+  "shell": [
+    "shell.css",
+    "shell.js",
+    "fonts/",
+    "assets/"
+  ]
+}

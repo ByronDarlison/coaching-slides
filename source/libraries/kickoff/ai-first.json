@@ -1,0 +1,656 @@
+{
+  "id": "ai-first",
+  "artifact": "ai-first",
+  "seed": "Byron Darlison, AI-First Is Table Stakes. Here’s What Makes the Game Yours, darlison.com, December 2026.",
+  "tags": [
+    "ai-first"
+  ],
+  "slides": [
+    {
+      "id": "welcome",
+      "title": "AI-first is table stakes. Here’s what makes the game yours.",
+      "headline": "AI-first is table stakes. Here’s what makes the game yours.",
+      "layout": "title",
+      "group": "AI-first",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "artwork": {
+        "src": "assets/ai-first-title.png",
+        "alt": "Grey figures and blue robots work together around one table while a person leads."
+      },
+      "notes": [
+        "Becoming AI-first keeps you in the game. Your competitors can buy the same AI you can, so it won’t win the game for you.",
+        "AI frees up capacity, the room to do more with the same people. What you do with that capacity is what makes the game yours. That is the decision we are going to work on.",
+        "Coach cue: the session has one main result, the team’s finished sentence. If time runs short, protect the sentence and the CEO’s first two steps."
+      ]
+    },
+    {
+      "id": "where",
+      "title": "Which step is your AI work at?",
+      "headline": "Which step is your AI work at?",
+      "layout": "comp-causal",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "support": "Pick one job AI already does for you. If you haven’t started, name the first one you would try.",
+      "panels": [
+        {
+          "role": "01",
+          "heading": "AI does it when told",
+          "support": "A person checks every result.",
+          "mark": "structure"
+        },
+        {
+          "role": "02",
+          "heading": "AI starts on its own",
+          "support": "A person still checks every result.",
+          "mark": "structure"
+        },
+        {
+          "role": "03",
+          "heading": "AI does it, another AI checks it",
+          "support": "A person decides what needs approval and watches the results.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "The technical part of becoming AI-first comes down to three steps.",
+        "At step 1, a person stops doing the work, tells an AI to do it and checks every result. At step 2, the AI starts and does the work by itself, and a person still checks every result. At least, I hope they do. Sometimes they push it straight out the door, and that is where quality drops.",
+        "At step 3, the AI does the work by itself and another AI checks it. A person decides what still needs their approval and watches the results.",
+        "Most of the companies I talk to are stuck at step 2. The ones that reached step 3 never considered where the time they free should go. Pick one piece of work you have given to AI. Which step is it at? If you haven’t given it any yet, name the first piece you would.",
+        "Coach cue: go around the room, one answer each. An agent is AI that does a job on its own. Suggested time: 5 minutes."
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "You can’t afford to sit AI out.",
+      "headline": "You can’t afford to sit AI out.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_side": true,
+      "art_large": true,
+      "support": "The companies furthest along with AI report 2.4 times the revenue growth of those furthest behind.",
+      "body": [
+        "The study shows a gap. It doesn’t prove AI caused it.",
+        "Source: Boston Consulting Group, 30-Sep-2026."
+      ],
+      "artwork": {
+        "src": "assets/ai-first-growth.svg",
+        "alt": "Two bars comparing revenue growth. Companies furthest behind with AI: 1x. The 7.5% furthest along: 2.4x."
+      },
+      "notes": [
+        "Boston Consulting Group studied how far along companies are with AI. The 7.5% that are furthest along report 2.4 times the revenue growth of the companies furthest behind.",
+        "That doesn’t prove AI caused the gap. But you don’t want to be on the wrong side of it.",
+        "So we do have to get good at this. The next question is whether getting good at it is enough."
+      ]
+    },
+    {
+      "id": "race",
+      "title": "If AI only makes you cheaper, you race to the bottom.",
+      "headline": "If AI only makes you cheaper, you race to the bottom.",
+      "layout": "comp-causal",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "support": "Where do you see this starting in your market?",
+      "panels": [
+        {
+          "role": "You",
+          "heading": "Your costs come down",
+          "support": "AI does the same work for less.",
+          "mark": "structure"
+        },
+        {
+          "role": "Your competitors",
+          "heading": "Theirs come down too",
+          "support": "They bought the same AI.",
+          "mark": "structure"
+        },
+        {
+          "role": "The market",
+          "heading": "Price is all that’s left",
+          "support": "One company cuts the price. The rest feel pressure to follow.",
+          "mark": "gap"
+        }
+      ],
+      "notes": [
+        "Suppose getting AI to do the work is all you do. Doing the same work for less can improve your margins at first.",
+        "But your competitors use the same AI, and their costs come down too. If you all deliver the same thing, price is all that’s left to compete on. One of you cuts the price, the rest come under pressure to follow, and the doom loop begins.",
+        "What AI saved you goes into lower prices. It never reaches your quality or your next idea. Where have you already seen prices fall in your market because everyone got the same tool?",
+        "Coach cue: take two or three answers, then move on."
+      ]
+    },
+    {
+      "id": "paths",
+      "title": "Decide what the capacity is for before you automate.",
+      "headline": "Decide what the capacity is for before you automate.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_full": true,
+      "support": "Capacity is the room to do more with the same people. Which path are you on today?",
+      "artwork": {
+        "src": "assets/ai-first-two-paths.svg",
+        "alt": "A chart with capacity AI frees along the bottom and what sets you apart up the side. Two paths start from the same AI. Decide first what the capacity is for, and the path climbs until customers choose you. Never decide, and it falls into a race to the bottom."
+      },
+      "notes": [
+        "Both of these paths start in the same place, with the same AI. Moving to the right, AI frees more and more capacity. Capacity is the room to do more with the same people.",
+        "On the upper path, the company decided first what that capacity is for. As it goes, customers have more and more reasons other than price to choose it.",
+        "On the lower path, nobody decided. The savings turn into lower prices and the company looks more and more like everyone else. Which path are we on today, and how do you know?",
+        "Coach cue: ask everyone to point up or down at the same moment, then ask one person on each side why."
+      ]
+    },
+    {
+      "id": "guidance",
+      "title": "AI frees up capacity. Who decides where it goes?",
+      "headline": "AI frees up capacity. Who decides where it goes?",
+      "layout": "comp-decision",
+      "group": "What it’s for",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "arrows": false,
+      "support": "Boston Consulting Group, 03-Jun-2026: office employees who use AI regularly and don’t manage anyone.",
+      "panels": [
+        {
+          "role": "Time saved",
+          "heading": "42%",
+          "support": "say AI saves them a full workday a week or more.",
+          "mark": "action"
+        },
+        {
+          "role": "Direction",
+          "heading": "66%",
+          "support": "say they get little or no guidance on what to do with the time AI saves.",
+          "mark": "gap"
+        }
+      ],
+      "notes": [
+        "Boston Consulting Group surveyed white-collar employees who don’t manage anyone. Of the ones who use AI regularly, 42% say it saves them at least a full workday every week.",
+        "And 66% say they get little or no guidance on what to do with that time. So many of the people getting time back say they get little help deciding what to do with it.",
+        "Freed capacity is an asset. You would never let an asset that size sit around without a plan. If your people got a day a week back tomorrow, would they know what you want them to do with it?"
+      ]
+    },
+    {
+      "id": "uses",
+      "title": "Where could your freed capacity go?",
+      "headline": "Where could your freed capacity go?",
+      "layout": "comp-decision",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "arrows": false,
+      "support": "Here are four ways to use it. Which one would your customers notice most?",
+      "panels": [
+        {
+          "role": "Strategy",
+          "heading": "Strategic and creative work",
+          "support": "Question how things are done. Try an idea that might not work.",
+          "mark": "action"
+        },
+        {
+          "role": "Customers",
+          "heading": "Time with customers",
+          "support": "Put AI behind the counter and your people in front of it.",
+          "mark": "action"
+        },
+        {
+          "role": "People",
+          "heading": "Coaching",
+          "support": "Listen and ask questions, so people find their own answers.",
+          "mark": "action"
+        },
+        {
+          "role": "Product",
+          "heading": "Your service as software",
+          "support": "Package what you do best so AI and your software can deliver it.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "Taking on more work is one choice. These are four others worth weighing.",
+        "The first is strategic and creative work: time to question how things are done, try an idea that might not work and add the personal touches your customers remember. It’s the first thing to go when everyone is busy, so it has to be protected.",
+        "The second is time with customers. As billing, reporting and other back-office work moves to AI, the people who did it move toward customers. Put the agents behind the counter and the people in front of it.",
+        "The third is coaching. Leaders get time to listen and ask questions, so their people find their own answers. You’ll know it’s working when they start making decisions without you.",
+        "The fourth is turning your service into software. If you sell a service, package what you do best so AI and your own software can deliver it. Which one of these would your customers notice most?",
+        "Coach cue: each person picks one on their own before anyone speaks. Then show the picks together. Suggested time: 10 minutes."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "One sentence says what the capacity is for.",
+      "headline": "One sentence says what the capacity is for.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_full": true,
+      "support": "Crewbook is a sample company. It sells subscription software to service businesses.",
+      "artwork": {
+        "src": "assets/ai-first-sentence-example.svg",
+        "alt": "A filled-in example for Crewbook, a sample company. We will use the capacity AI frees to work alongside every new customer until they finish their first job in Crewbook, so customers choose us because we help them get that first job done."
+      },
+      "notes": [
+        "Here is what a finished decision looks like. Crewbook is a sample company. It sells subscription software to service businesses.",
+        "Its sentence is: We will use the capacity AI frees to work alongside every new customer until they finish their first job in Crewbook, so customers choose us because we help them get that first job done.",
+        "What will Crewbook do with the time, and what does the customer get? Notice the two halves. The first says where the time goes, clearly enough that anyone at Crewbook could tell whether it’s happening. The second says what the customer gets, in words a customer would use.",
+        "Could a competitor write exactly the same sentence? They could copy the words. They can’t copy what your people learn from doing it."
+      ]
+    },
+    {
+      "id": "sentence",
+      "title": "Write your sentence.",
+      "headline": "Write your sentence.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_full": true,
+      "support": "Write yours. Read each aloud. Agree on one. The CEO tells everyone before anything changes.",
+      "artwork": {
+        "src": "assets/ai-first-sentence.svg",
+        "alt": "A page with two blanks to fill in. We will use the capacity AI frees to blank, so customers choose us because blank."
+      },
+      "notes": [
+        "Now it’s your turn. Take the use you picked, and name what your customers will get from it. Finish both halves of the sentence.",
+        "Write your own first. Then read them aloud, one at a time, and listen for the words that keep coming up. From those, agree on one sentence for the company. Keep it short enough to remember.",
+        "If we can’t finish the sentence, we aren’t ready to choose a tool.",
+        "Once we agree on it, the CEO shares the sentence with the whole company, before anything changes.",
+        "Coach cue: test the agreed sentence with two questions. Would a customer care about the second half? Could you tell in 90 days whether the first half happened? If the team can’t agree today, give the sentence an owner and a date. Suggested time: 20 minutes."
+      ]
+    },
+    {
+      "id": "redirect",
+      "title": "Redirect your people. Tell them before you start.",
+      "headline": "Redirect your people. Tell them before you start.",
+      "layout": "comp-causal",
+      "group": "Make it yours",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "support": "When AI takes over part of someone’s job, what will they do instead?",
+      "panels": [
+        {
+          "role": "Today at Crewbook",
+          "heading": "People set up each account",
+          "support": "That leaves less time to help the customer.",
+          "mark": "structure"
+        },
+        {
+          "role": "With AI",
+          "heading": "AI sets up each account",
+          "support": "People check the results.",
+          "mark": "structure"
+        },
+        {
+          "role": "Redirected",
+          "heading": "People work beside the customer",
+          "support": "They learn what customers need and improve the service.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "What happens to the people whose work moves to AI? They get redirected. They don’t get fired, and you tell them so before you start. People who fear for their jobs won’t help you hand their work to AI.",
+        "Look at Crewbook, the sample company. A team there sets up each new account. AI takes over the setup, and the same people now work alongside the customer.",
+        "A competitor can decide to do that too. What’s hard to copy is what your people learn beside those customers, and what you improve because of it.",
+        "Think of someone in your company whose work AI could help with. Suppose AI took over part of their job. What would you want them to do with the time? Who would explain that to them before anything changed?",
+        "Coach cue: take one example. Ask what the person would do instead, and who would have that conversation. Suggested time: 5 minutes."
+      ]
+    },
+    {
+      "id": "differently",
+      "title": "Do it differently, not just faster.",
+      "headline": "Do it differently, not just faster.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_side": true,
+      "support": "“How could we do this DIFFERENTLY, in a way our customers would notice and value?”",
+      "body": [
+        "Doing the same old, faster, is easy to copy.",
+        "Pick work that supports your company sentence and isn’t automated yet.",
+        "Each person writes down one way to do it differently.",
+        "Tell AI how you do that work today and ask it the same question. Then pick one idea."
+      ],
+      "artwork": {
+        "src": "assets/independent-thinking.png",
+        "alt": "Three people sit at separate desks, each writing down an idea."
+      },
+      "notes": [
+        "Doing the same old thing faster is easy to copy. So before you automate a piece of work, use the intelligence at hand, your people’s and AI’s, to ask: how could we do this differently, in a way our customers would notice and value?",
+        "McKinsey surveyed companies on this. Nearly three-quarters of the people at what it calls AI high performers said their company had fundamentally redesigned its workflows. Among the other respondents, it was about a quarter. Automating a step that shouldn’t exist only makes it cheaper to waste time.",
+        "Sometimes the answer is something you can’t buy. Then use AI to create it. People who have never written code can describe what they want in plain language and try a first version. If it doesn’t work, scrap it. If it becomes part of your core business, hand it to professionals to secure and maintain.",
+        "Take one piece of work that supports your sentence and that you haven’t automated yet. How could we do it differently? What would our customers notice, and why would they value it?",
+        "Coach cue: 5 minutes for each person to write an idea, then share them. Next, put an AI tool on the screen, describe the piece of work, type in the question and compare its ideas with the team’s. Pick the best one. Listen for answers that only make the current steps faster, and ask the question again. Suggested time: 15 minutes."
+      ]
+    },
+    {
+      "id": "bakery",
+      "title": "A small bakery put people first and AI last.",
+      "headline": "A small bakery put people first and AI last.",
+      "layout": "comp-causal",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "support": "The bakery is Tennessee Cheesecake, run by Will Wilson.",
+      "panels": [
+        {
+          "role": "01",
+          "heading": "Grow your people",
+          "support": "Years of morning meetings taught people to speak up.",
+          "mark": "structure"
+        },
+        {
+          "role": "02",
+          "heading": "Teach problem solving",
+          "support": "A maintenance tech reported a screen that needed two taps.",
+          "mark": "structure"
+        },
+        {
+          "role": "03",
+          "heading": "Add AI, last",
+          "support": "AI agents fixed it in 63 minutes, with no engineer.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "Will Wilson runs Tennessee Cheesecake, a bakery. Will started building the bakery’s own software in February 2026, with an AI agent and no software background. It’s the best example I know of a small business that got the order right. Will publishes how they do it, and this is what they report.",
+        "Their order is to grow your people, teach problem solving, then add AI, last, because, in Will’s words, “it multiplies whatever is already there.”",
+        "A maintenance tech had to tap twice to close every work order on a tablet. It bugged them, so they told the AI assistant. The assistant got the problem wrong and the tech corrected it. AI agents wrote the fix, checked it and put it live. It took 63 minutes, with no meeting and no engineer.",
+        "The tech spoke up because years of morning meetings, before any AI arrived, had taught the team that it would matter. If something bugged one of your people today, who would they tell, and what would happen next?",
+        "Coach cue: ask what happens today when someone points out a problem. Keep any ideas that come up for later."
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "Set up the technical part once.",
+      "headline": "Set up the technical part once.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_full": true,
+      "support": "This is my setup, not a requirement. The CEO decides four things: the AI tools, where your rules live, what AI may do, and who looks after your software.",
+      "artwork": {
+        "src": "assets/ai-first-setup.svg",
+        "alt": "The AI-first company’s setup. Your people and AI tools from any vendor work with two parts. The second brain holds rules (GitHub), drafts (Claude Docs) and raw originals (Google Drive). The software you build has code (GitHub), hosting (Cloudflare) and a database (Cloudflare D1). The rules govern the code. The second brain connects to the systems of record: CRM, accounting and orders. Both parts feed Kept safe: passwords and keys in a protected store, and off-site backups with another provider."
+      },
+      "notes": [
+        "Once you know what the capacity is for, the technical part is worth taking on. This is the setup I use. Choose the products that suit your company.",
+        "Start at the top. Your people and your AI tools, from any vendor, work with two parts. On the left is the second brain: your rules, your drafts and your raw originals in one place, where each person and each AI tool can read what they need. On the right is the software you build: its code, where it runs and its database.",
+        "The green arrow matters most. The rules govern the code. The second brain also connects to your systems of record, such as your CRM, accounting and orders. And both parts are kept safe, with passwords and keys in a protected store and backups with another provider.",
+        "There are four decisions behind this drawing, and in a small company they belong to the CEO. Which AI tools you use, on business accounts the company owns. Where your second brain lives. The rules for AI’s work: what it never touches, what needs a person’s approval and how results get checked. And the rules for software you build: one standard setup, one owner and a way to undo every release.",
+        "Get someone technical to put it in place. You don’t need all of it to try one small workflow. Your competitors can do all of this too, so it keeps you in the game without winning it.",
+        "Coach cue: take the four decisions one at a time and ask for decided or open. Give every open one an owner and a date. Suggested time: 5 minutes."
+      ]
+    },
+    {
+      "id": "flywheel",
+      "title": "Start the flywheel, and it will build its own momentum.",
+      "headline": "Start the flywheel, and it will build its own momentum.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_full": true,
+      "support": "Each turn teaches you more about what customers value. Which step have you been skipping?",
+      "artwork": {
+        "src": "assets/ai-first-flywheel.svg",
+        "alt": "A flywheel made of four arrows, each pushing the next clockwise. 1, decide what the capacity is for. 2, challenge how you work. 3, apply AI and software. 4, use the capacity where you decided. In the center: momentum builds with every turn."
+      },
+      "notes": [
+        "This is a flywheel. The first turn takes the most effort, because everything is new. After that, each turn makes the next one easier.",
+        "Here is how it goes around. Decide what the capacity is for. Challenge how you work. Apply AI and software. Then use the capacity where you decided.",
+        "That last step is what pushes the wheel. Your people spend the time where you said they would, and they learn more about what your customers value. You make the next decision knowing it, so it’s a better decision, and around you go.",
+        "When something works, your competitors will copy it. What your people learn from customers tells you what to try next. And notice that applying AI is only one of the four steps.",
+        "Which step have you been skipping? What would it take to finish your first turn? Let’s start it with the CEO’s own work."
+      ]
+    },
+    {
+      "id": "ceo-first",
+      "title": "First, find the work AI should change.",
+      "headline": "First, find the work AI should change.",
+      "layout": "comp-decision",
+      "group": "Start",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "arrows": false,
+      "support": "The CEO moves one piece of work to AI. Then each leader does the same.",
+      "panels": [
+        {
+          "role": "01",
+          "heading": "Decide what your time is for",
+          "support": "How will it help the company do what you agreed?",
+          "mark": "structure"
+        },
+        {
+          "role": "02",
+          "heading": "Log your own time",
+          "support": "For two typical weeks: what you do, how long, how often and what you need.",
+          "mark": "structure"
+        },
+        {
+          "role": "03",
+          "heading": "Give the log to AI",
+          "support": "Ask what you could stop, do differently or give to AI.",
+          "mark": "structure"
+        },
+        {
+          "role": "04",
+          "heading": "Pick one job AI can do",
+          "support": "Something small and low risk.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "We’ve decided what the company will do with the time AI frees. Now it’s about your own time and your own work. This slide finds the work to change. The next one moves it to AI.",
+        "The CEO goes first. It can’t be handed to someone else. People watch what the CEO does and copy them, so if the CEO keeps doing the work by hand, many of them will too. Once the CEO has moved one piece of work to AI, each leader does the same, starting with what their own time is for.",
+        "Start by deciding what your own time is for. If you had 5 hours back every week, how would you use them to help the company do what we agreed? Name it now, or the time will fill up with more of the same.",
+        "Then log your own time for two typical weeks, and write down each thing you do, how long it takes, how often it comes up and what information you need to do it. That is what AI needs to see to tell you where it could help. Give the log to an AI and ask three questions. What could I stop? What could be done in a completely different way? What could AI do as well as me, including any decision that follows a rule I could write down? AI recommends. You decide.",
+        "From the work AI could do as well as you, pick one small piece to start with. Keep it low risk, because you are learning how to do this.",
+        "Coach cue: ask the CEO to say out loud what their own time is for and when the log starts, and book the review of the log before leaving. Suggested time: 10 minutes."
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Next, move that work to AI in three steps.",
+      "headline": "Next, move that work to AI in three steps.",
+      "layout": "comp-causal",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "support": "Go to the next step only when the results are consistently right.",
+      "panels": [
+        {
+          "role": "01",
+          "heading": "You ask AI to do it",
+          "support": "Say what good looks like. Check every result.",
+          "mark": "structure"
+        },
+        {
+          "role": "02",
+          "heading": "AI does it on its own",
+          "support": "You still check every result.",
+          "mark": "structure"
+        },
+        {
+          "role": "03",
+          "heading": "Another AI checks it",
+          "support": "You decide what needs approval and watch the results.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "Today we’ll use an example. Suppose the CEO writes up the decisions after every leadership meeting. How could AI take that work over? We’ll use the same three steps we saw at the beginning.",
+        "The CEO will choose the real piece of work after logging their time for two typical weeks.",
+        "At step 1, you ask AI to do the work. Write down what a good result looks like, and check every result. When something is wrong, fix the instructions, and keep going until it is consistently right.",
+        "At step 2, AI starts and does the work on its own. You still check every result. This is where people stop checking, and quality drops.",
+        "At step 3, another AI checks the work. You decide what still needs your approval, and you watch the results.",
+        "Then do the math. Take the time the work used to need. Subtract the time everyone now spends doing it, checking it and fixing it. The difference is the time you freed. Use those hours for what you decided before you started your log.",
+        "How would you check that AI wrote down every decision, and left out ideas you only discussed?",
+        "Coach cue: today, walk through the three steps with an example. The CEO picks the real piece of work once the log is done, so book that date now. The leaders start after the CEO. Suggested time: 10 minutes."
+      ]
+    },
+    {
+      "id": "own-it",
+      "title": "Then everyone uses AI, and owns the result.",
+      "headline": "Then everyone uses AI, and owns the result.",
+      "layout": "comp-decision",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "arrows": false,
+      "support": "As more people use AI, expect two behaviors from everyone.",
+      "panels": [
+        {
+          "role": "Behavior",
+          "heading": "Keep the thinking",
+          "support": "Decide what needs your approval. If your name is on it, you own it.",
+          "mark": "action"
+        },
+        {
+          "role": "Behavior",
+          "heading": "Be transparent",
+          "support": "Keep goals, decisions and how the work is done where people and AI can read them.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "Once the CEO has moved a piece of their own work, each leader does the same. Then everyone else follows. Before it spreads, agree now on two behaviors to expect from everyone, starting with us.",
+        "Keep the thinking. Hand AI the thinking as well as the doing and you get slop: work that sounds right but that nobody checked. The slang for a person who passes it along with their name on it is a meat proxy. Another AI can check the work, but if your name is on it, you own it.",
+        "Be transparent. Keep your goals, your decisions and how the work is done in the second brain, so everyone doing that work, people and agents, follows the same version. Make transparency a competency, a behavior you expect from everyone, on every scorecard.",
+        "Where have you seen slop go out the door? What would have caught it?"
+      ]
+    },
+    {
+      "id": "weekly",
+      "title": "Every week, check where the hours went.",
+      "headline": "Every week, check where the hours went.",
+      "layout": "comp-decision",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "arrows": false,
+      "support": "Start with the first job you give AI. Each leader answers in the Weekly Leadership Meeting. The CEO checks their own time too.",
+      "panels": [
+        {
+          "role": "01",
+          "heading": "How many hours did we free?",
+          "support": "Hours the work used to take, minus hours it takes now, checks and fixes included.",
+          "mark": "structure"
+        },
+        {
+          "role": "02",
+          "heading": "Did they go where we said?",
+          "support": "Compare them with your company sentence.",
+          "mark": "structure"
+        },
+        {
+          "role": "03",
+          "heading": "What changed for the customer?",
+          "support": "If customers noticed nothing, go back to your sentence.",
+          "mark": "action"
+        }
+      ],
+      "notes": [
+        "Start as soon as the first piece of work moves to AI. Every week, in the Weekly Leadership Meeting, each leader answers three questions. How many hours did we free? Did they go where we said they would? What changed for the customer?",
+        "The CEO adds one more. Look at your own week. Did the time you freed go where you decided?",
+        "If you can’t account for the hours, find out where they went. If nothing changes for the customer, go back to your sentence.",
+        "Once the hours are going where you said they would and customers notice the difference, choose the next piece of work.",
+        "Coach cue: agree on the first weekly meeting that will ask these questions, and add them to its agenda now."
+      ]
+    },
+    {
+      "id": "close",
+      "title": "The technology is the means. The end is up to you.",
+      "headline": "The technology is the means. The end is up to you.",
+      "layout": "comp-rule",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "support": "Read your whole company sentence aloud. Then the CEO says what their own time is for, and when their log starts.",
+      "notes": [
+        "AI-first gets you a seat at the table. What you do with the capacity makes the game yours.",
+        "Your competitors can buy the same tools you can. They can’t buy what your people learn and improve when the capacity goes where you decided.",
+        "So let’s finish where we started. Would someone read our whole sentence aloud? Then the CEO goes first. What is your own time for, and when does your log start?",
+        "Coach cue: write down the CEO’s two commitments with dates. If the team hasn’t finished the sentence, agree on who will finish it and by when."
+      ]
+    },
+    {
+      "id": "article",
+      "title": "Read the article, then share it with your team.",
+      "headline": "Read the article, then share it with your team.",
+      "layout": "comp-story",
+      "group": "",
+      "eyebrow": "",
+      "tags": [
+        "ai-first"
+      ],
+      "art_side": true,
+      "art_large": true,
+      "support": "Scan the code to open it on your phone.",
+      "artwork": {
+        "src": "assets/ai-first-link.svg",
+        "alt": "A card with a QR code that opens the article AI-First Is Table Stakes on darlison.com.",
+        "viewbox": [
+          640,
+          700
+        ],
+        "qr": true,
+        "links": [
+          {
+            "x": 20,
+            "y": 20,
+            "w": 600,
+            "h": 660,
+            "href": "https://www.darlison.com/ai-first-is-table-stakes/",
+            "label": "Article: AI-First Is Table Stakes"
+          }
+        ]
+      },
+      "notes": [
+        "The full article is on my site, with the sources and the examples we talked about. Scan the code or use the link."
+      ]
+    }
+  ]
+}

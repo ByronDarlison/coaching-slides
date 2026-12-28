@@ -121,6 +121,16 @@ def link_tag(href: str, extra: str = "") -> str:
     return f'<a class="{css}" href="{escape(safe_link(href))}" target="_blank" rel="noopener"'
 
 
+def footer_domain(domain: str) -> str:
+    """The footer's site name, as a link to the site. Text that is not a host name stays plain."""
+    text = escape(domain)
+    if not LINK_HOST.fullmatch(domain):
+        return f"<span>{text}</span>"
+    # darlison.com pages live at the www address; linking there skips a redirect.
+    host = "www.darlison.com" if domain == "darlison.com" else domain
+    return f'{link_tag(f"https://{host}/", "footer-link")} aria-label="{text}, opens in a new tab">{text}</a>'
+
+
 def instructions_html(unit: dict[str, Any]) -> str:
     references = unit.get("instructions", [])
     if not isinstance(references, list):
@@ -857,7 +867,7 @@ def render_slide(unit: dict[str, Any], number: int, branding: dict[str, Any] | N
     if not isinstance(brand, dict) or brand.get("logo", "metronomics") not in {"metronomics", "none"}:
         raise CompileError("branding must use the metronomics or none logo")
     logo = '<img class="footer-logo" src="./assets/metronomics-logo.svg" alt="Metronomics">' if brand.get("logo", "metronomics") == "metronomics" else ""
-    footer = f'<footer class="slide-footer"><span>{escape(brand.get("domain", "darlison.com"))}</span>{logo}</footer>'
+    footer = f'<footer class="slide-footer">{footer_domain(brand.get("domain", "darlison.com"))}{logo}</footer>'
     css = "layout-title" if layout == "title" else layout
     return f'''    <section class="slide {css}" id="slide-{number}" data-name="{escape(unit.get('_name', ''))}"{' data-deck-qr="true"' if unit.get('deck_qr') is True else ''} data-group="{escape(unit.get('group', ''))}" data-title="{escape(title)}" data-unit="{escape(unit['id'])}" data-source="{escape(unit.get('_source', unit['id']))}">
       <div class="slide-content"><span class="slide-label">{number:02d} {layout}</span>{inner}{footer}</div>
@@ -878,11 +888,12 @@ def render_deck(playlist: dict[str, Any], units: list[dict[str, Any]]) -> str:
     doc_title = title or "Slides"
     sidebar_heading = f"      <h1>{escape(sidebar_title)}</h1>\n" if sidebar_title else ""
     sidebar_blurb_html = f"      <p>{escape(sidebar_blurb)}</p>\n" if sidebar_blurb else ""
+    robots = '  <meta name="robots" content="noindex">\n' if playlist.get("noindex") is True else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+{robots}  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{escape(description)}">
   <link rel="icon" href="data:,">
   <title>{escape(doc_title)}</title>
@@ -1240,7 +1251,8 @@ def requote_qr_slide(section: str, master: str, copy_url: str) -> str:
         new = new.replace(old, mark)
     for (_, fresh), mark in zip(swaps, marks):
         new = new.replace(mark, fresh)
-    hrefs = [html.unescape(h) for h in re.findall(r'<a class="deck-link[^"]*" href="([^"]*)"', new)]
+    # The footer opens the site, not the deck, so it is not one of the links that must follow the copy.
+    hrefs = [html.unescape(h) for h in re.findall(r'<a class="deck-link(?! footer-link)[^"]*" href="([^"]*)"', new)]
     shown = 'rel="noopener">%s</a>' % escape(display_url(copy_url))
     described = 'alt="%s"' % escape(deck_qr_alt(copy_url))
     if len(hrefs) < 2 or any(h != copy_url for h in hrefs) or shown not in new or described not in new:

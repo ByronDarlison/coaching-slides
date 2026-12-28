@@ -57,6 +57,7 @@ def tracked_sources():
             "delivered/eoa-meeting-6/2026-12-01/shell.js",  # Frozen delivery copy.
             "delivered/kickoff/2026-11-17-ko/shell.js",  # Frozen delivery copy.
             "delivered/kickoff/2026-11-30-sd/shell.js",  # Frozen delivery copy.
+            "metronomics/ai-first/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
             "metronomics/eoa-meeting-6/shell.js",  # Byte-identical to the frozen 2026-12-01 delivery copy.
             "metronomics/kickoff/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.
             "metronomics/q1/shell.js",  # Byte-identical publish output of source/shared/deck/shell.js.

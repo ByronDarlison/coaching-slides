@@ -1353,6 +1353,11 @@ body.art-zoom-open { overflow: hidden; }
 .tool-instructions a { display: inline-flex; align-items: center; min-height: 44px; }
 .notes-body .tool-instructions a { color: inherit; }
 .deck-link:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+/* The site name in the footer opens the site. It stays as quiet as plain text until pointed at,
+   and its padding gives a 44px tap target without moving the line. */
+.footer-link { padding: 15px 12px; margin: -15px -12px; color: inherit; text-decoration: none; pointer-events: auto; }
+.footer-link:hover, .footer-link:focus-visible { color: inherit; text-decoration: underline; }
+.comp-rule .footer-link:focus-visible { outline-color: #fff; }
 .art-link { position: absolute; display: block; border-radius: 10px; }
 .art-link:hover { box-shadow: 0 0 0 3px var(--blue); }
 .art-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .1rem 1.6rem; min-height: var(--links-h); font-size: clamp(.85rem, 1.1vw, 1.1rem); line-height: 1.2; }

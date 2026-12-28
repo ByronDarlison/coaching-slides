@@ -1,0 +1,17 @@
+{
+  "id": "ai-first",
+  "title": "AI-first is table stakes",
+  "sidebar_title": "AI-first",
+  "sidebar_blurb": "Coaching session",
+  "noindex": true,
+  "sources": {
+    "kickoff": "../libraries/kickoff"
+  },
+  "branding": {
+    "domain": "darlison.com",
+    "logo": "metronomics"
+  },
+  "units": [
+    "kickoff:ai-first"
+  ]
+}
