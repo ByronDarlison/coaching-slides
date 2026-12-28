@@ -134,6 +134,16 @@ Learned reviewing Q4 Day 2 (27-Nov-2026):
 
 53. **A slide that asks the team to open something carries its link (Byron, 27-Nov-2026).** When a slide asks the team to open a sheet, template, article or prompt, it carries a clickable link with the name of the thing. It also carries the QR code where the team opens it on their own devices. Surveys and assessments the coach sends, and books, are named without a link (Byron, 27-Nov-2026). The standard card is the name, the QR code and the link under it, as on the Q3 slide "Score your company and your competitors." When the picture needs the full width, the card gets its own slide just before it, and the picture slide keeps the link under the picture, as on the Q4 slide "The Attribution Map template, if you need it." When a slide reuses a picture from the session that introduced the thing, bring the link with it: reuse copies the picture, not the card. Q4 slides 39 and 40 reused the Q3 Attribution Map pictures and shipped with no link to the sheet.
 
+## Slides that stand alone (Byron, 28-Dec-2026)
+
+Learned building the AI-first deck. They apply most to decks people open without a coach.
+
+- **Say who does each step.** Name the CEO, each leader or the whole team on the slide.
+- **Keep the CEO's own work apart from the company's.** Don't mix them in one list of steps. When the leaders follow the same steps as the CEO, say so.
+- **Explain every name.** Say who a person or company is where it first appears.
+- **Lead from one slide to the next.** Read the titles in order, without the notes. Each one should follow from the one before.
+- **Look again after every wording change.** Rebuild the deck, run the size checks and look at each changed slide. Longer text can clip or leave one word alone on a line.
+
 ## Layouts
 
 - `title`: opening headline and relevant illustration.
