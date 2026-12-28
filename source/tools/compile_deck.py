@@ -888,11 +888,12 @@ def render_deck(playlist: dict[str, Any], units: list[dict[str, Any]]) -> str:
     doc_title = title or "Slides"
     sidebar_heading = f"      <h1>{escape(sidebar_title)}</h1>\n" if sidebar_title else ""
     sidebar_blurb_html = f"      <p>{escape(sidebar_blurb)}</p>\n" if sidebar_blurb else ""
+    robots = '  <meta name="robots" content="noindex">\n' if playlist.get("noindex") is True else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+{robots}  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{escape(description)}">
   <link rel="icon" href="data:,">
   <title>{escape(doc_title)}</title>

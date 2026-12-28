@@ -46,6 +46,15 @@
   },
   {
     "tool": "eslint",
+    "file": "metronomics/ai-first/shell.js",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Byte-identical publish output of source/shared/deck/shell.js, whose existing findings the owning issue tracks."
+  },
+  {
+    "tool": "eslint",
     "file": "metronomics/eoa-meeting-6/shell.js",
     "rule": "no-unused-vars",
     "count": 1,
@@ -160,6 +169,15 @@
     "issue": "ByronDarlison/ai-config#2556",
     "expires": "2027-03-31",
     "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "metronomics/ai-first/shell.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Byte-identical publish output of source/shared/deck/shell.js, whose existing findings the owning issue tracks."
   },
   {
     "tool": "prettier",

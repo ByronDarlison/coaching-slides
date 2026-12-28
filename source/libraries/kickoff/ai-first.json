@@ -426,7 +426,7 @@
       "support": "Each turn teaches you more about what customers value. Which step have you been skipping?",
       "artwork": {
         "src": "assets/ai-first-flywheel.svg",
-        "alt": "A flywheel made of four arrows, each pushing the next clockwise. 1, decide what the capacity is for. 2, challenge how you work. 3, apply AI and software. 4, use the capacity where you decided. In the centre: momentum builds with every turn."
+        "alt": "A flywheel made of four arrows, each pushing the next clockwise. 1, decide what the capacity is for. 2, challenge how you work. 3, apply AI and software. 4, use the capacity where you decided. In the center: momentum builds with every turn."
       },
       "notes": [
         "This is a flywheel. The first turn takes the most effort, because everything is new. After that, each turn makes the next one easier.",

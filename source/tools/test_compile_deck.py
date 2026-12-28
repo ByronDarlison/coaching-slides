@@ -36,6 +36,12 @@ def test_tool_instructions_on_a_text_slide() -> None:
         compile_deck.render_slide(slide, 1)
 
 
+def test_noindex_playlist_asks_search_engines_not_to_list_the_deck() -> None:
+    tag = '<meta name="robots" content="noindex">'
+    assert tag in compile_deck.render_deck({"title": "Deck", "noindex": True}, [])
+    assert tag not in compile_deck.render_deck({"title": "Deck"}, [])
+
+
 def test_kickoff_playlist_units_resolve() -> None:
     playlist = compile_deck.load_playlist("kickoff")
     units = compile_deck.resolve_playlist(playlist)
