@@ -114,7 +114,7 @@ def flywheel():
         (["Decide what the", "capacity is for"], SEQ[0]),
         (["Challenge how", "you work"], SEQ[1]),
         (["Apply AI", "and software"], SEQ[3]),
-        (["Use the capacity", "where you decided"], SEQ[4]),
+        (["Use the capacity", "where you decided,", "and learn from it"], SEQ[4]),
     ]
 
     def at(deg, radius):
